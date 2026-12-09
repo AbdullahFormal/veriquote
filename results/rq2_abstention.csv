@@ -1,0 +1,7 @@
+model,field,direct,cite,retrieve_cite
+llama3.1:8b,grade,0.22,0.25,0.276
+llama3.1:8b,histology,0.0,0.002,0.004
+llama3.1:8b,t,0.054,0.048,0.05
+qwen3:8b,grade,0.204,0.126,0.152
+qwen3:8b,histology,0.004,0.0,0.004
+qwen3:8b,t,0.072,0.05,0.056

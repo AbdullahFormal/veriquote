@@ -1,0 +1,4 @@
+{"barcode": "TCGA-FD-A43N", "field": "t", "gold": "T3a", "predicted": "T3a", "is_error": false, "off_verdict": "supports", "off_score": 1.0, "off_latency_s": 11.964, "on_verdict": "supports", "on_score": 1.0, "on_latency_s": 9.076}
+{"barcode": "TCGA-B8-5545", "field": "t", "gold": "T1a", "predicted": "T1a", "is_error": false, "off_verdict": "supports", "off_score": 1.0, "off_latency_s": 13.069, "on_verdict": "partial", "on_score": 0.5, "on_latency_s": 43.326}
+{"barcode": "TCGA-OL-A5D6", "field": "t", "gold": "T2", "predicted": "pT2", "is_error": false, "off_verdict": "supports", "off_score": 1.0, "off_latency_s": 36.301, "on_verdict": "supports", "on_score": 1.0, "on_latency_s": 9.045}
+{"barcode": "TCGA-K7-A6G5", "field": "t", "gold": "T1", "predicted": "pT1", "is_error": false, "off_verdict": "supports", "off_score": 1.0, "off_latency_s": 2.874, "on_verdict": "supports", "on_score": 1.0, "on_latency_s": 14.57}

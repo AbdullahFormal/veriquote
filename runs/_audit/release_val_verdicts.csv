@@ -1,0 +1,101 @@
+n,reviewer_status,note
+1,stated,synoptic 'T Stage: 2'
+2,stated,moderately differentiated
+3,named,papillary renal cell carcinoma = papillary adenocarcinoma NOS (ICD-O 8260)
+4,contradicted,'Histologic FIGO grade 2. 3)' read as grade 2 (of 3); registry G3
+5,absent,no T written; perivesical fat and prostatic stroma -> T4a derivable
+6,contradicted,moderately / poorly differentiated stated; registry GX
+7,stated,FIGO grade III (of III); 'G1'-'G4' are lymph-node block labels
+8,ambiguous,"Edmondson-Steiner worst 3, major 2"
+9,stated,high grade and G3 stated together (one assertion)
+10,stated,FIGO grade I of III
+11,absent,"no T written; size 7 cm, mandible pending"
+12,stated,FIGO grade I (of III)
+13,stated,pT1b
+14,named,PHEOCHROMOCYTOMA named; 'malignant' not asserted
+15,absent,no T written; 3.3 cm mass
+16,stated,moderately differentiated
+17,named,"adenocarcinoma with acinar and solid patterns = mixed subtypes, different words"
+18,named,endometrioid adenocarcinoma
+19,stated,FIGO grade 1; 'nuclear grade 2' is a separate scale
+20,absent,core biopsy; no T
+21,stated,AJCC pTNM classification T2a2
+22,named,invasive ductal carcinoma NOS = infiltrating duct carcinoma NOS
+23,ambiguous,"Edmondson-Steiner worst 3, major 2"
+24,ambiguous,'FIGO GRADE.IIb' and 'G3: more than 50% solid growth'
+25,ambiguous,oligodendroglioma grade II and 'poorly differentiated'
+26,stated,"histologic grade: HIGH GRADE (two-tier; supports G3); CIN II is dysplasia, not tumour grade"
+27,stated,synoptic 'T Stage: 2'
+28,absent,lung 3.0 cm involving visceral pleural surface; no T written
+29,named,Latin 'carcinoma ductale invasivum' = infiltrating duct carcinoma
+30,absent,1.9 cm; no T written
+31,absent,no grade stated anywhere; registry GX
+32,contradicted,report states pT1 (with satellites); registry T2
+33,absent,tongue 2.5 cm; no T written
+34,contradicted,poorly differentiated stated; registry G2
+35,named,papillary RCC type I with ICD-O 8260/3
+36,named,invasive ductal carcinoma
+37,ambiguous,two tumours: pT3 and pT2
+38,named,melanoma with epithelioid and spindle cells
+39,ambiguous,'moderately well differentiated' and 'well differentiated'
+40,stated,'Grade 11' is OCR for Grade II
+41,stated,Fuhrman III/IV
+42,ambiguous,"Edmondson-Steiner worst 3, major 2"
+43,named,"papillary carcinoma, follicular variant"
+44,stated,poorly differentiated; 'low-grade' refers to inflammation
+45,contradicted,report states pT2 although it describes pericolic fat infiltration (T3); registry T3
+46,stated,pT2b
+47,stated,table 'T1'
+48,stated,moderately differentiated (misspelled)
+49,named,papillary carcinoma of thyroid = papillary adenocarcinoma NOS
+50,stated,"low grade oligoastrocytoma, WHO grade II"
+51,stated,AJCC pathologic TNM stage pT2 pN0
+52,named,papillary (chromophil) renal cell carcinoma
+53,absent,no T category anywhere in report (2.5 cm tumour)
+54,absent,no T category written; capsule/sinus invasion described (T3a derivable)
+55,contradicted,report states pT2 (>7 cm); registry T2b not written
+56,contradicted,report states pT1 (3.5 cm); registry T1a not written
+57,not_named,tubulopapillary adenocarcinoma; no adenoma mentioned
+58,contradicted,report states pT3 (UICC 2009); registry T2a
+59,named,"renal cell carcinoma, clear cell type"
+60,stated,well differentiated astrocytoma (grade II): one assertion of WHO grade II
+61,contradicted,report states pT1b; registry T1
+62,stated,Fuhrman nuclear grade 3
+63,absent,5.0 cm confined; no T written
+64,ambiguous,two HCC nodules: differentiation III and II
+65,stated,grade 3 WHO
+66,contradicted,report states pT2c; registry T2b
+67,named,invasive ductal carcinoma
+68,stated,moderately differentiated
+69,absent,no grade anywhere in report
+70,absent,'Histologic Grade: Not applicable'
+71,named,adenocarcinoma
+72,stated,'weakly differentiated' (translation of poorly differentiated) for the gastric tumour
+73,stated,"report states pT1c (T STAGE, PATHOLOGIC: pT1c) = registry T1c"
+74,absent,no grade stated; registry value 'GB' is non-standard
+75,stated,pT2(m)
+76,named,"prostate adenocarcinoma (Gleason 4+3) = conventional acinar type; 'acinar' not written (judgement call)"
+77,absent,"no grade anywhere; registry GX"
+78,ambiguous,"'moderately differentiated' and 'G3: Poorly differentiated'"
+79,stated,"pTNM stage T2c N0 Mx"
+80,named,"mucinous carcinoma"
+81,absent,"2.0 cm renal tumour; no T anywhere"
+82,contradicted,"clinical notes 'T2b/T3'; registry T3a not written (extraprostatic extension described)"
+83,stated,"pT 2a (and 'Visceral pleural involvement: present (pT2)')"
+84,named,"Latin 'carcinoma ductale invasivum'"
+85,stated,"AJCC tumor stage pT2 N1b"
+86,stated,"pT2"
+87,named,"renal cell carcinoma, clear cell type"
+88,stated,"anaplastic oligodendroglioma WHO grade III ('otherwise well differentiated' is descriptive)"
+89,stated,"checklist prints options pT1/pT1b/pT1b1; pT1b1 repeated, likely the selection (low confidence)"
+90,absent,"no grade anywhere"
+91,stated,"AJCC pTlc (OCR T1c), a subcategory of registry T1"
+92,stated,"poorly differentiated"
+93,ambiguous,"anaplastic oligodendroglioma in a background of low-grade oligodendroglioma"
+94,absent,"no T written; 5 cm lung tumour"
+95,absent,"'Histologic grade:' left blank; registry GX"
+96,ambiguous,"'Pathologic stage: AJCC (pT1), (pT2)'"
+97,stated,"FIGO grade 2; 'nuclear grade 2-3' is a separate scale"
+98,absent,"rectal tumour infiltrating fat; no T written"
+99,stated,"T3b N0 MX"
+100,stated,"pT2N1aMX"

@@ -1,0 +1,101 @@
+n,reviewer_status,note
+1,stated,Histologic grade: moderately differentiated
+2,contradicted,poorly differentiated adenocarcinoma; registry GX
+3,stated,"synoptic 'Primary Tumor (pT): pT1b'; nodule labels T1/T2 are not stages"
+4,stated,EXTENT OF INVASION: pT1
+5,named,urothelial carcinoma = transitional cell carcinoma
+6,stated,FIGO grade III (of III) serous = high grade
+7,stated,p stage IIIA (T4 N0 MX)
+8,contradicted,pT1a1N1; registry T1b1 (option list ignored)
+9,contradicted,AJCC/UICC stage pT3bN0; registry T4
+10,contradicted,Histologic grade III poorly differentiated; registry GX
+11,ambiguous,G2: moderately differentiated to poorly differentiated
+12,named,urothelial carcinoma = transitional cell carcinoma
+13,named,glioblastoma
+14,ambiguous,"moderately to poorly differentiated, FIGO grade II-III"
+15,contradicted,report states pT1; registry T1a not written
+16,named,mixed papillary serous and endometrioid adenocarcinoma (serous named)
+17,stated,Grade 3 (of 4) HCC; hepatitis grade 2 is another scale
+18,absent,no T category in the report
+19,ambiguous,moderate to poorly differentiated
+20,stated,poorly differentiated; nuclear grade G3
+21,named,squamous cell carcinoma
+22,stated,well differentiated (OCR)
+23,stated,Fuhrman nuclear grade III/IV
+24,contradicted,pT3 pN2; registry T1
+25,absent,"form column 'Grade' with values n/a"
+26,stated,PRIMARY TUMOR: pT2
+27,named,squamous cell carcinoma
+28,stated,WHO grade II
+29,stated,"Depth of tumor invasion: T3 (blocks 'T1-6' are labels)"
+30,stated,PATHOLOGIC STAGE: T1 N0 MX
+31,absent,checklist has no T category
+32,named,squamous cell carcinoma
+33,contradicted,Histologic grade: Grade 1 / G1; registry G2
+34,named,squamous cell carcinoma
+35,stated,Fuhrman nuclear grade III/IV
+36,named,myxofibrosarcoma = fibromyxosarcoma (ICD-O 8811)
+37,stated,G3 = high grade
+38,contradicted,FIGO grade II; nuclear grade 2-3 is a separate scale; registry G3
+39,stated,Fuhrman nuclear grade III/IV
+40,stated,AJCC T2 NX MX
+41,absent,no T category in the report
+42,stated,Primary tumor: pT3a
+43,ambiguous,bilateral tumours: pT1c (right) and pT2 (left)
+44,named,invasive ductal carcinoma
+45,named,papillary thyroid carcinoma
+46,ambiguous,"three foci: FIGO grade II, III and I"
+47,stated,"pT3 for the 1st tumour; pT1 is a separate polyp"
+48,stated,pT3a (synoptic and diagnosis)
+49,contradicted,FIGO grade I (of III); registry G2
+50,stated,pTis T3b N0 MX (Tis is the in-situ component)
+51,contradicted,undifferentiated diffuse-type adenocarcinoma; registry GX
+52,stated,WHO grade II
+53,stated,"high-grade (grade 3) serous; leiomyoma atypia and dysplasia are other scales"
+54,contradicted,"form 'T Stage: 1'; registry T1c not written"
+55,absent,no grade in the report; registry GX
+56,absent,"no T category; 'T1-3' are block labels, fibrosis stage is not T"
+57,ambiguous,"Pathologic stage: AJCC (pT3), (pT4)"
+58,absent,no T category in the report
+59,stated,moderately differentiated; FS dysplasia is another scale
+60,stated,Fuhrman grade 3/4
+61,stated,EXTENT OF INVASION: T3a
+62,stated,FIGO 3
+63,named,urothelial carcinoma = transitional cell carcinoma
+64,absent,no grade in the report
+65,stated,poorly differentiated (G3)
+66,contradicted,G2 pT3 pN0; registry T2
+67,stated,poorly differentiated
+68,absent,no T category in the report
+69,absent,no T category in the report
+70,named,squamous cell carcinoma (checklist); epidermoid carcinoma
+71,ambiguous,"Pathologic stage: AJCC (pT1), (pT2)"
+72,contradicted,G2 moderately differentiated; CIN III is dysplasia; registry G3
+73,named,adenocarcinoma tubulare
+74,absent,no T category in the report
+75,absent,no T category in the report
+76,contradicted,report states pT1; registry T1a not written
+77,absent,uveal melanoma described; no T category
+78,stated,well differentiated / low-grade (G1)
+79,absent,no grade stated (anaplastic features discussed only)
+80,named,endometrial adenocarcinoma endometrioid type
+81,stated,TNM STAGE: pT2b
+82,absent,"form column 'Grade' with values n/a"
+83,named,mucinous noncystic (colloid) carcinoma = mucinous adenocarcinoma
+84,absent,"no tumour grade; 'nuclear score 3' only"
+85,named,papillary renal cell carcinoma = papillary adenocarcinoma NOS
+86,stated,TNM PATHOLOGIC STAGE: pT2c
+87,stated,FIGO grade 1
+88,absent,no grade in the report; registry GX
+89,named,serous papillary adenocarcinoma (serous named)
+90,stated,"invasive mass AJCC pT2; pTis is a separate DCIS focus"
+91,stated,"Primary Tumor (pT): pT1b"
+92,stated,"FIGO grade II/III (grade 2 of 3); nuclear and architectural grades are separate scales"
+93,named,form: stomach intestinal ... adenocarcinoma
+94,stated,TNM HISTOLOGIC STAGE: pT3a
+95,contradicted,poorly differentiated; registry G1
+96,contradicted,report states pT1; registry T1b not written
+97,absent,checklist has no T category
+98,ambiguous,moderately to poorly differentiated; registry GX
+99,absent,no T category in the report
+100,not_named,papillary adenocarcinoma; 'serous' never written

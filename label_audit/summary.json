@@ -1,0 +1,40 @@
+{
+  "grade|cohort=0": {
+    "n": 701,
+    "stated": 0.6862,
+    "ambiguous": 0.2097,
+    "absent": 0.0628,
+    "contradicted": 0.0414
+  },
+  "grade|cohort=1": {
+    "n": 2532,
+    "stated": 0.7433,
+    "ambiguous": 0.1576,
+    "absent": 0.0628,
+    "contradicted": 0.0363
+  },
+  "histology|cohort=0": {
+    "n": 2889,
+    "term_present": 0.7352,
+    "term_absent": 0.2648
+  },
+  "histology|cohort=1": {
+    "n": 6195,
+    "term_present": 0.7813,
+    "term_absent": 0.2187
+  },
+  "t|cohort=0": {
+    "n": 1154,
+    "stated": 0.5009,
+    "absent": 0.3059,
+    "contradicted": 0.1057,
+    "ambiguous": 0.0875
+  },
+  "t|cohort=1": {
+    "n": 4635,
+    "stated": 0.6134,
+    "absent": 0.3152,
+    "contradicted": 0.0442,
+    "ambiguous": 0.0272
+  }
+}

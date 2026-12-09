@@ -1,0 +1,54 @@
+{
+ "model": "qwen3:14b",
+ "errors": {
+  "n": 100,
+  "unparsed": 0,
+  "agree_open_vs_group_reviewer": 0.57,
+  "kappa_open_vs_group_reviewer": 0.256,
+  "agree_open_vs_claude2": 0.62,
+  "kappa_open_vs_claude2": 0.298,
+  "agree_open_vs_group_machine": 0.47,
+  "kappa_open_vs_group_machine": 0.093,
+  "open_counts": {
+   "model": 68,
+   "artefact": 27,
+   "registry": 5
+  },
+  "crosstab_open_vs_first": {
+   "artefact": {
+    "artefact": 3,
+    "model": 0,
+    "registry": 0
+   },
+   "model": {
+    "artefact": 7,
+    "model": 50,
+    "registry": 1
+   },
+   "registry": {
+    "artefact": 17,
+    "model": 18,
+    "registry": 4
+   }
+  },
+  "crosstab_open_vs_audit": {
+   "model": {
+    "artefact": 12,
+    "model": 44,
+    "registry": 2
+   },
+   "registry": {
+    "artefact": 15,
+    "model": 24,
+    "registry": 3
+   }
+  }
+ },
+ "release": {
+  "n": 100,
+  "unparsed": 0,
+  "agree_binary_open_vs_first": 0.82,
+  "kappa_binary_open_vs_first": 0.605,
+  "gradeT_binary_open_vs_release": 0.838
+ }
+}

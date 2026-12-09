@@ -1,0 +1,102 @@
+n,barcode,field,model,condition,gold,predicted,evidence
+1,TCGA-E8-A436,t,llama3.1:8b,cite,T2,T1,Tumor size:2.5x2x1cm (right) 1.5x1x1cm (left).
+2,TCGA-31-1959,grade,llama3.1:8b,cite,G2,G2-3,"The ovarian neoplasm is serous carcinoma, Grade II-III."
+3,TCGA-FD-A5BU,grade,qwen3:8b,retrieve_cite,High Grade,G2,Grade of tumor: High grade.
+4,TCGA-ZF-AA5N,histology,qwen3:8b,cite,Transitional cell carcinoma,High grade urothelial carcinoma with a signet ring differentiation,Type: High grade urothelial carcinoma with a signet ring differentiation.
+5,TCGA-BI-A20A,grade,llama3.1:8b,retrieve_cite,G3,MODERATE TO POORLY DIFFERENTIATED,HISTOLOGIC GRADE: HISTOLOGIC GRADE: MODERATE TO POORLY DIFFERENTIATED.
+6,TCGA-XD-AAUG,grade,qwen3:8b,cite,G2,Moderately to poorly differentiated,Histologic grade: Moderately to poorly differentiated.
+7,TCGA-29-2428,histology,llama3.1:8b,cite,"Serous cystadenocarcinoma, NOS","Serous Adenocarcinoma, NOS","A. ""LEFT OVARY"": TYPE: SEROUS ADENOCARCINOMA."
+8,TCGA-A5-A2K5,histology,qwen3:8b,cite,"Endometrioid adenocarcinoma, NOS","Adenosquamous carcinoma, endometrioid type with malignant squamous changes","Primary uterine carcinoma, adenosquamous type (endometrioid type with malignant squamous changes), FIGO grade III"
+9,TCGA-D7-A6F0,histology,qwen3:8b,cite,"Adenocarcinoma, intestinal type","Adenocarcinoma, papillary, partially solid type with some mucous cells (mixed type acc. to Lauren class)","Gastric adenocarcinoma (papillary, partially solid type with some mucous cells (mixed type acc. to Lauren class)."
+10,TCGA-FV-A4ZQ,grade,llama3.1:8b,retrieve_cite,G2,2 of 3 (Lauwers grade),HISTOLOGIC GRADE. Nuclear grade 2 of 3 (Lauwers grade).
+11,TCGA-VS-AA62,t,qwen3:8b,retrieve_cite,T2b,not stated,"PRIMARY SITE: PRIMARY SITE: Cervix. 1- ""Biopsy of cervix"": Moderately differentiated squamous cell carcinoma, invasive."
+12,TCGA-P4-A5E7,t,qwen3:8b,cite,T1b,T2,TUMOR MEASURES 4.5 CM IN MAXIMUM DIMENSION. Margins of resection free of tumor.
+13,TCGA-37-A5EN,t,llama3.1:8b,cite,T4,T2,T2
+14,TCGA-B7-A5TI,t,qwen3:8b,cite,T4,not stated,TNM Stage. TNM Stage. (Race). TNM Stage. Treatment. treatment. Tumor cell. label. Diagnosis. Format. on. container. description. ent. (T). (N). (M). type. (Chemo /. %. Horm Th. Stomach. Detaile
+15,TCGA-A5-A3LP,histology,qwen3:8b,cite,"Serous cystadenocarcinoma, NOS",Serous adenocarcinoma,Histologic Type: Serous adenocarcinoma.
+16,TCGA-ZM-AA0F,t,llama3.1:8b,cite,T1,T2,The tumor is 3.9x3x2.5 cm in size.
+17,TCGA-QS-A8F1,grade,llama3.1:8b,retrieve_cite,G3,Not stated,HISTOLOGIC GRADE: Not applicable.
+18,TCGA-QH-A6X8,grade,llama3.1:8b,cite,G3,not stated,Anaplastic oligodendroglioma (grade III WHO).
+19,TCGA-HD-A4C1,grade,qwen3:8b,cite,G1,not stated,"Final Diagnosis (Verified). Composite resection left hemimandible, lip, facial skin, left submental triangle: Well differentiated infiltrating squamous cell carcinoma."
+20,TCGA-RE-A7BO,grade,qwen3:8b,retrieve_cite,G3,G2,"The tumour cells have pleomorphic hyperchromatic nuciei, prominent nucleoli and moderate amount"
+21,TCGA-DU-7007,grade,llama3.1:8b,retrieve_cite,G2,not stated,"There is. very. prominent nuclear pleomorphism with some multinucleated cells. There are no mitoses,. macrovascular cellular proliferation or necrosis."
+22,TCGA-VS-A8EJ,t,qwen3:8b,cite,T2b,not stated,Biopsy of the cervix: Invasive squamous cell carcinoma histological grade 3.
+23,TCGA-DU-6410,grade,llama3.1:8b,cite,G3,not stated,"A. Brain, right frontal mass, biopsy: Glioma, low histological grade. oligodendroglioma; limited sample, wait for permanents)"
+24,TCGA-B8-5545,t,llama3.1:8b,cite,T1a,pTla,AJCC Staging: pTla. pNx.
+25,TCGA-VS-A952,t,qwen3:8b,cite,T1b,not stated,"Mucinous adenocarcinoma of endocervical type, moderately differentiated and. infiltrative."
+26,TCGA-D7-6518,histology,qwen3:8b,retrieve_cite,"Carcinoma, diffuse type",Adenocarcinoma mucocellulare partim tubulare et mucinosum invasivum ventriculi (G3) (Lauren's mixed type),Adenocarcinoma mucocellulare partim tubulare et mucinosum invasivum ventriculi (G3) (Lauren's mixed type).
+27,TCGA-P4-A5EB,t,llama3.1:8b,retrieve_cite,T1b,T1,The tumor is confined to the kidney.
+28,TCGA-F4-6855,t,llama3.1:8b,cite,T3,T4,Tumor extent: Pericolonic tissues.
+29,TCGA-KN-8419,histology,llama3.1:8b,cite,"Renal cell carcinoma, chromophobe type",Chromophobe type,"RENAL CELL CARCINOMA (20.6 cm), Chromophobe type, Fuhrman nuclear grade. II."
+30,TCGA-SU-A7E7,t,qwen3:8b,cite,T2b,T2,"Stage: T2 NO M0, II B."
+31,TCGA-DU-6542,grade,llama3.1:8b,retrieve_cite,G3,not stated,"Sections show a high-grade glioma demonstrating mitotic activity, microvascular proliferation and geographic necrosis."
+32,TCGA-4V-A9QX,histology,qwen3:8b,cite,"Thymoma, type AB, malignant","Adenocarcinoma, NOS",not stated
+33,TCGA-FU-A40J,grade,llama3.1:8b,cite,G3,G2-3,"2. Histologic grade: Grade II-III, moderately to poorly differentiated."
+34,TCGA-ZP-A9CY,grade,llama3.1:8b,cite,G1,not stated,"Macronodular cirrhosis with steatohepatitis. (grade 1, stage 4)"
+35,TCGA-KO-8405,t,qwen3:8b,cite,T3a,T1,TUMOR FOCALLY EXTENDS INTO PERINEPHRIC ADIPOSE TISSUE. TUMOR MEASURES 4.5 CM IN MAXIMUM DIMENSION.
+36,TCGA-UF-A7J9,grade,llama3.1:8b,cite,G2,not stated,Invasive squamous cell carcinoma. Invasive moderately differentiated squamous cell carcinoma.
+37,TCGA-E8-A414,t,llama3.1:8b,cite,T3,T4a,The tumor invades in capsule or vessle.
+38,TCGA-DI-A2QT,grade,qwen3:8b,retrieve_cite,G3,G2,"SECTION CODE: SECTION CODE: G1, one lymph node bisected; G2, one lymph node bisected;"
+39,TCGA-VQ-A8DL,t,llama3.1:8b,cite,T3,T4,Extension to the esophageal mucosa.
+40,TCGA-DU-A7TG,grade,llama3.1:8b,cite,G2,WHO II/III,"The neoplasm is an oligodendroglioma devoid of nuclear anaplasia, microvascular cellular proliferation, or necrosis. There are focal proliferation centers, and zones of white matter rarefaction and gliosis. In the tissues examined the neoplasm is a WHO grade II/III."
+41,TCGA-SL-A6J9,grade,llama3.1:8b,cite,G3,not stated,FIGO grade 3
+42,TCGA-P4-A5E6,histology,llama3.1:8b,cite,"Papillary adenocarcinoma, NOS",Type 2 papillary renal cell carcinoma,"There is no other change in diagnosis. After review of the H&E slides, this tumor is designated as type 2 papillary renal cell carcinoma."
+43,TCGA-23-1113,grade,qwen3:8b,retrieve_cite,G3,G2,high-grade papillary serous carcinoma
+44,TCGA-W5-AA2R,grade,llama3.1:8b,cite,G3,not stated,Invasive grade 3 (of 4) adenocarcinoma
+45,TCGA-MP-A4T4,t,llama3.1:8b,cite,T2,T4,The tumor invades the visceral pleura.
+46,TCGA-QS-A8F1,grade,qwen3:8b,cite,G3,not stated,HISTOLOGIC GRADE: Not applicable.
+47,TCGA-HU-A4GQ,grade,llama3.1:8b,cite,G2,G3,"Tumor type: Adenocarcinoma, tubular moderately differentiated."
+48,TCGA-CK-6748,t,qwen3:8b,cite,T3,T3c,AJCC Classification (6th edition) : pT3c N1 M1.
+49,TCGA-2Y-A9HB,t,qwen3:8b,cite,T1,T2,Tumor size: 2.6 cm in largest diameter.
+50,TCGA-TM-A84O,histology,llama3.1:8b,cite,"Oligodendroglioma, anaplastic","Oligodendroglioma with some features of anaplasia (Grade 2 to 3, WHO 2007)","The right insular tumour is an oligodendroglioma. The grading of oligodendrogliomas is difficult as definite criteria for the designation of anaplastic oligodendroglioma (Grade 3, WHO 2007) are not precisely established. Nonetheless, the presence of readily identifiable mitoses in this case, accompanied by a microscopic focus of necrosis and an elevated Ki67 proliferative index are worrying for progression to an anaplastic oligodendroglioma despite absence of microvascular proliferation. Testing for loss of heterozygosity at 1p/19q is also suggested. Distribution : FILE-COPY, ENQUIRIES. DIAGNOSIS: Right insular tumour: Oligodendroglioma with some features of anaplasia (Grade 2 to 3, WHO 2007) (see comment)."
+51,TCGA-22-5474,t,llama3.1:8b,cite,T2a,T4,The tumor invades into visceral pleura.
+52,TCGA-YU-A90Y,t,qwen3:8b,cite,T3,T3a,Rete testis and tunica albuginea infiltrated by neoplasia. Base of spermatic cord focally infiltrated by neoplasia.
+53,TCGA-IP-7968,grade,llama3.1:8b,cite,G2,Moderately to poorly differentiated,Histologic grade: Moderately to poorly differentiated.
+54,TCGA-D7-A747,histology,qwen3:8b,cite,"Carcinoma, diffuse type",Poorly differentiated gastric carcinoma,Histopathological diagnosis: Poorly differentiated gastric carcinoma.
+55,TCGA-VS-A94W,t,qwen3:8b,retrieve_cite,T2b,not stated,"1 -""Biopsy of uterine cervix"": Squamous cell carcinoma, invasive. Addendum: Histologic grade: moderately differentiated. Sanguineous and lymphatic vascular infiltrations not detected."
+56,TCGA-FU-A23K,grade,qwen3:8b,cite,G3,G2,2. Histologio grade: 3/3.
+57,TCGA-B8-5546,t,llama3.1:8b,retrieve_cite,T1b,T1a,Confinement/non-confinement to the kidney: appears confined to the kidney.
+58,TCGA-SX-A7SP,histology,qwen3:8b,cite,"Papillary adenocarcinoma, NOS","Papillary renal cell carcinoma, type 1","Histologic type: Papillary renal cell carcinoma, type 1"
+59,TCGA-3H-AB3X,t,qwen3:8b,cite,T3,not stated,"SNOMED CODES. T-28000, M-90503."
+60,TCGA-22-5474,t,qwen3:8b,cite,T2a,T3a,The tumor invades into. visceral pleura.
+61,TCGA-29-1761,histology,qwen3:8b,retrieve_cite,"Serous cystadenocarcinoma, NOS",POORLY-DIFFERENTIATED SEROUS ADENOCARCINOMA,POORLY-DIFFERENTIATED SEROUS ADENOCARCINOMA INVOLVING OVARIAN HILUM. AND UTERINE SEROSA.
+62,TCGA-VS-A8EK,t,qwen3:8b,cite,T4,not stated,Biopsy of the cervix: Invasive squamous cell carcinoma histological grade 2.
+63,TCGA-DS-A3LQ,t,qwen3:8b,cite,T3b,T4a,The cervical mass comes within 0.3 cm of the anterior inked surface and less than 0.1 cm of the posterior inked surface. The carcinoma extends to the posterior serosal surface and focally to parametrium.
+64,TCGA-VS-A9UM,t,qwen3:8b,cite,T3b,not stated,"1-""Vaginal biopsy (anterior lower third)"": Metastatic squamous cell carcinoma in vaginal corion. 2-""Cervix biopsy"": Invasive squamous cell carcinoma, histologic grade 2."
+65,TCGA-DR-A0ZL,t,llama3.1:8b,cite,T1b1,T1b,"Tib1, NO."
+66,TCGA-36-1569,histology,qwen3:8b,cite,"Serous cystadenocarcinoma, NOS",high-grade papillary serous carcinoma,"high-grade papillary serous carcinoma with numerous psammoma bodies, tumor is present in lymphatic channels."
+67,TCGA-DS-A0VL,t,qwen3:8b,retrieve_cite,T1b1,T3a,Depth of invasion 0.4 cm out 2.0 cm cervical thickness.
+68,TCGA-30-1857,grade,llama3.1:8b,cite,G3,not stated,"The specimen labeled ""#1 OMENTAL BIOPSY"". Metastatic papillary serous carcinoma consistent with ovarian origin."
+69,TCGA-CW-5580,grade,llama3.1:8b,cite,G3,not stated,"Grade 3 (of 4) renal cell carcinana,"
+70,TCGA-VS-A9UM,t,llama3.1:8b,cite,T3b,T2,The 2009 AJCC pathologic T category is T2.
+71,TCGA-B9-5156,t,qwen3:8b,retrieve_cite,T1a,T2,Tumor invades into renal capsule; perirenal fat negative for carcinoma.
+72,TCGA-BA-7269,grade,llama3.1:8b,cite,G1,G3,"Tumor histologic type/subtype: squamous cell carcinoma, well differentiated."
+73,TCGA-R6-A6KZ,grade,qwen3:8b,retrieve_cite,G3,not stated,Entire report and diagnosis completed by: Start of ADDENDUM. Page: 2. This report is issued to give Immunohistochemistry results. Immunohistochemical staining is performed in our lab on a. representative paraffin-embedded section of part A.
+74,TCGA-EA-A3QD,grade,llama3.1:8b,cite,G3,not stated,Histologic grade: Poorly differentiated.
+75,TCGA-BA-A6DG,grade,qwen3:8b,cite,G2,not stated,Invasive moderately differentiated squamous cell carcinoma.
+76,TCGA-DS-A1OD,t,llama3.1:8b,cite,T1b1,T2,"NOTE: Based on the material examined, this tumor is at least AJCC stage IB1, T1b1 NO Mx."
+77,TCGA-GC-A3OO,grade,qwen3:8b,cite,High Grade,not stated,Invasive high-grade urothelial carcinoma of urinary bladder.
+78,TCGA-23-1120,grade,qwen3:8b,retrieve_cite,G3,G2,Slide key: Slide key: G1. Anterior supracervical resection margin - 1. G2. Posterior supracervical resection margin - 1.
+79,TCGA-VS-A9UA,t,llama3.1:8b,cite,T3,not stated,PRIMARY SITE: Cervix. Biopsy of uterine cervix: - Poorly differentiated infiltrative squamous cell carcinoma. - Angiolymphatic and perineural infiltrations not observed.
+80,TCGA-VS-A9UM,t,llama3.1:8b,retrieve_cite,T3b,T3a,T3a
+81,TCGA-B9-4115,t,qwen3:8b,retrieve_cite,T1a,T3a,"Tumor size: Tumor size: There are multiple tumor nodules present, the. largest measures 4 X 3.8 X 3.0 cm. The second largest. measures 3.5 X 2.8 X 2.0 cm. Multiple smaller nodules are. also found. These are scattered throughout the renal. parenchyma. Presence/absence of multicentricity present, at least 6. confinement/non-confinement to the kidney: Extending. through the renal capsule."
+82,TCGA-AK-3427,grade,qwen3:8b,retrieve_cite,GX,not stated,Frozen Section Diagnosis: 1FS- ONCOCYTOMA PER.
+83,TCGA-2Y-A9H4,t,qwen3:8b,retrieve_cite,T1,T2,Tumor size: 3.3 x 2.5 x 1.5 cm. Tumor configuration: Circumscribed. Tumor necrosis: Not identified.
+84,TCGA-EC-A24G,grade,qwen3:8b,cite,G3,not stated,"1.
+--- END ---"
+85,TCGA-ZF-A9RD,histology,qwen3:8b,cite,Transitional cell carcinoma,"Adenocarcinoma, NOS",not stated
+86,TCGA-CG-5721,grade,qwen3:8b,cite,G3,G2,moderately differentiated
+87,TCGA-F4-6459,t,qwen3:8b,cite,T3,T3a,Tumor extent: Pericolonic tissues.
+88,TCGA-B7-5816,t,qwen3:8b,cite,T4a,not stated,t. I. I. Th. I. Adenocarcinoma. no data. 4. 0. 0. Blood draw. n/a. n/a. n/a. n/a. n/a. Cellular. Tumor %. 70. n/a.
+89,TCGA-CG-4301,grade,qwen3:8b,cite,G3,G2,not stated
+90,TCGA-A3-3367,t,qwen3:8b,retrieve_cite,T1b,T2,Tumor limited to kidney and does not extend into perinephric tissues.
+91,TCGA-P4-A5E6,histology,qwen3:8b,retrieve_cite,"Papillary adenocarcinoma, NOS","PAPILLARY RENAL CELL CARCINOMA, FUHRMAN'S NUCLEAR GRADE 3","PAPILLARY RENAL CELL CARCINOMA, FUHRMAN'S NUCLEAR GRADE 3."
+92,TCGA-DB-A4XG,grade,llama3.1:8b,cite,G3,not stated,"Preliminary Frozen Section Consultation: A. Brain, right frontal mass, biopsy: Oligodendroglioma. Hold to confirm and to grade on permanent sections."
+93,TCGA-B8-5158,grade,llama3.1:8b,cite,G4,not stated,Histologic grade (if applicable): Fuhrman nuclear grade 4 (of 4).
+94,TCGA-BQ-7059,t,qwen3:8b,cite,T1b,T1,Staging for renal cell carcinomaloncocytoma: pT1 Tumor <= 7.0 cm in greatest dimension limited to the kidney.
+95,TCGA-CZ-5463,t,qwen3:8b,cite,T2,T3a,AJCC Classification: T3a Nx MX
+96,TCGA-ZS-A9CG,t,qwen3:8b,retrieve_cite,T2,T3a,Satellite tumour present : Distance from nearest hepatic resection margin: 12mm.
+97,TCGA-BA-A6DL,grade,qwen3:8b,cite,G2,not stated,Invasive moderately differentiated squamous cell carcinoma.
+98,TCGA-DB-A4XE,grade,llama3.1:8b,cite,G3,not stated,"Anaplastic oligoastrocytoma, astrocytic. dominant (WHO grade III)."
+99,TCGA-CG-4300,grade,qwen3:8b,cite,G2,not stated,Tumor stage: pT3 pN2 (14/35) pMX;.
+100,TCGA-37-4129,t,llama3.1:8b,cite,T1b,T2,T2

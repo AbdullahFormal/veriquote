@@ -1,0 +1,101 @@
+n,reviewer_class,class_agree,group_machine,group_reviewer,note
+1,derived_from_prose,1,model,model,cervix SCC 0.8 cm depth; T derived; registry T1b1 plausible
+2,fabricated_evidence,1,model,model,quote is 'not stated'; report states pheochromocytoma
+3,model_missed,1,model,model,grade III WHO stated
+4,abstained_label_absent,1,registry,registry,no grade in report; registry GX
+5,derived_from_prose,1,model,model,outer third muscularis propria = T2b; model under-specified
+6,registry_contradicts_text,1,registry,registry,serous papillary adenocarcinoma vs serous cystadenocarcinoma (lexical)
+7,model_missed,1,model,model,moderately differentiated (tub2) stated
+8,model_missed,1,model,model,oligodendroglioma stated repeatedly
+9,registry_contradicts_text,1,registry,registry,prostate adenocarcinoma vs ICD-O acinar cell carcinoma; lexical but shares-term heuristic misses it
+10,ambiguous_multiple,1,registry,registry,two tumours pT2 and pT3
+11,scoring_artefact,0,registry,artefact,model '3/3' = FIGO grade 3 = G3; normaliser miss
+12,scoring_artefact,0,model,artefact,model 'Mucinous' for mucinous adenocarcinoma; under-specified but equivalent
+13,abstained_label_absent,0,model,registry,no grade stated; abstention correct; quote garbage triggered fabricated class first
+14,ambiguous_multiple,0,registry,registry,'nuclear grade 2-3' states two grades; extractor read only G2
+15,model_wrong,1,model,model,poorly differentiated stated; model G2
+16,both_unsupported,1,model,model,report poorly differentiated (G3); registry G4; model G2
+17,scoring_artefact,0,model,artefact,'2 (of 4)' = G2; normaliser miss
+18,derived_from_prose,1,model,model,1.5 cm thyroid no extension -> T1b derived
+19,registry_contradicts_text,1,registry,registry,serous vs serous cystadenocarcinoma (lexical)
+20,derived_from_prose,0,registry,model,extractor false positive: SNOMED code 'T-24100' read as T2
+21,abstained_label_absent,1,registry,registry,BCR form text only; no T stated
+22,fabricated_evidence,1,model,model,quote 'not stated'; poorly differentiated stated; model G2
+23,fabricated_evidence,1,model,model,quote 'not stated'; poorly differentiated stated; model G2
+24,model_wrong,0,model,model,report states paraganglioma; matcher missed registry 'extra-adrenal paraganglioma'
+25,scoring_artefact,0,model,artefact,'Grade X (Unknown)' = GX; normaliser miss
+26,both_unsupported,1,model,model,testis: spermatic cord invasion -> registry T3 plausible; model T4 not supported
+27,scoring_artefact,0,model,artefact,"'adenocarcinoma, diffuse type' = ICD-O 'Carcinoma, diffuse type'"
+28,registry_contradicts_text,1,registry,registry,report states pT1 only; registry T1a more specific (derived from size)
+29,both_unsupported,1,model,model,18 cm confined -> T2b; model T3a wrong; extractor spurious T0
+30,ambiguous_multiple,0,registry,registry,'moderately to poorly differentiated' = G2-G3 range; extractor read G2 only
+31,scoring_artefact,0,model,artefact,Latin 'adenocarcinoma tubulare' = tubular adenocarcinoma; duplicated header broke quote location
+32,scoring_artefact,0,model,artefact,'Il' is OCR for II = G2
+33,model_missed,0,registry,model,model returned no value; extractor picked T1/T2 from form text '(pT1 and pT2 tumors)'
+34,model_wrong,0,registry,model,'T3BNOMX' states T3b; model dropped substage; extractor spurious T0
+35,fabricated_evidence,1,model,model,table states T 3; quote 'T3a' not in report
+36,model_wrong,1,model,model,'pattern: tubular' stated; model under-specified
+37,abstained_label_absent,1,registry,registry,no grade stated
+38,ambiguous_multiple,1,registry,registry,G1-G2 stated
+39,model_missed,0,registry,model,report states prostate adenocarcinoma; model abstained
+40,registry_contradicts_text,0,model,registry,report grade 3 of 4; model correct per text; registry G2; normaliser missed 'grade 3 of 4'
+41,model_wrong,1,model,model,intestinal type stated; model chose NOS
+42,fabricated_evidence,1,model,model,poorly differentiated stated; model claims not mentioned
+43,model_missed,1,model,model,moderately differentiated stated
+44,ambiguous_multiple,1,registry,registry,G2-G3 stated (extractor also picked cassette label G1)
+45,model_wrong,0,model,model,duplicate of case 24
+46,model_missed,0,model,model,WHO grade III in final diagnosis; quote stitched from two sentences
+47,registry_contradicts_text,1,registry,registry,Type A/B thymoma vs thymoma type AB (lexical)
+48,abstained_label_absent,1,registry,registry,biopsy only; no T derivable
+49,fabricated_evidence,1,model,model,table states T 4; quote 'T3a' not in report
+50,abstained_label_absent,1,registry,registry,no grade stated
+51,fabricated_evidence,1,model,model,quote doubles a header; perigastric fat suggests pT3; model T3a not a gastric category
+52,registry_contradicts_text,1,registry,registry,report states pT2; registry T3
+53,registry_contradicts_text,1,registry,registry,papillary RCC type I vs papillary adenocarcinoma NOS (report even gives ICD-O 8260/3)
+54,fabricated_evidence,1,model,model,'tumor extent: pericolonic tissues' = T3; quote invented T4 text
+55,ambiguous_multiple,0,model,registry,'moderately to poorly differentiated' = G2-G3 range
+56,model_missed,1,model,model,poorly differentiated stated
+57,registry_contradicts_text,0,model,registry,report uses Smith grade B / intermediate; model quoted it; registry G2 not stated
+58,scoring_artefact,0,model,artefact,'Fuhrman grade 2 of 4' = G2
+59,both_unsupported,1,model,model,3.9 cm confined -> T1a; model T2 wrong
+60,registry_contradicts_text,1,registry,registry,duplicate of case 52
+61,scoring_artefact,0,model,artefact,'Il' is OCR for II = G2
+62,model_missed,1,model,model,glioblastoma multiforme stated
+63,derived_from_prose,1,model,model,no grade stated; model invented G2
+64,ambiguous_multiple,1,registry,registry,grade 3-4 of 4 stated
+65,abstained_label_absent,1,registry,registry,'anaplastic transformation of low grade' - no explicit grade
+66,registry_contradicts_text,0,registry,registry,table row gives T 2; registry T1; model abstained
+67,model_missed,0,registry,model,duplicate of case 39
+68,model_wrong,1,model,model,pT2a2 stated; model dropped substage
+69,ambiguous_multiple,1,registry,registry,'pT3a/b' stated
+70,abstained_label_absent,1,registry,registry,no T stated or derivable from text given
+71,model_missed,0,registry,model,'WHO grade III astrocytoma' = anaplastic astrocytoma; model abstained
+72,fabricated_evidence,1,model,model,quote 'not stated'; report says mixed oligoastrocytoma
+73,model_wrong,1,model,model,pT1b stated; model T1
+74,derived_from_prose,0,registry,model,1.5 cm tongue -> T1; extractor picked T1/T2 from form text
+75,derived_from_prose,1,model,model,quote about nodal metastasis; model T3a unsupported
+76,model_wrong,0,model,model,'urothelial carcinoma' = transitional cell carcinoma (synonym missed); model said adenocarcinoma
+77,registry_contradicts_text,1,registry,registry,grade 3 of 4 stated; registry G2
+78,both_unsupported,1,model,model,2.4 cm tonsil -> T2; neither registry T1 nor model T3a supported
+79,model_missed,0,registry,model,'weakly differentiated' (translation of poorly differentiated) = G3; model abstained
+80,model_wrong,0,model,model,report states adenocarcinoma diffuse type; model lymphoepithelioid
+81,both_unsupported,1,model,model,no explicit grade in excerpt; neither value supported
+82,scoring_artefact,0,model,artefact,'Il' is OCR for II = G2
+83,model_wrong,1,model,model,pT4a stated; model dropped substage
+84,registry_contradicts_text,1,registry,registry,pT2b stated; registry T3
+85,fabricated_evidence,1,model,model,model T4 unsupported; quote stitched
+86,ambiguous_multiple,1,registry,registry,poorly differentiated/undifferentiated = G3/G4
+87,model_wrong,1,model,model,acinar adenocarcinoma stated; model NOS
+88,scoring_artefact,0,model,artefact,'Moderate' differentiation = G2
+89,abstained_label_absent,1,registry,registry,biopsy; no T stated
+90,derived_from_prose,1,model,model,subserosa -> T3; model T3a
+91,registry_contradicts_text,1,registry,registry,report suggests low grade with anaplastic change; registry G3 not stated
+92,scoring_artefact,0,model,artefact,'pT3N0' contains T3; normaliser did not strip N
+93,scoring_artefact,0,model,artefact,'T1b(m)' = T1b with multifocal suffix
+94,model_missed,1,model,model,poorly differentiated stated
+95,fabricated_evidence,1,model,model,quote 'not stated'; report states epithelioid mesothelioma
+96,both_unsupported,1,model,model,3.0 cm confined -> T1a; model T2; extractor spurious T0/T7
+97,model_wrong,1,model,model,well differentiated stated; model G3
+98,model_wrong,0,model,model,"'adenocarcinoma, mixed subtype' stated; quote garbled by table layout"
+99,ambiguous_multiple,0,model,registry,"report states serous, clear cell and undifferentiated features"
+100,registry_contradicts_text,1,registry,registry,grade 2 stated; registry G1

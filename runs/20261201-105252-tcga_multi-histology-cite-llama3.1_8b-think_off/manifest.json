@@ -1,0 +1,67 @@
+{
+  "run_id": "20261201-105252-tcga_multi-histology-cite-llama3.1_8b-think_off",
+  "name": "tcga_multi-histology-cite-llama3.1_8b-think_off",
+  "status": "complete",
+  "started_utc": "2026-12-01T10:52:52.832011+00:00",
+  "elapsed_s": 1154.8,
+  "n_records": 500,
+  "config": {
+    "field": "histology",
+    "condition": "cite",
+    "model": "llama3.1:8b",
+    "n": 500,
+    "split": "all",
+    "seed": 0,
+    "top_k": 3,
+    "chunk_target": 700,
+    "workers": 2,
+    "think": "off",
+    "dataset": "tcga_multi",
+    "retriever": "bm25",
+    "resume": true,
+    "cohort_size": 3226,
+    "sampled": 500,
+    "model_fingerprint": {
+      "model": "llama3.1:8b",
+      "digest": null,
+      "family": "llama",
+      "parameter_size": "8.0B",
+      "quantization_level": "Q4_K_M",
+      "seed": 0,
+      "temperature": 0.0,
+      "num_ctx": 8192,
+      "think": false,
+      "timeout_s": 90,
+      "num_predict": 512
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "The extracted value, or \"not stated\" if absent."
+        },
+        "evidence": {
+          "type": "string",
+          "description": "Verbatim quote from the report supporting the value. Copy exactly; do not paraphrase."
+        }
+      },
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "system_prompt": "You are reading a pathology report and extracting a single structured field. Answer only from the report. Do not infer, estimate, or use outside medical knowledge to fill gaps."
+  },
+  "git": {
+    "sha": "a09c5603299bc25f7c1d9635be54bb9b1b353cc6",
+    "dirty": true
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "exact_match": 0.672,
+  "evidence_located": 0.982
+}

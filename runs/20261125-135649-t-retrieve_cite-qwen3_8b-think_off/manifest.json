@@ -1,0 +1,65 @@
+{
+  "run_id": "20261125-135649-t-retrieve_cite-qwen3_8b-think_off",
+  "name": "t-retrieve_cite-qwen3_8b-think_off",
+  "status": "complete",
+  "started_utc": "2026-11-25T13:56:49.490935+00:00",
+  "elapsed_s": 895.4,
+  "n_records": 500,
+  "config": {
+    "field": "t",
+    "condition": "retrieve_cite",
+    "model": "qwen3:8b",
+    "n": 500,
+    "split": "val",
+    "seed": 0,
+    "top_k": 3,
+    "chunk_target": 1400,
+    "workers": 2,
+    "think": "off",
+    "resume": false,
+    "cohort_size": 927,
+    "sampled": 500,
+    "model_fingerprint": {
+      "model": "qwen3:8b",
+      "digest": null,
+      "family": "qwen3",
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M",
+      "seed": 0,
+      "temperature": 0.0,
+      "num_ctx": 8192,
+      "think": false,
+      "timeout_s": 90,
+      "num_predict": 512
+    },
+    "json_schema": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "description": "The extracted value, or \"not stated\" if absent."
+        },
+        "evidence": {
+          "type": "string",
+          "description": "Verbatim quote from the report supporting the value. Copy exactly; do not paraphrase."
+        }
+      },
+      "required": [
+        "value",
+        "evidence"
+      ],
+      "additionalProperties": false
+    },
+    "system_prompt": "You are reading a pathology report and extracting a single structured field. Answer only from the report. Do not infer, estimate, or use outside medical knowledge to fill gaps."
+  },
+  "git": {
+    "sha": "b0be84c00333e34b2f8fb4d08044f752c8600d16",
+    "dirty": true
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26300-SP0"
+  },
+  "exact_match": 0.63,
+  "evidence_located": 0.974
+}

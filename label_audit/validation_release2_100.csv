@@ -1,0 +1,101 @@
+n,barcode,field,registry_value,status,reviewer_status,note
+1,TCGA-F2-A44H,grade,G2,stated,stated,Histologic grade: moderately differentiated
+2,TCGA-L5-A8NH,grade,GX,contradicted,contradicted,poorly differentiated adenocarcinoma; registry GX
+3,TCGA-EM-A3O8,t,T1b,ambiguous,stated,synoptic 'Primary Tumor (pT): pT1b'; nodule labels T1/T2 are not stages
+4,TCGA-55-6980,t,T1,stated,stated,EXTENT OF INVASION: pT1
+5,TCGA-FD-A43S,histology,Transitional cell carcinoma,term_absent,named,urothelial carcinoma = transitional cell carcinoma
+6,TCGA-D1-A15X,grade,High Grade,ambiguous,stated,FIGO grade III (of III) serous = high grade
+7,TCGA-69-7765,t,T4,stated,stated,p stage IIIA (T4 N0 MX)
+8,TCGA-WL-A834,t,T1b1,ambiguous,contradicted,pT1a1N1; registry T1b1 (option list ignored)
+9,TCGA-V1-A9ZR,t,T4,contradicted,contradicted,AJCC/UICC stage pT3bN0; registry T4
+10,TCGA-VQ-A94P,grade,GX,contradicted,contradicted,Histologic grade III poorly differentiated; registry GX
+11,TCGA-IQ-A61E,grade,G2,ambiguous,ambiguous,G2: moderately differentiated to poorly differentiated
+12,TCGA-YC-A9TC,histology,Transitional cell carcinoma,term_absent,named,urothelial carcinoma = transitional cell carcinoma
+13,TCGA-12-1598,histology,Glioblastoma,term_present,named,glioblastoma
+14,TCGA-AJ-A3NE,grade,G3,ambiguous,ambiguous,"moderately to poorly differentiated, FIGO grade II-III"
+15,TCGA-BP-4349,t,T1a,contradicted,contradicted,report states pT1; registry T1a not written
+16,TCGA-61-2097,histology,"Serous cystadenocarcinoma, NOS",term_absent,named,mixed papillary serous and endometrioid adenocarcinoma (serous named)
+17,TCGA-DD-A114,grade,G3,ambiguous,stated,Grade 3 (of 4) HCC; hepatitis grade 2 is another scale
+18,TCGA-KC-A4BL,t,T2c,absent,absent,no T category in the report
+19,TCGA-C5-A907,grade,G2,contradicted,ambiguous,moderate to poorly differentiated
+20,TCGA-C5-A7UC,grade,G3,ambiguous,stated,poorly differentiated; nuclear grade G3
+21,TCGA-22-4593,histology,"Squamous cell carcinoma, NOS",term_present,named,squamous cell carcinoma
+22,TCGA-2Y-A9H0,grade,G1,absent,stated,well differentiated (OCR)
+23,TCGA-BP-5190,grade,G3,ambiguous,stated,Fuhrman nuclear grade III/IV
+24,TCGA-AG-3742,t,T1,contradicted,contradicted,pT3 pN2; registry T1
+25,TCGA-P5-A5F1,grade,G2,absent,absent,form column 'Grade' with values n/a
+26,TCGA-ET-A40S,t,T2,stated,stated,PRIMARY TUMOR: pT2
+27,TCGA-CV-7095,histology,"Squamous cell carcinoma, NOS",term_present,named,squamous cell carcinoma
+28,TCGA-HT-7603,grade,G2,stated,stated,WHO grade II
+29,TCGA-HU-8238,t,T3,ambiguous,stated,Depth of tumor invasion: T3 (blocks 'T1-6' are labels)
+30,TCGA-CN-5373,t,T1,stated,stated,PATHOLOGIC STAGE: T1 N0 MX
+31,TCGA-85-A512,t,T1b,absent,absent,checklist has no T category
+32,TCGA-C5-A1MN,histology,"Squamous cell carcinoma, NOS",term_present,named,squamous cell carcinoma
+33,TCGA-BS-A0WQ,grade,G2,contradicted,contradicted,Histologic grade: Grade 1 / G1; registry G2
+34,TCGA-IG-A97I,histology,"Squamous cell carcinoma, NOS",term_present,named,squamous cell carcinoma
+35,TCGA-BP-4968,grade,G3,stated,stated,Fuhrman nuclear grade III/IV
+36,TCGA-DX-A6YQ,histology,Fibromyxosarcoma,term_absent,named,myxofibrosarcoma = fibromyxosarcoma (ICD-O 8811)
+37,TCGA-2W-A8YY,grade,G3,stated,stated,G3 = high grade
+38,TCGA-AP-A0LG,grade,G3,contradicted,contradicted,FIGO grade II; nuclear grade 2-3 is a separate scale; registry G3
+39,TCGA-BP-4989,grade,G3,stated,stated,Fuhrman nuclear grade III/IV
+40,TCGA-CZ-5453,t,T2,ambiguous,stated,AJCC T2 NX MX
+41,TCGA-DJ-A2QC,t,T2,absent,absent,no T category in the report
+42,TCGA-A3-A8OW,t,T3a,stated,stated,Primary tumor: pT3a
+43,TCGA-E2-A105,t,T2,ambiguous,ambiguous,bilateral tumours: pT1c (right) and pT2 (left)
+44,TCGA-E2-A574,histology,"Infiltrating duct carcinoma, NOS",term_present,named,invasive ductal carcinoma
+45,TCGA-FY-A3R7,histology,"Papillary adenocarcinoma, NOS",term_absent,named,papillary thyroid carcinoma
+46,TCGA-D1-A0ZU,grade,G2,ambiguous,ambiguous,"three foci: FIGO grade II, III and I"
+47,TCGA-AA-3861,t,T3,ambiguous,stated,pT3 for the 1st tumour; pT1 is a separate polyp
+48,TCGA-EJ-7789,t,T3a,stated,stated,pT3a (synoptic and diagnosis)
+49,TCGA-D1-A16D,grade,G2,contradicted,contradicted,FIGO grade I (of III); registry G2
+50,TCGA-XF-AAN4,t,T3b,contradicted,stated,pTis T3b N0 MX (Tis is the in-situ component)
+51,TCGA-SW-A7EA,grade,GX,contradicted,contradicted,undifferentiated diffuse-type adenocarcinoma; registry GX
+52,TCGA-RY-A845,grade,G2,stated,stated,WHO grade II
+53,TCGA-23-2078,grade,G3,ambiguous,stated,high-grade (grade 3) serous; leiomyoma atypia and dysplasia are other scales
+54,TCGA-AN-A0FN,t,T1c,contradicted,contradicted,form 'T Stage: 1'; registry T1c not written
+55,TCGA-L5-A8NM,grade,GX,absent,absent,no grade in the report; registry GX
+56,TCGA-DD-AAE0,t,T3a,contradicted,absent,"no T category; 'T1-3' are block labels, fibrosis stage is not T"
+57,TCGA-DD-AAVY,t,T3,ambiguous,ambiguous,"Pathologic stage: AJCC (pT3), (pT4)"
+58,TCGA-A2-A1FZ,t,T2,contradicted,absent,no T category in the report
+59,TCGA-CV-7103,grade,G2,absent,stated,moderately differentiated; FS dysplasia is another scale
+60,TCGA-A3-3357,grade,G3,stated,stated,Fuhrman grade 3/4
+61,TCGA-EU-5907,t,T3a,stated,stated,EXTENT OF INVASION: T3a
+62,TCGA-AX-A3G1,grade,G3,absent,stated,FIGO 3
+63,TCGA-FD-A3N6,histology,Transitional cell carcinoma,term_absent,named,urothelial carcinoma = transitional cell carcinoma
+64,TCGA-AP-A05H,grade,G3,absent,absent,no grade in the report
+65,TCGA-24-1469,grade,G3,stated,stated,poorly differentiated (G3)
+66,TCGA-AG-3726,t,T2,contradicted,contradicted,G2 pT3 pN0; registry T2
+67,TCGA-RD-A7BW,grade,G3,stated,stated,poorly differentiated
+68,TCGA-BP-5173,t,T1a,absent,absent,no T category in the report
+69,TCGA-DJ-A1QD,t,T2,absent,absent,no T category in the report
+70,TCGA-85-A4CN,histology,"Squamous cell carcinoma, NOS",term_present,named,squamous cell carcinoma (checklist); epidermoid carcinoma
+71,TCGA-DD-AAVZ,t,T1,ambiguous,ambiguous,"Pathologic stage: AJCC (pT1), (pT2)"
+72,TCGA-EK-A2IP,grade,G3,contradicted,contradicted,G2 moderately differentiated; CIN III is dysplasia; registry G3
+73,TCGA-D5-6539,histology,"Adenocarcinoma, NOS",term_present,named,adenocarcinoma tubulare
+74,TCGA-E9-A2JT,t,T2,absent,absent,no T category in the report
+75,TCGA-BH-A1ET,t,T1,absent,absent,no T category in the report
+76,TCGA-BP-5190,t,T1a,contradicted,contradicted,report states pT1; registry T1a not written
+77,TCGA-V4-A9EM,t,T4a,absent,absent,uveal melanoma described; no T category
+78,TCGA-3A-A9IS,grade,G1,ambiguous,stated,well differentiated / low-grade (G1)
+79,TCGA-DU-5871,grade,G2,absent,absent,no grade stated (anaplastic features discussed only)
+80,TCGA-D1-A16V,histology,"Endometrioid adenocarcinoma, NOS",term_present,named,endometrial adenocarcinoma endometrioid type
+81,TCGA-K4-A3WV,t,T2b,ambiguous,stated,TNM STAGE: pT2b
+82,TCGA-P5-A5EV,grade,G2,absent,absent,form column 'Grade' with values n/a
+83,TCGA-IB-AAUT,histology,Mucinous adenocarcinoma,term_absent,named,mucinous noncystic (colloid) carcinoma = mucinous adenocarcinoma
+84,TCGA-PN-A8MA,grade,G3,absent,absent,no tumour grade; 'nuclear score 3' only
+85,TCGA-DZ-6131,histology,"Papillary adenocarcinoma, NOS",term_absent,named,papillary renal cell carcinoma = papillary adenocarcinoma NOS
+86,TCGA-EJ-8470,t,T2c,stated,stated,TNM PATHOLOGIC STAGE: pT2c
+87,TCGA-B5-A0JT,grade,G1,stated,stated,FIGO grade 1
+88,TCGA-L5-A4OW,grade,GX,absent,absent,no grade in the report; registry GX
+89,TCGA-AX-A2H2,histology,"Serous cystadenocarcinoma, NOS",term_absent,named,serous papillary adenocarcinoma (serous named)
+90,TCGA-AR-A24W,t,T2,ambiguous,stated,invasive mass AJCC pT2; pTis is a separate DCIS focus
+91,TCGA-EM-A4G1,t,T1b,stated,stated,Primary Tumor (pT): pT1b
+92,TCGA-A5-A0GD,grade,G2,ambiguous,stated,FIGO grade II/III (grade 2 of 3); nuclear and architectural grades are separate scales
+93,TCGA-B7-A5TN,histology,"Adenocarcinoma, intestinal type",term_present,named,form: stomach intestinal ... adenocarcinoma
+94,TCGA-B0-4706,t,T3a,stated,stated,TNM HISTOLOGIC STAGE: pT3a
+95,TCGA-VQ-A927,grade,G1,contradicted,contradicted,poorly differentiated; registry G1
+96,TCGA-BP-4963,t,T1b,contradicted,contradicted,report states pT1; registry T1b not written
+97,TCGA-E9-A244,t,T2,absent,absent,checklist has no T category
+98,TCGA-V5-A7RB,grade,GX,contradicted,ambiguous,moderately to poorly differentiated; registry GX
+99,TCGA-KL-8331,t,T2,absent,absent,no T category in the report
+100,TCGA-23-1107,histology,"Serous cystadenocarcinoma, NOS",term_absent,not_named,papillary adenocarcinoma; 'serous' never written

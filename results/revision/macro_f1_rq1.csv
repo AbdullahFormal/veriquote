@@ -1,0 +1,7 @@
+model,field,n,accuracy,macro_f1,n_classes
+llama3.1:8b,grade,500,0.674,0.686,6
+qwen3:8b,grade,500,0.7,0.661,6
+llama3.1:8b,histology,500,0.76,0.712,60
+qwen3:8b,histology,500,0.716,0.689,60
+llama3.1:8b,t,500,0.678,0.825,20
+qwen3:8b,t,500,0.65,0.783,20

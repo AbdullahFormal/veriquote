@@ -1,0 +1,4 @@
+field,n_seeds,best_single_mean,best_single_sd,logistic_mean,logistic_sd,differential_evolution_mean,differential_evolution_sd,cascade@0.10_mean,cascade@0.10_sd,cascade@0.25_mean,cascade@0.25_sd,DE_vs_best_single_mean,DE_vs_best_single_sd,DE_vs_best_single_wins,DE_vs_cascade_mean,DE_vs_cascade_sd,DE_vs_cascade_wins
+grade,8,0.548,0.048,0.633,0.025,0.657,0.019,0.302,0.029,0.435,0.027,0.109,0.042,8/8,0.222,0.03,8/8
+histology,8,0.314,0.052,0.306,0.056,0.309,0.059,0.276,0.036,0.306,0.032,-0.005,0.035,3/8,0.004,0.036,4/8
+t,8,0.794,0.138,0.879,0.067,0.817,0.13,0.733,0.099,0.733,0.099,0.023,0.084,6/8,0.084,0.062,7/8

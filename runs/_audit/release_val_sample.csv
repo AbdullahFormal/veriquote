@@ -1,0 +1,101 @@
+n,barcode,field,registry_value
+1,TCGA-AN-A04A,t,T2
+2,TCGA-VS-A8EC,grade,G2
+3,TCGA-A4-A5XZ,histology,"Papillary adenocarcinoma, NOS"
+4,TCGA-A5-A0GH,grade,G3
+5,TCGA-BT-A20X,t,T4a
+6,TCGA-L5-A88S,grade,GX
+7,TCGA-D1-A17D,grade,G3
+8,TCGA-DD-AAVR,grade,G2
+9,TCGA-BT-A20P,grade,High Grade
+10,TCGA-A5-A0GQ,grade,G1
+11,TCGA-CQ-5326,t,T4a
+12,TCGA-D1-A16O,grade,G1
+13,TCGA-FY-A4B4,t,T1b
+14,TCGA-PR-A5PH,histology,"Pheochromocytoma, malignant"
+15,TCGA-A2-A0T4,t,T2
+16,TCGA-CV-7415,grade,G2
+17,TCGA-86-6851,histology,Adenocarcinoma with mixed subtypes
+18,TCGA-BG-A0MH,histology,"Endometrioid adenocarcinoma, NOS"
+19,TCGA-BS-A0U5,grade,G1
+20,TCGA-B6-A40C,t,T3
+21,TCGA-EK-A2RA,t,T2a2
+22,TCGA-AO-A0JD,histology,"Infiltrating duct carcinoma, NOS"
+23,TCGA-DD-AAVW,grade,G2
+24,TCGA-EO-A22X,grade,G3
+25,TCGA-F6-A8O3,grade,G2
+26,TCGA-EK-A2RA,grade,G3
+27,TCGA-AN-A0XU,t,T2
+28,TCGA-39-5036,t,T2
+29,TCGA-D8-A1Y0,histology,"Infiltrating duct carcinoma, NOS"
+30,TCGA-AO-A12D,t,T1c
+31,TCGA-L5-A891,grade,GX
+32,TCGA-FV-A495,t,T2
+33,TCGA-F7-A61W,t,T2
+34,TCGA-CV-6948,grade,G2
+35,TCGA-5P-A9JY,histology,"Papillary adenocarcinoma, NOS"
+36,TCGA-S3-AA14,histology,"Infiltrating duct carcinoma, NOS"
+37,TCGA-AA-3841,t,T3
+38,TCGA-VD-AA8N,histology,Mixed epithelioid and spindle cell melanoma
+39,TCGA-CV-7255,grade,G2
+40,TCGA-FU-A3HY,grade,G2
+41,TCGA-BP-4981,grade,G3
+42,TCGA-DD-AAW3,grade,G2
+43,TCGA-EM-A1YE,histology,"Papillary carcinoma, follicular variant"
+44,TCGA-WA-A7H4,grade,G3
+45,TCGA-AA-3971,t,T3
+46,TCGA-CU-A3QU,t,T2b
+47,TCGA-63-7020,t,T1
+48,TCGA-MA-AA41,grade,G2
+49,TCGA-EL-A3CU,histology,"Papillary adenocarcinoma, NOS"
+50,TCGA-DB-A64Q,grade,G2
+51,TCGA-DE-A7U5,t,T2
+52,TCGA-A4-7585,histology,"Papillary adenocarcinoma, NOS"
+53,TCGA-64-1676,t,T1a
+54,TCGA-CJ-4878,t,T3a
+55,TCGA-KL-8342,t,T2b
+56,TCGA-BP-4790,t,T1a
+57,TCGA-EI-6881,histology,Adenocarcinoma in tubulovillous adenoma
+58,TCGA-4G-AAZR,t,T2a
+59,TCGA-CZ-5986,histology,"Clear cell adenocarcinoma, NOS"
+60,TCGA-HT-A616,grade,G2
+61,TCGA-XP-A8T8,t,T1
+62,TCGA-CJ-6031,grade,G3
+63,TCGA-CJ-4903,t,T1b
+64,TCGA-DD-AADK,grade,G3
+65,TCGA-QH-A65R,grade,G3
+66,TCGA-CH-5794,t,T2b
+67,TCGA-AR-A24R,histology,"Infiltrating duct carcinoma, NOS"
+68,TCGA-CR-7390,grade,G2
+69,TCGA-CN-4722,grade,G1
+70,TCGA-EO-A1Y8,grade,G3
+71,TCGA-MP-A4T6,histology,"Adenocarcinoma, NOS"
+72,TCGA-CG-5722,grade,G3
+73,TCGA-BH-A18I,t,T1c
+74,TCGA-VG-A8LO,grade,GB
+75,TCGA-A8-A07J,t,T2
+76,TCGA-EJ-5499,histology,Acinar cell carcinoma
+77,TCGA-L5-A8NE,grade,GX
+78,TCGA-CQ-7072,grade,G3
+79,TCGA-HC-7209,t,T2c
+80,TCGA-AG-3881,histology,Mucinous adenocarcinoma
+81,TCGA-SX-A71S,t,T1
+82,TCGA-J9-A8CK,t,T3a
+83,TCGA-73-4677,t,T2a
+84,TCGA-D8-A143,histology,"Infiltrating duct carcinoma, NOS"
+85,TCGA-BJ-A0ZH,t,T2
+86,TCGA-MK-A4N7,t,T2
+87,TCGA-BP-5170,histology,"Clear cell adenocarcinoma, NOS"
+88,TCGA-S9-A6WD,grade,G3
+89,TCGA-EK-A2RD,t,T1b1
+90,TCGA-JW-A5VL,grade,G1
+91,TCGA-AR-A1AO,t,T1
+92,TCGA-BR-A4J5,grade,G3
+93,TCGA-HT-7468,grade,G3
+94,TCGA-85-A4QR,t,T2a
+95,TCGA-BR-7197,grade,GX
+96,TCGA-DD-AAW3,t,T1
+97,TCGA-A5-A0GE,grade,G2
+98,TCGA-EI-6511,t,T3
+99,TCGA-CZ-4863,t,T3b
+100,TCGA-A2-A0CV,t,T2

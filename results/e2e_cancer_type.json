@@ -1,0 +1,410 @@
+{
+ "llama3.1:8b|grade": {
+  "n": 446,
+  "projects": 12,
+  "projects_unseen_in_val": 0,
+  "recipes": {
+   "rule": {
+    "fpr": 0.0,
+    "recall": 0.54,
+    "flagged": 0.211,
+    "accepted_accuracy": 0.773,
+    "auroc_per_project": {
+     "k": 8,
+     "median": 0.807,
+     "min": 0.545,
+     "max": 0.955
+    }
+   },
+   "clin+rule": {
+    "fpr": 0.165,
+    "recall": 0.684,
+    "flagged": 0.368,
+    "accepted_accuracy": 0.805,
+    "auroc_per_project": {
+     "k": 8,
+     "median": 0.836,
+     "min": 0.581,
+     "max": 0.992
+    }
+   },
+   "gen+rule": {
+    "fpr": 0.103,
+    "recall": 0.649,
+    "flagged": 0.316,
+    "accepted_accuracy": 0.8,
+    "auroc_per_project": {
+     "k": 8,
+     "median": 0.823,
+     "min": 0.506,
+     "max": 0.992
+    }
+   },
+   "alg1": {
+    "fpr": 0.074,
+    "recall": 0.753,
+    "flagged": 0.339,
+    "accepted_accuracy": 0.854,
+    "auroc_per_project": {
+     "k": 8,
+     "median": 0.919,
+     "min": 0.633,
+     "max": 1.0
+    }
+   },
+   "judge+rule": {
+    "fpr": 0.022,
+    "recall": 0.592,
+    "flagged": 0.244,
+    "accepted_accuracy": 0.789,
+    "auroc_per_project": {
+     "k": 8,
+     "median": 0.869,
+     "min": 0.632,
+     "max": 0.992
+    }
+   }
+  },
+  "accuracy": 0.61
+ },
+ "llama3.1:8b|histology": {
+  "n": 466,
+  "projects": 29,
+  "projects_unseen_in_val": 2,
+  "recipes": {
+   "rule": {
+    "fpr": 0.0,
+    "recall": 0.018,
+    "flagged": 0.006,
+    "accepted_accuracy": 0.648,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.5,
+     "min": 0.5,
+     "max": 0.5
+    }
+   },
+   "clin+rule": {
+    "fpr": 0.097,
+    "recall": 0.127,
+    "flagged": 0.107,
+    "accepted_accuracy": 0.651,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.437,
+     "min": 0.437,
+     "max": 0.437
+    }
+   },
+   "gen+rule": {
+    "fpr": 0.093,
+    "recall": 0.096,
+    "flagged": 0.094,
+    "accepted_accuracy": 0.645,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.401,
+     "min": 0.401,
+     "max": 0.401
+    }
+   },
+   "alg1": {
+    "fpr": 0.093,
+    "recall": 0.096,
+    "flagged": 0.094,
+    "accepted_accuracy": 0.645,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.401,
+     "min": 0.401,
+     "max": 0.401
+    }
+   },
+   "judge+rule": {
+    "fpr": 0.05,
+    "recall": 0.048,
+    "flagged": 0.049,
+    "accepted_accuracy": 0.643,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.466,
+     "min": 0.466,
+     "max": 0.466
+    }
+   }
+  },
+  "accuracy": 0.644
+ },
+ "llama3.1:8b|t": {
+  "n": 471,
+  "projects": 21,
+  "projects_unseen_in_val": 0,
+  "recipes": {
+   "rule": {
+    "fpr": 0.0,
+    "recall": 0.091,
+    "flagged": 0.03,
+    "accepted_accuracy": 0.694,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.588,
+     "min": 0.5,
+     "max": 0.675
+    }
+   },
+   "clin+rule": {
+    "fpr": 0.079,
+    "recall": 0.591,
+    "flagged": 0.246,
+    "accepted_accuracy": 0.823,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.881,
+     "min": 0.822,
+     "max": 0.94
+    }
+   },
+   "gen+rule": {
+    "fpr": 0.123,
+    "recall": 0.617,
+    "flagged": 0.285,
+    "accepted_accuracy": 0.825,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.898,
+     "min": 0.839,
+     "max": 0.956
+    }
+   },
+   "alg1": {
+    "fpr": 0.132,
+    "recall": 0.734,
+    "flagged": 0.329,
+    "accepted_accuracy": 0.87,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.898,
+     "min": 0.839,
+     "max": 0.956
+    }
+   },
+   "judge+rule": {
+    "fpr": 0.006,
+    "recall": 0.312,
+    "flagged": 0.106,
+    "accepted_accuracy": 0.748,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.893,
+     "min": 0.828,
+     "max": 0.957
+    }
+   }
+  },
+  "accuracy": 0.673
+ },
+ "qwen3:8b|grade": {
+  "n": 446,
+  "projects": 12,
+  "projects_unseen_in_val": 0,
+  "recipes": {
+   "rule": {
+    "fpr": 0.0,
+    "recall": 0.302,
+    "flagged": 0.114,
+    "accepted_accuracy": 0.701,
+    "auroc_per_project": {
+     "k": 6,
+     "median": 0.685,
+     "min": 0.52,
+     "max": 0.886
+    }
+   },
+   "clin+rule": {
+    "fpr": 0.137,
+    "recall": 0.509,
+    "flagged": 0.278,
+    "accepted_accuracy": 0.742,
+    "auroc_per_project": {
+     "k": 6,
+     "median": 0.86,
+     "min": 0.352,
+     "max": 0.973
+    }
+   },
+   "gen+rule": {
+    "fpr": 0.108,
+    "recall": 0.456,
+    "flagged": 0.24,
+    "accepted_accuracy": 0.729,
+    "auroc_per_project": {
+     "k": 6,
+     "median": 0.778,
+     "min": 0.383,
+     "max": 0.973
+    }
+   },
+   "alg1": {
+    "fpr": 0.101,
+    "recall": 0.686,
+    "flagged": 0.323,
+    "accepted_accuracy": 0.825,
+    "auroc_per_project": {
+     "k": 6,
+     "median": 0.908,
+     "min": 0.728,
+     "max": 1.0
+    }
+   },
+   "judge+rule": {
+    "fpr": 0.04,
+    "recall": 0.515,
+    "flagged": 0.22,
+    "accepted_accuracy": 0.764,
+    "auroc_per_project": {
+     "k": 6,
+     "median": 0.874,
+     "min": 0.444,
+     "max": 0.985
+    }
+   }
+  },
+  "accuracy": 0.621
+ },
+ "qwen3:8b|histology": {
+  "n": 466,
+  "projects": 29,
+  "projects_unseen_in_val": 2,
+  "recipes": {
+   "rule": {
+    "fpr": 0.0,
+    "recall": 0.0,
+    "flagged": 0.0,
+    "accepted_accuracy": 0.616,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.5,
+     "min": 0.5,
+     "max": 0.5
+    }
+   },
+   "clin+rule": {
+    "fpr": 0.185,
+    "recall": 0.201,
+    "flagged": 0.191,
+    "accepted_accuracy": 0.621,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.458,
+     "min": 0.458,
+     "max": 0.458
+    }
+   },
+   "gen+rule": {
+    "fpr": 0.139,
+    "recall": 0.19,
+    "flagged": 0.159,
+    "accepted_accuracy": 0.63,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.37,
+     "min": 0.37,
+     "max": 0.37
+    }
+   },
+   "alg1": {
+    "fpr": 0.139,
+    "recall": 0.19,
+    "flagged": 0.159,
+    "accepted_accuracy": 0.63,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.37,
+     "min": 0.37,
+     "max": 0.37
+    }
+   },
+   "judge+rule": {
+    "fpr": 0.021,
+    "recall": 0.089,
+    "flagged": 0.047,
+    "accepted_accuracy": 0.633,
+    "auroc_per_project": {
+     "k": 1,
+     "median": 0.49,
+     "min": 0.49,
+     "max": 0.49
+    }
+   }
+  },
+  "accuracy": 0.616
+ },
+ "qwen3:8b|t": {
+  "n": 471,
+  "projects": 21,
+  "projects_unseen_in_val": 0,
+  "recipes": {
+   "rule": {
+    "fpr": 0.0,
+    "recall": 0.062,
+    "flagged": 0.021,
+    "accepted_accuracy": 0.675,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.547,
+     "min": 0.5,
+     "max": 0.594
+    }
+   },
+   "clin+rule": {
+    "fpr": 0.17,
+    "recall": 0.806,
+    "flagged": 0.386,
+    "accepted_accuracy": 0.893,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.872,
+     "min": 0.822,
+     "max": 0.922
+    }
+   },
+   "gen+rule": {
+    "fpr": 0.154,
+    "recall": 0.775,
+    "flagged": 0.365,
+    "accepted_accuracy": 0.88,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.88,
+     "min": 0.865,
+     "max": 0.894
+    }
+   },
+   "alg1": {
+    "fpr": 0.158,
+    "recall": 0.825,
+    "flagged": 0.384,
+    "accepted_accuracy": 0.903,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.884,
+     "min": 0.865,
+     "max": 0.903
+    }
+   },
+   "judge+rule": {
+    "fpr": 0.135,
+    "recall": 0.806,
+    "flagged": 0.363,
+    "accepted_accuracy": 0.897,
+    "auroc_per_project": {
+     "k": 2,
+     "median": 0.826,
+     "min": 0.786,
+     "max": 0.865
+    }
+   }
+  },
+  "accuracy": 0.66
+ }
+}

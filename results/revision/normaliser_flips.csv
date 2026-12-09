@@ -1,0 +1,151 @@
+model,field,condition,gold,predicted
+qwen3:8b,t,direct,T3,pT3N0
+qwen3:8b,t,direct,T2,"T2,NOS"
+qwen3:8b,t,direct,T2,"T2,NOS"
+qwen3:8b,t,direct,T2c,T2cN1M0
+qwen3:8b,t,direct,T1,"T1,NOS"
+qwen3:8b,t,direct,T2,"T2,NOS"
+qwen3:8b,t,cite,T3,T3NOMX
+qwen3:8b,t,cite,T1c,pT1c(m)
+qwen3:8b,t,cite,T2,"T2,NOS"
+qwen3:8b,t,cite,T2,"T2,NOS"
+qwen3:8b,t,cite,T4a,pT4a (m)
+qwen3:8b,t,cite,T2,T2(m)
+qwen3:8b,t,cite,T2c,T2cN1MX
+qwen3:8b,t,cite,T1b,T1b(m)
+qwen3:8b,t,cite,T1,"T1,NOS"
+qwen3:8b,t,cite,T2,"T2,NOS"
+qwen3:8b,t,retrieve_cite,T1c,pT1c(m)
+qwen3:8b,t,retrieve_cite,T3,pT3N0
+qwen3:8b,t,retrieve_cite,T2,"T2,NOS"
+qwen3:8b,t,retrieve_cite,T2,"T2,NOS"
+qwen3:8b,t,retrieve_cite,T4a,pT4a (m)
+qwen3:8b,t,retrieve_cite,T3b,T3bN0M0
+qwen3:8b,t,retrieve_cite,T2c,T2CNXMX
+qwen3:8b,t,retrieve_cite,T3b,pT3bR1
+qwen3:8b,t,retrieve_cite,T1,"T1,NOS"
+qwen3:8b,t,retrieve_cite,T2,"T2,NOS"
+qwen3:8b,grade,direct,G2,Il
+qwen3:8b,grade,cite,G2,Il
+qwen3:8b,grade,cite,G2,Fuhrman grade 2 of 4
+qwen3:8b,grade,cite,G3,Grade 3 (of 4)
+qwen3:8b,grade,cite,G2,Il
+qwen3:8b,grade,cite,G3,FIGO GRADE 3
+qwen3:8b,grade,cite,G1,FIGO grade 1
+qwen3:8b,grade,cite,G3,grade 3/3
+qwen3:8b,grade,retrieve_cite,G2,Il
+qwen3:8b,grade,retrieve_cite,G2,FIGO GRADE 2
+qwen3:8b,grade,retrieve_cite,G2,Fuhrman grade 2 of 4
+qwen3:8b,grade,retrieve_cite,G1,FIGO GRADE 1
+qwen3:8b,grade,retrieve_cite,G3,grade 3/3
+qwen3:8b,grade,retrieve_cite,G2,grade 2 of 4
+qwen3:8b,grade,retrieve_cite,G2,Moderate
+llama3.1:8b,t,direct,T1c,T1c(m)
+llama3.1:8b,t,direct,T1c,T1c(m)
+llama3.1:8b,t,direct,T1a,pT1anO
+llama3.1:8b,t,direct,T2,T2(m)
+llama3.1:8b,t,direct,T1b,T1b(m)
+llama3.1:8b,t,direct,T1a,T1a(m)
+llama3.1:8b,t,direct,T1c,T1c(m)
+llama3.1:8b,t,direct,T2,"T2,NOS"
+llama3.1:8b,t,cite,T1c,T1c(m)
+llama3.1:8b,t,cite,T2,"T2,NOS"
+llama3.1:8b,t,cite,T2,"T2,NOS"
+llama3.1:8b,t,cite,T1c,T1c(m)
+llama3.1:8b,t,cite,T1a,pT1anO
+llama3.1:8b,t,cite,T2,pT2(m)
+llama3.1:8b,t,cite,T1b,T1b(m)
+llama3.1:8b,t,cite,T1a,pT1a (m)
+llama3.1:8b,t,cite,T1c,T1c(m)
+llama3.1:8b,t,cite,T1,"T1,NOS"
+llama3.1:8b,t,cite,T2,"T2,NOS"
+llama3.1:8b,t,retrieve_cite,T1c,T1c(m)
+llama3.1:8b,t,retrieve_cite,T2,"T2,NOS"
+llama3.1:8b,t,retrieve_cite,T2,"T2,NOS"
+llama3.1:8b,t,retrieve_cite,T1a,pT1anO
+llama3.1:8b,t,retrieve_cite,T1,"T1,NOS"
+llama3.1:8b,t,retrieve_cite,T2,"T2,NOS"
+llama3.1:8b,grade,direct,G2,Il
+llama3.1:8b,grade,direct,G3,3/3
+llama3.1:8b,grade,direct,G3,3 (of 4)
+llama3.1:8b,grade,direct,G2,Il
+llama3.1:8b,grade,direct,G3,WHO III
+llama3.1:8b,grade,direct,G3,3 of 4
+llama3.1:8b,grade,direct,G2,WHO grade II
+llama3.1:8b,grade,direct,G2,WHO grade II
+llama3.1:8b,grade,direct,G2,WHO grade II
+llama3.1:8b,grade,direct,G3,3/3
+llama3.1:8b,grade,direct,G3,WHO Grade III
+llama3.1:8b,grade,direct,G2,WHO-II
+llama3.1:8b,grade,direct,G3,3/3
+llama3.1:8b,grade,direct,High Grade,WHO high-grade
+llama3.1:8b,grade,direct,G3,3 (of 4)
+llama3.1:8b,grade,direct,G3,3/3
+llama3.1:8b,grade,cite,G3,WHO grade 3
+llama3.1:8b,grade,cite,G2,Il
+llama3.1:8b,grade,cite,G2,WHO grade II
+llama3.1:8b,grade,cite,G2,Fuhrman grade 2 (of 4)
+llama3.1:8b,grade,cite,G3,3/3
+llama3.1:8b,grade,cite,G3,3 (of 4)
+llama3.1:8b,grade,cite,G2,Il
+llama3.1:8b,grade,cite,G3,WHO III
+llama3.1:8b,grade,cite,G2,Il
+llama3.1:8b,grade,cite,G2,WHO grade II
+llama3.1:8b,grade,cite,G2,Fuhrman grade 2 of 4
+llama3.1:8b,grade,cite,G3,WHO grade III
+llama3.1:8b,grade,cite,G3,WHO Grade III
+llama3.1:8b,grade,cite,G2,WHO grade II
+llama3.1:8b,grade,cite,G2,WHO grade II
+llama3.1:8b,grade,cite,G3,3/3
+llama3.1:8b,grade,cite,G3,WHO GRADE III
+llama3.1:8b,grade,cite,G3,WHO Grade 3 (of 3)
+llama3.1:8b,grade,cite,G2,WHO-II
+llama3.1:8b,grade,cite,G3,3/3
+llama3.1:8b,grade,cite,High Grade,WHO high-grade
+llama3.1:8b,grade,cite,G2,2 (of 4)
+llama3.1:8b,grade,cite,G2,WHO GRADE II
+llama3.1:8b,grade,cite,G2,Moderate
+llama3.1:8b,grade,cite,G2,WHO GRADE II
+llama3.1:8b,grade,cite,G2,WHO Grade. II
+llama3.1:8b,grade,cite,G3,3 (of 4)
+llama3.1:8b,grade,cite,G3,3/3
+llama3.1:8b,grade,cite,G3,WHO grade III
+llama3.1:8b,grade,retrieve_cite,G3,WHO grade 3
+llama3.1:8b,grade,retrieve_cite,G2,Il
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G2,WHO 2
+llama3.1:8b,grade,retrieve_cite,G3,3/3
+llama3.1:8b,grade,retrieve_cite,G2,Fuhrman nuclear grade 2
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G3,3 (of 4)
+llama3.1:8b,grade,retrieve_cite,G2,Fuhrman nuclear grade 2
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G2,Il
+llama3.1:8b,grade,retrieve_cite,G3,WHO III
+llama3.1:8b,grade,retrieve_cite,G2,Il
+llama3.1:8b,grade,retrieve_cite,G3,3 of 4
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G2,Fuhrman grade 2 of 4
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G3,WHO grade 3
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G3,3/3
+llama3.1:8b,grade,retrieve_cite,G3,WHO GRADE III
+llama3.1:8b,grade,retrieve_cite,G2,Fuhrman nuclear grade 2 (of 4)
+llama3.1:8b,grade,retrieve_cite,G3,WHO Grade 3 (of 3)
+llama3.1:8b,grade,retrieve_cite,G2,2 of 3
+llama3.1:8b,grade,retrieve_cite,G2,WHO-II
+llama3.1:8b,grade,retrieve_cite,G3,Grade 3 (of 4)
+llama3.1:8b,grade,retrieve_cite,High Grade,WHO high-grade
+llama3.1:8b,grade,retrieve_cite,G3,Fuhrman grade 3 of 4
+llama3.1:8b,grade,retrieve_cite,G2,2 (of 4)
+llama3.1:8b,grade,retrieve_cite,G2,WHO GRADE II
+llama3.1:8b,grade,retrieve_cite,G2,Moderate
+llama3.1:8b,grade,retrieve_cite,G2,WHO GRADE II
+llama3.1:8b,grade,retrieve_cite,G2,WHO Grade. II
+llama3.1:8b,grade,retrieve_cite,G3,3 (of 4)
+llama3.1:8b,grade,retrieve_cite,G2,WHO grade II
+llama3.1:8b,grade,retrieve_cite,G3,3/3
+llama3.1:8b,grade,retrieve_cite,G3,WHO grade III

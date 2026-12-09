@@ -1,0 +1,456 @@
+{
+ "rq3_cells": {
+  "llama3.1:8b|grade|cite": {
+   "n": 462,
+   "errors": 157,
+   "abstained": 103,
+   "rule": [
+    0.828,
+    0.656
+   ],
+   "clin+rule": [
+    0.874,
+    0.732
+   ],
+   "gen+rule": [
+    0.863,
+    0.732
+   ],
+   "vq+rule": [
+    0.949,
+    0.898
+   ],
+   "judge+rule": [
+    0.838,
+    0.675
+   ]
+  },
+  "llama3.1:8b|grade|retrieve_cite": {
+   "n": 462,
+   "errors": 171,
+   "abstained": 114,
+   "rule": [
+    0.833,
+    0.667
+   ],
+   "clin+rule": [
+    0.864,
+    0.731
+   ],
+   "gen+rule": [
+    0.871,
+    0.713
+   ],
+   "vq+rule": [
+    0.962,
+    0.918
+   ],
+   "judge+rule": [
+    0.848,
+    0.725
+   ]
+  },
+  "llama3.1:8b|histology|cite": {
+   "n": 408,
+   "errors": 31,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.606,
+    0.129
+   ],
+   "gen+rule": [
+    0.61,
+    0.194
+   ],
+   "vq+rule": [
+    0.61,
+    0.226
+   ],
+   "judge+rule": [
+    0.526,
+    0.0
+   ]
+  },
+  "llama3.1:8b|histology|retrieve_cite": {
+   "n": 408,
+   "errors": 35,
+   "abstained": 1,
+   "rule": [
+    0.514,
+    0.029
+   ],
+   "clin+rule": [
+    0.611,
+    0.286
+   ],
+   "gen+rule": [
+    0.632,
+    0.257
+   ],
+   "vq+rule": [
+    0.629,
+    0.257
+   ],
+   "judge+rule": [
+    0.587,
+    0.257
+   ]
+  },
+  "llama3.1:8b|t|cite": {
+   "n": 327,
+   "errors": 15,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.557,
+    0.267
+   ],
+   "gen+rule": [
+    0.655,
+    0.133
+   ],
+   "vq+rule": [
+    0.752,
+    0.4
+   ],
+   "judge+rule": [
+    0.565,
+    0.2
+   ]
+  },
+  "llama3.1:8b|t|retrieve_cite": {
+   "n": 327,
+   "errors": 55,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.884,
+    0.818
+   ],
+   "gen+rule": [
+    0.885,
+    0.8
+   ],
+   "vq+rule": [
+    0.911,
+    0.855
+   ],
+   "judge+rule": [
+    0.861,
+    0.8
+   ]
+  },
+  "qwen3:8b|grade|cite": {
+   "n": 462,
+   "errors": 117,
+   "abstained": 49,
+   "rule": [
+    0.709,
+    0.419
+   ],
+   "clin+rule": [
+    0.833,
+    0.675
+   ],
+   "gen+rule": [
+    0.831,
+    0.556
+   ],
+   "vq+rule": [
+    0.939,
+    0.863
+   ],
+   "judge+rule": [
+    0.855,
+    0.632
+   ]
+  },
+  "qwen3:8b|grade|retrieve_cite": {
+   "n": 462,
+   "errors": 138,
+   "abstained": 57,
+   "rule": [
+    0.707,
+    0.413
+   ],
+   "clin+rule": [
+    0.838,
+    0.601
+   ],
+   "gen+rule": [
+    0.837,
+    0.507
+   ],
+   "vq+rule": [
+    0.936,
+    0.855
+   ],
+   "judge+rule": [
+    0.847,
+    0.63
+   ]
+  },
+  "qwen3:8b|histology|cite": {
+   "n": 408,
+   "errors": 55,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.71,
+    0.509
+   ],
+   "gen+rule": [
+    0.735,
+    0.491
+   ],
+   "vq+rule": [
+    0.734,
+    0.491
+   ],
+   "judge+rule": [
+    0.722,
+    0.473
+   ]
+  },
+  "qwen3:8b|histology|retrieve_cite": {
+   "n": 408,
+   "errors": 57,
+   "abstained": 1,
+   "rule": [
+    0.509,
+    0.018
+   ],
+   "clin+rule": [
+    0.748,
+    0.579
+   ],
+   "gen+rule": [
+    0.742,
+    0.544
+   ],
+   "vq+rule": [
+    0.743,
+    0.544
+   ],
+   "judge+rule": [
+    0.765,
+    0.561
+   ]
+  },
+  "qwen3:8b|t|cite": {
+   "n": 327,
+   "errors": 17,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.713,
+    0.412
+   ],
+   "gen+rule": [
+    0.787,
+    0.412
+   ],
+   "vq+rule": [
+    0.854,
+    0.647
+   ],
+   "judge+rule": [
+    0.692,
+    0.412
+   ]
+  },
+  "qwen3:8b|t|retrieve_cite": {
+   "n": 327,
+   "errors": 56,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.91,
+    0.893
+   ],
+   "gen+rule": [
+    0.922,
+    0.857
+   ],
+   "vq+rule": [
+    0.948,
+    0.911
+   ],
+   "judge+rule": [
+    0.907,
+    0.857
+   ]
+  }
+ },
+ "test_split": {
+  "llama3.1:8b|grade": {
+   "n": 431,
+   "errors": 141,
+   "abstained": 68,
+   "rule": [
+    0.741,
+    0.482
+   ],
+   "clin+rule": [
+    0.779,
+    0.518
+   ],
+   "gen+rule": [
+    0.772,
+    0.574
+   ],
+   "vq+rule": [
+    0.835,
+    0.674
+   ],
+   "judge+rule": [
+    0.778,
+    0.518
+   ]
+  },
+  "llama3.1:8b|histology": {
+   "n": 370,
+   "errors": 48,
+   "abstained": 2,
+   "rule": [
+    0.521,
+    0.042
+   ],
+   "clin+rule": [
+    0.447,
+    0.208
+   ],
+   "gen+rule": [
+    0.463,
+    0.125
+   ],
+   "vq+rule": [
+    0.469,
+    0.188
+   ],
+   "judge+rule": [
+    0.554,
+    0.083
+   ]
+  },
+  "llama3.1:8b|t": {
+   "n": 324,
+   "errors": 22,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.524,
+    0.136
+   ],
+   "gen+rule": [
+    0.609,
+    0.045
+   ],
+   "vq+rule": [
+    0.682,
+    0.182
+   ],
+   "judge+rule": [
+    0.568,
+    0.227
+   ]
+  },
+  "qwen3:8b|grade": {
+   "n": 431,
+   "errors": 140,
+   "abstained": 30,
+   "rule": [
+    0.607,
+    0.214
+   ],
+   "clin+rule": [
+    0.684,
+    0.393
+   ],
+   "gen+rule": [
+    0.684,
+    0.329
+   ],
+   "vq+rule": [
+    0.782,
+    0.607
+   ],
+   "judge+rule": [
+    0.706,
+    0.421
+   ]
+  },
+  "qwen3:8b|histology": {
+   "n": 370,
+   "errors": 61,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.517,
+    0.23
+   ],
+   "gen+rule": [
+    0.544,
+    0.197
+   ],
+   "vq+rule": [
+    0.541,
+    0.197
+   ],
+   "judge+rule": [
+    0.579,
+    0.18
+   ]
+  },
+  "qwen3:8b|t": {
+   "n": 324,
+   "errors": 23,
+   "abstained": 0,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "clin+rule": [
+    0.488,
+    0.174
+   ],
+   "gen+rule": [
+    0.543,
+    0.174
+   ],
+   "vq+rule": [
+    0.599,
+    0.261
+   ],
+   "judge+rule": [
+    0.572,
+    0.217
+   ]
+  }
+ }
+}

@@ -1,0 +1,11 @@
+{
+  "run_id": "frontier-grade-cite-claude-opus-5-5",
+  "name": "frontier-grade-cite-claude-opus-5-5",
+  "field": "grade",
+  "condition": "cite",
+  "model_alias": "claude-opus-5-5",
+  "n": 200,
+  "source_run": "20260930-171057-grade-cite-qwen3_8b-think_off",
+  "cli_version": "2.1.330 (Claude Code)",
+  "note": "Claude Code CLI headless (-p), tools disabled, no session persistence; temperature/seed not exposed"
+}

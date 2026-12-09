@@ -1,0 +1,27 @@
+{
+  "run_id": "20261001-063831-judge-think-compare-t",
+  "name": "judge-think-compare-t",
+  "status": "complete",
+  "started_utc": "2026-10-01T06:38:31.477639+00:00",
+  "elapsed_s": 724.2,
+  "n_records": 50,
+  "config": {
+    "source_run": "20260930-162905-t-cite-qwen3_8b-think_off",
+    "model": "qwen3:8b",
+    "n": 50,
+    "seed": 0,
+    "workers": 2,
+    "field": "t"
+  },
+  "git": {
+    "sha": "aec900263aea3c7eebae9bb105e52874fb49e010",
+    "dirty": false
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26200-SP0"
+  },
+  "auroc_on": 0.8235,
+  "auroc_off": 0.8575,
+  "verdict_agreement": 0.86
+}

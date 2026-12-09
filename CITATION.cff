@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite them as below."
+title: "VeriQuote: code and per-record outputs"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/AbdullahFormal/veriquote"
+authors:
+  - family-names: Abdullah
+    given-names: Muhammad
+    affiliation: "Pakistan Institute of Engineering and Applied Sciences (PIEAS)"
+  - family-names: Hussain
+    given-names: Ijaz
+    affiliation: "Pakistan Institute of Engineering and Applied Sciences (PIEAS)"
+keywords:
+  - cancer registry
+  - clinical information extraction
+  - label noise
+  - large language models
+  - natural language inference
+  - pathology reports
+  - verification
+preferred-citation:
+  type: article
+  status: in-preparation
+  title: "VeriQuote: Registry Labels and Evidence-Grounded Oncology Extraction"
+  year: 2026
+  authors:
+    - family-names: Abdullah
+      given-names: Muhammad
+      affiliation: "Pakistan Institute of Engineering and Applied Sciences (PIEAS)"
+    - family-names: Hussain
+      given-names: Ijaz
+      affiliation: "Pakistan Institute of Engineering and Applied Sciences (PIEAS)"

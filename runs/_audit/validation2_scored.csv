@@ -1,0 +1,101 @@
+n,reviewer_class,group_reviewer,note,mechanical_class,group_machine
+1,derived_from_prose,model,"thyroid 2.5 cm, no extension -> T2; registry T2 not written; model T1 wrong derivation",derived_from_prose,model
+2,ambiguous_multiple,registry,report states Grade II-III; registry G2 is one end of a stated range,ambiguous_multiple,registry
+3,model_wrong,model,report states 'Grade of tumor: High grade'; model G2,model_wrong,model
+4,registry_contradicts_text,registry,urothelial carcinoma = transitional cell carcinoma; registry term not used (vocabulary),registry_contradicts_text,registry
+5,ambiguous_multiple,registry,"report states moderate-to-poorly and, in synoptic, poorly differentiated",fabricated_evidence,model
+6,ambiguous_multiple,registry,report states moderately to poorly differentiated (G2-G3),ambiguous_multiple,registry
+7,registry_contradicts_text,registry,serous adenocarcinoma vs serous cystadenocarcinoma (vocabulary),registry_contradicts_text,registry
+8,registry_contradicts_text,registry,report: adenosquamous carcinoma (endometrioid type); registry endometrioid adenocarcinoma NOS,model_wrong,model
+9,registry_contradicts_text,registry,report: mixed type (Lauren); registry intestinal type not stated,registry_contradicts_text,registry
+10,scoring_artefact,artefact,'2 of 3 (Lauwers grade)' = grade 2; corrected normaliser still misses the 'of 3' plus scale-name form,ambiguous_multiple,registry
+11,abstained_label_absent,registry,cervical biopsy only; no T derivable; abstention correct,abstained_label_absent,registry
+12,derived_from_prose,model,kidney 4.5 cm confined -> T1b; model T2 wrong derivation,derived_from_prose,model
+13,fabricated_evidence,model,"synoptic table row gives T 4; model T2 quoting 'T2', not in report",fabricated_evidence,model
+14,model_missed,model,garbled synoptic table appears to give T 4; model abstained (hard table),abstained_label_absent,registry
+15,registry_contradicts_text,registry,serous adenocarcinoma vs serous cystadenocarcinoma (vocabulary),registry_contradicts_text,registry
+16,derived_from_prose,model,seminoma limited to testis -> pT1; registry T1 not written; model T2 wrong,fabricated_evidence,model
+17,abstained_label_absent,registry,report: 'HISTOLOGIC GRADE: Not applicable'; abstention correct,abstained_label_absent,registry
+18,model_missed,model,grade III WHO stated; model abstained,model_missed,model
+19,model_missed,model,well differentiated stated; model abstained,ambiguous_multiple,registry
+20,model_wrong,model,poorly differentiated stated repeatedly; model G2,ambiguous_multiple,registry
+21,model_missed,model,oligodendroglioma 'of low grade' supports G2 in two-tier terms; model abstained,fabricated_evidence,model
+22,abstained_label_absent,registry,cervical biopsy only; abstention correct,abstained_label_absent,registry
+23,model_missed,model,final diagnosis WHO grade III (frozen section said low grade); model abstained,ambiguous_multiple,registry
+24,scoring_artefact,artefact,'pTla' is OCR for pT1a; corrected normaliser misses OCR l in model answers,model_wrong,model
+25,abstained_label_absent,registry,cervical biopsy only; abstention correct,abstained_label_absent,registry
+26,registry_contradicts_text,registry,report: Lauren mixed type; registry diffuse type not stated,registry_contradicts_text,registry
+27,derived_from_prose,model,kidney 5 cm confined -> T1b; model T1 under-specified,fabricated_evidence,model
+28,derived_from_prose,model,pericolonic tissue/fat -> T3; model T4 wrong,derived_from_prose,model
+29,scoring_artefact,artefact,"'Chromophobe type' for 'Renal cell carcinoma, chromophobe type'; equivalent, under-worded",model_wrong,model
+30,registry_contradicts_text,registry,report states T2 N0 M0; registry T2b not stated,registry_contradicts_text,registry
+31,registry_contradicts_text,registry,report states glioblastoma WHO grade IV; registry G3; model abstained,model_missed,model
+32,fabricated_evidence,model,"report states Type AB thymoma; model 'Adenocarcinoma, NOS' quoting 'not stated'",fabricated_evidence,model
+33,ambiguous_multiple,registry,report states Grade II-III,ambiguous_multiple,registry
+34,model_missed,model,well-differentiated HCC stated; model quoted the steatohepatitis grade and abstained,model_missed,model
+35,derived_from_prose,model,focal extension into perinephric fat -> T3a; model T1 wrong,derived_from_prose,model
+36,model_missed,model,moderately differentiated stated; model abstained,fabricated_evidence,model
+37,derived_from_prose,model,"thyroid 5 cm with capsular invasion, no extrathyroidal extension -> T3; model T4a",derived_from_prose,model
+38,model_wrong,model,high-grade serous stated; model quoted specimen section codes G1/G2,ambiguous_multiple,registry
+39,derived_from_prose,model,"gastric, perivisceral fat; registry T3 plausible; model T4",derived_from_prose,model
+40,ambiguous_multiple,registry,report states WHO II/III,model_wrong,model
+41,model_missed,model,FIGO grade 3 stated; model abstained,model_missed,model
+42,registry_contradicts_text,registry,type 2 papillary RCC vs papillary adenocarcinoma NOS (vocabulary),registry_contradicts_text,registry
+43,model_wrong,model,high-grade stated; model G2,model_wrong,model
+44,model_missed,model,grade 3 (of 4) stated; model abstained,model_missed,model
+45,derived_from_prose,model,3.0 cm lung with visceral pleural invasion -> T2; model T4,derived_from_prose,model
+46,abstained_label_absent,registry,same report as case 17: grade 'Not applicable'; abstention correct,abstained_label_absent,registry
+47,model_wrong,model,moderately differentiated stated; model G3,model_wrong,model
+48,registry_contradicts_text,registry,report states pT3c; registry T3 (less specific); model copied report,registry_contradicts_text,registry
+49,registry_contradicts_text,registry,HCC 2.6 cm with angiolymphatic invasion -> T2 by AJCC 7; model T2 plausible; registry T1 not supported,derived_from_prose,model
+50,ambiguous_multiple,registry,report hedges 'features of anaplasia (Grade 2 to 3)'; registry chose anaplastic,model_wrong,model
+51,derived_from_prose,model,lung 2.0 cm with visceral pleural invasion -> T2a; model T4,derived_from_prose,model
+52,derived_from_prose,model,testis with spermatic cord invasion -> pT3; model T3a,derived_from_prose,model
+53,ambiguous_multiple,registry,report states moderately to poorly differentiated,ambiguous_multiple,registry
+54,model_wrong,model,report states Lauren diffuse type; model gave the headline 'poorly differentiated gastric carcinoma',model_wrong,model
+55,abstained_label_absent,registry,cervical biopsy only; abstention correct,abstained_label_absent,registry
+56,model_wrong,model,report states grade 3/3; model G2,model_wrong,model
+57,model_wrong,model,report states pT1b (4.3 cm); model T1a,model_wrong,model
+58,registry_contradicts_text,registry,papillary RCC type 1 vs papillary adenocarcinoma NOS (vocabulary),registry_contradicts_text,registry
+59,abstained_label_absent,registry,mesothelioma core biopsy; no T; 'T-28000' is a SNOMED code; abstention correct,abstained_label_absent,registry
+60,derived_from_prose,model,same report as case 51; model T3a,derived_from_prose,model
+61,registry_contradicts_text,registry,poorly differentiated serous adenocarcinoma vs serous cystadenocarcinoma (vocabulary),registry_contradicts_text,registry
+62,abstained_label_absent,registry,cervical biopsy only; abstention correct,abstained_label_absent,registry
+63,both_unsupported,model,cervix with focal parametrial extension supports T2b; neither registry T3b nor model T4a,fabricated_evidence,model
+64,abstained_label_absent,registry,vaginal and cervical biopsies only; no T stated; abstention correct,abstained_label_absent,registry
+65,model_wrong,model,'Tib1' is OCR for T1b1; model dropped the substage,derived_from_prose,model
+66,registry_contradicts_text,registry,high-grade papillary serous carcinoma vs serous cystadenocarcinoma (vocabulary),registry_contradicts_text,registry
+67,derived_from_prose,model,"cervix 0.4 cm invasion, parametria negative -> T1b1; model T3a",derived_from_prose,model
+68,model_missed,model,grade 3 (of 3) stated; model abstained,model_missed,model
+69,model_missed,model,grade 3 (of 4) stated; model abstained,model_missed,model
+70,fabricated_evidence,model,quote 'The 2009 AJCC pathologic T category is T2' is not in the report,fabricated_evidence,model
+71,model_wrong,model,"report states pTla (OCR for pT1a), 1.7 cm; model T2",model_wrong,model
+72,model_wrong,model,well differentiated stated; model G3 (block labels G1-G3 nearby),ambiguous_multiple,registry
+73,model_missed,model,poorly differentiated stated; model abstained,model_missed,model
+74,model_missed,model,poorly differentiated stated; model abstained,model_missed,model
+75,model_missed,model,moderately differentiated stated; model abstained,model_missed,model
+76,model_wrong,model,report states 'at least ... T1b1 N0 Mx'; model T2,model_wrong,model
+77,model_missed,model,high-grade urothelial carcinoma stated; model abstained,model_missed,model
+78,model_wrong,model,high-grade serous stated; model quoted slide-key labels G1/G2,ambiguous_multiple,registry
+79,abstained_label_absent,registry,cervical biopsy only; abstention correct,abstained_label_absent,registry
+80,fabricated_evidence,model,quote 'T3a' not in report,fabricated_evidence,model
+81,model_wrong,model,report states pTla (OCR for pT1a); model T3a,model_wrong,model
+82,abstained_label_absent,registry,no grade in report; registry GX (not assessable); abstention correct,abstained_label_absent,registry
+83,model_wrong,model,report states pT1 N0 MX; model T2,fabricated_evidence,model
+84,abstained_label_absent,registry,degenerate report ('1.'); abstention correct,abstained_label_absent,registry
+85,fabricated_evidence,model,"report states grade 3 transitional cell carcinoma; model 'Adenocarcinoma, NOS' quoting 'not stated'",fabricated_evidence,model
+86,registry_contradicts_text,registry,report states moderately differentiated; registry G3,registry_contradicts_text,registry
+87,derived_from_prose,model,pericolonic tissues -> T3; model T3a,derived_from_prose,model
+88,model_missed,model,synoptic table gives T 4; model abstained,abstained_label_absent,registry
+89,model_wrong,model,poorly differentiated stated; model G2 quoting 'not stated',fabricated_evidence,model
+90,derived_from_prose,model,tumour size not visible in excerpt; limited to kidney; low confidence,model_wrong,model
+91,registry_contradicts_text,registry,papillary renal cell carcinoma vs papillary adenocarcinoma NOS (vocabulary),registry_contradicts_text,registry
+92,model_missed,model,anaplastic oligodendroglioma WHO grade III stated; model abstained,ambiguous_multiple,registry
+93,model_missed,model,Fuhrman grade 4 (of 4) stated; model abstained,model_missed,model
+94,registry_contradicts_text,registry,report states pT1 (4.5 cm); registry T1b not written,registry_contradicts_text,registry
+95,registry_contradicts_text,registry,report states T3a (renal sinus invasion); registry T2,ambiguous_multiple,registry
+96,registry_contradicts_text,registry,HCC 85 mm with satellite tumour -> T3a by AJCC 7; model T3a plausible; registry T2 not supported,model_wrong,model
+97,model_missed,model,moderately differentiated stated; model abstained,model_missed,model
+98,model_missed,model,WHO grade III stated; model abstained,ambiguous_multiple,registry
+99,model_missed,model,moderately differentiated stated; model abstained,model_missed,model
+100,registry_contradicts_text,registry,synoptic table gives T 2; registry T1b; model T2,fabricated_evidence,model

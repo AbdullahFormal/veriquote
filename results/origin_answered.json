@@ -1,0 +1,30 @@
+{
+ "t|model|nli_general": 0.892,
+ "t|model|nli_medical": 0.879,
+ "t|model|judge_score": 0.871,
+ "t|registry|nli_general": 0.587,
+ "t|registry|nli_medical": 0.533,
+ "t|registry|judge_score": 0.541,
+ "grade|model|nli_general": 0.702,
+ "grade|model|nli_medical": 0.727,
+ "grade|model|judge_score": 0.698,
+ "grade|registry|nli_general": 0.59,
+ "grade|registry|nli_medical": 0.551,
+ "grade|registry|judge_score": 0.554,
+ "histology|model|nli_general": 0.677,
+ "histology|model|nli_medical": 0.668,
+ "histology|model|judge_score": 0.649,
+ "histology|registry|nli_general": 0.589,
+ "histology|registry|nli_medical": 0.569,
+ "histology|registry|judge_score": 0.529,
+ "overall|model": {
+  "nli_general": 0.757,
+  "nli_medical": 0.758,
+  "judge_score": 0.74
+ },
+ "overall|registry": {
+  "nli_general": 0.589,
+  "nli_medical": 0.551,
+  "judge_score": 0.541
+ }
+}

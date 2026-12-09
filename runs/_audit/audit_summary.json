@@ -1,0 +1,59 @@
+{
+  "n_errors": 2100,
+  "extractor_recall": {
+    "grade": {
+      "n": 1159,
+      "recall": 0.9948,
+      "derived_excluded": 49
+    },
+    "histology": {
+      "n": 1449,
+      "recall": 0.9959,
+      "derived_excluded": 0
+    },
+    "t": {
+      "n": 1087,
+      "recall": 0.9972,
+      "derived_excluded": 107
+    }
+  },
+  "overall": {
+    "both_unsupported": 46,
+    "abstained_label_absent": 191,
+    "ambiguous_multiple": 172,
+    "registry_contradicts_text": 446,
+    "derived_from_prose": 354,
+    "model_wrong": 494,
+    "fabricated_evidence": 145,
+    "model_missed": 252
+  },
+  "by_field": {
+    "t": {
+      "both_unsupported": 32,
+      "abstained_label_absent": 91,
+      "ambiguous_multiple": 34,
+      "registry_contradicts_text": 78,
+      "derived_from_prose": 324,
+      "model_wrong": 127,
+      "fabricated_evidence": 92
+    },
+    "grade": {
+      "model_wrong": 215,
+      "model_missed": 250,
+      "ambiguous_multiple": 138,
+      "derived_from_prose": 30,
+      "abstained_label_absent": 97,
+      "registry_contradicts_text": 23,
+      "both_unsupported": 8,
+      "fabricated_evidence": 21
+    },
+    "histology": {
+      "fabricated_evidence": 32,
+      "registry_contradicts_text": 345,
+      "model_wrong": 152,
+      "both_unsupported": 6,
+      "model_missed": 2,
+      "abstained_label_absent": 3
+    }
+  }
+}

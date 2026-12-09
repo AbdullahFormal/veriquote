@@ -1,0 +1,572 @@
+{
+ "llama3.1:8b|grade": {
+  "n": 446,
+  "errors": 174,
+  "judge": "llama3.1_8b",
+  "recipes": {
+   "rule": {
+    "cost_s": 0.0,
+    "auroc": 0.77,
+    "recall_oracle": 0.54,
+    "fpr_transfer": 0.0,
+    "recall_transfer": 0.54,
+    "recall_transfer_ci": [
+     0.466,
+     0.609
+    ]
+   },
+   "clin+rule": {
+    "cost_s": 0.02,
+    "auroc": 0.836,
+    "recall_oracle": 0.632,
+    "fpr_transfer": 0.151,
+    "recall_transfer": 0.69,
+    "recall_transfer_ci": [
+     0.621,
+     0.753
+    ]
+   },
+   "gen+rule": {
+    "cost_s": 0.039,
+    "auroc": 0.827,
+    "recall_oracle": 0.655,
+    "fpr_transfer": 0.103,
+    "recall_transfer": 0.661,
+    "recall_transfer_ci": [
+     0.592,
+     0.73
+    ]
+   },
+   "alg1": {
+    "cost_s": 0.0395,
+    "auroc": 0.875,
+    "recall_oracle": 0.759,
+    "fpr_transfer": 0.077,
+    "recall_transfer": 0.747,
+    "recall_transfer_ci": [
+     0.678,
+     0.81
+    ]
+   },
+   "alg1+judge@0.10": {
+    "cost_s": 0.3094,
+    "auroc": 0.875,
+    "recall_oracle": 0.753,
+    "fpr_transfer": 0.077,
+    "recall_transfer": 0.747,
+    "recall_transfer_ci": [
+     0.678,
+     0.81
+    ]
+   },
+   "alg1+judge@0.25": {
+    "cost_s": 0.7143,
+    "auroc": 0.876,
+    "recall_oracle": 0.764,
+    "fpr_transfer": 0.048,
+    "recall_transfer": 0.741,
+    "recall_transfer_ci": [
+     0.678,
+     0.805
+    ]
+   },
+   "alg1+judge@0.50": {
+    "cost_s": 1.3891,
+    "auroc": 0.877,
+    "recall_oracle": 0.759,
+    "fpr_transfer": 0.044,
+    "recall_transfer": 0.736,
+    "recall_transfer_ci": [
+     0.672,
+     0.799
+    ]
+   },
+   "judge+rule": {
+    "cost_s": 3.42,
+    "auroc": 0.839,
+    "recall_oracle": 0.655,
+    "fpr_transfer": 0.044,
+    "recall_transfer": 0.655,
+    "recall_transfer_ci": [
+     0.586,
+     0.724
+    ]
+   }
+  }
+ },
+ "llama3.1:8b|histology": {
+  "n": 466,
+  "errors": 166,
+  "judge": "llama3.1_8b",
+  "recipes": {
+   "rule": {
+    "cost_s": 0.0,
+    "auroc": 0.509,
+    "recall_oracle": 0.018,
+    "fpr_transfer": 0.0,
+    "recall_transfer": 0.018,
+    "recall_transfer_ci": [
+     0.0,
+     0.042
+    ]
+   },
+   "clin+rule": {
+    "cost_s": 0.02,
+    "auroc": 0.477,
+    "recall_oracle": 0.133,
+    "fpr_transfer": 0.097,
+    "recall_transfer": 0.127,
+    "recall_transfer_ci": [
+     0.078,
+     0.175
+    ]
+   },
+   "gen+rule": {
+    "cost_s": 0.039,
+    "auroc": 0.459,
+    "recall_oracle": 0.096,
+    "fpr_transfer": 0.093,
+    "recall_transfer": 0.09,
+    "recall_transfer_ci": [
+     0.054,
+     0.139
+    ]
+   },
+   "alg1": {
+    "cost_s": 0.039,
+    "auroc": 0.459,
+    "recall_oracle": 0.096,
+    "fpr_transfer": 0.093,
+    "recall_transfer": 0.09,
+    "recall_transfer_ci": [
+     0.054,
+     0.139
+    ]
+   },
+   "alg1+judge@0.10": {
+    "cost_s": 0.3788,
+    "auroc": 0.46,
+    "recall_oracle": 0.096,
+    "fpr_transfer": 0.093,
+    "recall_transfer": 0.09,
+    "recall_transfer_ci": [
+     0.054,
+     0.139
+    ]
+   },
+   "alg1+judge@0.25": {
+    "cost_s": 0.8885,
+    "auroc": 0.461,
+    "recall_oracle": 0.12,
+    "fpr_transfer": 0.093,
+    "recall_transfer": 0.09,
+    "recall_transfer_ci": [
+     0.054,
+     0.139
+    ]
+   },
+   "alg1+judge@0.50": {
+    "cost_s": 1.738,
+    "auroc": 0.463,
+    "recall_oracle": 0.145,
+    "fpr_transfer": 0.083,
+    "recall_transfer": 0.108,
+    "recall_transfer_ci": [
+     0.066,
+     0.157
+    ]
+   },
+   "judge+rule": {
+    "cost_s": 3.42,
+    "auroc": 0.514,
+    "recall_oracle": 0.048,
+    "fpr_transfer": 0.05,
+    "recall_transfer": 0.048,
+    "recall_transfer_ci": [
+     0.018,
+     0.084
+    ]
+   }
+  }
+ },
+ "llama3.1:8b|t": {
+  "n": 471,
+  "errors": 154,
+  "judge": "llama3.1_8b",
+  "recipes": {
+   "rule": {
+    "cost_s": 0.0,
+    "auroc": 0.545,
+    "recall_oracle": 0.091,
+    "fpr_transfer": 0.0,
+    "recall_transfer": 0.091,
+    "recall_transfer_ci": [
+     0.045,
+     0.136
+    ]
+   },
+   "clin+rule": {
+    "cost_s": 0.02,
+    "auroc": 0.805,
+    "recall_oracle": 0.61,
+    "fpr_transfer": 0.085,
+    "recall_transfer": 0.584,
+    "recall_transfer_ci": [
+     0.506,
+     0.662
+    ]
+   },
+   "gen+rule": {
+    "cost_s": 0.039,
+    "auroc": 0.826,
+    "recall_oracle": 0.519,
+    "fpr_transfer": 0.12,
+    "recall_transfer": 0.617,
+    "recall_transfer_ci": [
+     0.545,
+     0.695
+    ]
+   },
+   "alg1": {
+    "cost_s": 0.0395,
+    "auroc": 0.838,
+    "recall_oracle": 0.519,
+    "fpr_transfer": 0.129,
+    "recall_transfer": 0.727,
+    "recall_transfer_ci": [
+     0.656,
+     0.799
+    ]
+   },
+   "alg1+judge@0.10": {
+    "cost_s": 0.3713,
+    "auroc": 0.838,
+    "recall_oracle": 0.519,
+    "fpr_transfer": 0.129,
+    "recall_transfer": 0.727,
+    "recall_transfer_ci": [
+     0.656,
+     0.799
+    ]
+   },
+   "alg1+judge@0.25": {
+    "cost_s": 0.8691,
+    "auroc": 0.838,
+    "recall_oracle": 0.519,
+    "fpr_transfer": 0.129,
+    "recall_transfer": 0.727,
+    "recall_transfer_ci": [
+     0.656,
+     0.799
+    ]
+   },
+   "alg1+judge@0.50": {
+    "cost_s": 1.6987,
+    "auroc": 0.838,
+    "recall_oracle": 0.519,
+    "fpr_transfer": 0.129,
+    "recall_transfer": 0.727,
+    "recall_transfer_ci": [
+     0.656,
+     0.799
+    ]
+   },
+   "judge+rule": {
+    "cost_s": 3.42,
+    "auroc": 0.797,
+    "recall_oracle": 0.468,
+    "fpr_transfer": 0.069,
+    "recall_transfer": 0.468,
+    "recall_transfer_ci": [
+     0.39,
+     0.545
+    ]
+   }
+  }
+ },
+ "qwen3:8b|grade": {
+  "n": 446,
+  "errors": 169,
+  "judge": "llama3.1_8b",
+  "recipes": {
+   "rule": {
+    "cost_s": 0.0,
+    "auroc": 0.651,
+    "recall_oracle": 0.302,
+    "fpr_transfer": 0.0,
+    "recall_transfer": 0.302,
+    "recall_transfer_ci": [
+     0.231,
+     0.367
+    ]
+   },
+   "clin+rule": {
+    "cost_s": 0.02,
+    "auroc": 0.742,
+    "recall_oracle": 0.456,
+    "fpr_transfer": 0.13,
+    "recall_transfer": 0.497,
+    "recall_transfer_ci": [
+     0.42,
+     0.568
+    ]
+   },
+   "gen+rule": {
+    "cost_s": 0.039,
+    "auroc": 0.749,
+    "recall_oracle": 0.432,
+    "fpr_transfer": 0.108,
+    "recall_transfer": 0.456,
+    "recall_transfer_ci": [
+     0.384,
+     0.533
+    ]
+   },
+   "alg1": {
+    "cost_s": 0.0395,
+    "auroc": 0.825,
+    "recall_oracle": 0.68,
+    "fpr_transfer": 0.097,
+    "recall_transfer": 0.68,
+    "recall_transfer_ci": [
+     0.604,
+     0.746
+    ]
+   },
+   "alg1+judge@0.10": {
+    "cost_s": 0.3424,
+    "auroc": 0.824,
+    "recall_oracle": 0.675,
+    "fpr_transfer": 0.101,
+    "recall_transfer": 0.675,
+    "recall_transfer_ci": [
+     0.598,
+     0.746
+    ]
+   },
+   "alg1+judge@0.25": {
+    "cost_s": 0.7967,
+    "auroc": 0.82,
+    "recall_oracle": 0.675,
+    "fpr_transfer": 0.101,
+    "recall_transfer": 0.675,
+    "recall_transfer_ci": [
+     0.598,
+     0.746
+    ]
+   },
+   "alg1+judge@0.50": {
+    "cost_s": 1.554,
+    "auroc": 0.813,
+    "recall_oracle": 0.657,
+    "fpr_transfer": 0.105,
+    "recall_transfer": 0.669,
+    "recall_transfer_ci": [
+     0.592,
+     0.734
+    ]
+   },
+   "judge+rule": {
+    "cost_s": 3.42,
+    "auroc": 0.723,
+    "recall_oracle": 0.503,
+    "fpr_transfer": 0.097,
+    "recall_transfer": 0.503,
+    "recall_transfer_ci": [
+     0.432,
+     0.58
+    ]
+   }
+  }
+ },
+ "qwen3:8b|histology": {
+  "n": 466,
+  "errors": 179,
+  "judge": "llama3.1_8b",
+  "recipes": {
+   "rule": {
+    "cost_s": 0.0,
+    "auroc": 0.506,
+    "recall_oracle": 0.011,
+    "fpr_transfer": 0.0,
+    "recall_transfer": 0.0,
+    "recall_transfer_ci": [
+     0.0,
+     0.0
+    ]
+   },
+   "clin+rule": {
+    "cost_s": 0.02,
+    "auroc": 0.499,
+    "recall_oracle": 0.173,
+    "fpr_transfer": 0.185,
+    "recall_transfer": 0.201,
+    "recall_transfer_ci": [
+     0.145,
+     0.263
+    ]
+   },
+   "gen+rule": {
+    "cost_s": 0.039,
+    "auroc": 0.496,
+    "recall_oracle": 0.145,
+    "fpr_transfer": 0.136,
+    "recall_transfer": 0.19,
+    "recall_transfer_ci": [
+     0.134,
+     0.246
+    ]
+   },
+   "alg1": {
+    "cost_s": 0.039,
+    "auroc": 0.496,
+    "recall_oracle": 0.145,
+    "fpr_transfer": 0.136,
+    "recall_transfer": 0.19,
+    "recall_transfer_ci": [
+     0.134,
+     0.246
+    ]
+   },
+   "alg1+judge@0.10": {
+    "cost_s": 0.3795,
+    "auroc": 0.496,
+    "recall_oracle": 0.156,
+    "fpr_transfer": 0.136,
+    "recall_transfer": 0.19,
+    "recall_transfer_ci": [
+     0.134,
+     0.246
+    ]
+   },
+   "alg1+judge@0.25": {
+    "cost_s": 0.8903,
+    "auroc": 0.496,
+    "recall_oracle": 0.156,
+    "fpr_transfer": 0.136,
+    "recall_transfer": 0.19,
+    "recall_transfer_ci": [
+     0.134,
+     0.246
+    ]
+   },
+   "alg1+judge@0.50": {
+    "cost_s": 1.7417,
+    "auroc": 0.496,
+    "recall_oracle": 0.156,
+    "fpr_transfer": 0.139,
+    "recall_transfer": 0.19,
+    "recall_transfer_ci": [
+     0.134,
+     0.246
+    ]
+   },
+   "judge+rule": {
+    "cost_s": 3.42,
+    "auroc": 0.541,
+    "recall_oracle": 0.101,
+    "fpr_transfer": 0.021,
+    "recall_transfer": 0.101,
+    "recall_transfer_ci": [
+     0.056,
+     0.145
+    ]
+   }
+  }
+ },
+ "qwen3:8b|t": {
+  "n": 471,
+  "errors": 160,
+  "judge": "llama3.1_8b",
+  "recipes": {
+   "rule": {
+    "cost_s": 0.0,
+    "auroc": 0.531,
+    "recall_oracle": 0.062,
+    "fpr_transfer": 0.0,
+    "recall_transfer": 0.062,
+    "recall_transfer_ci": [
+     0.025,
+     0.1
+    ]
+   },
+   "clin+rule": {
+    "cost_s": 0.02,
+    "auroc": 0.837,
+    "recall_oracle": 0.719,
+    "fpr_transfer": 0.17,
+    "recall_transfer": 0.806,
+    "recall_transfer_ci": [
+     0.744,
+     0.863
+    ]
+   },
+   "gen+rule": {
+    "cost_s": 0.039,
+    "auroc": 0.836,
+    "recall_oracle": 0.613,
+    "fpr_transfer": 0.158,
+    "recall_transfer": 0.775,
+    "recall_transfer_ci": [
+     0.706,
+     0.838
+    ]
+   },
+   "alg1": {
+    "cost_s": 0.0395,
+    "auroc": 0.852,
+    "recall_oracle": 0.65,
+    "fpr_transfer": 0.158,
+    "recall_transfer": 0.825,
+    "recall_transfer_ci": [
+     0.762,
+     0.881
+    ]
+   },
+   "alg1+judge@0.10": {
+    "cost_s": 0.3742,
+    "auroc": 0.851,
+    "recall_oracle": 0.65,
+    "fpr_transfer": 0.161,
+    "recall_transfer": 0.819,
+    "recall_transfer_ci": [
+     0.756,
+     0.875
+    ]
+   },
+   "alg1+judge@0.25": {
+    "cost_s": 0.8763,
+    "auroc": 0.852,
+    "recall_oracle": 0.65,
+    "fpr_transfer": 0.158,
+    "recall_transfer": 0.825,
+    "recall_transfer_ci": [
+     0.762,
+     0.881
+    ]
+   },
+   "alg1+judge@0.50": {
+    "cost_s": 1.7132,
+    "auroc": 0.854,
+    "recall_oracle": 0.65,
+    "fpr_transfer": 0.154,
+    "recall_transfer": 0.819,
+    "recall_transfer_ci": [
+     0.756,
+     0.875
+    ]
+   },
+   "judge+rule": {
+    "cost_s": 3.42,
+    "auroc": 0.832,
+    "recall_oracle": 0.519,
+    "fpr_transfer": 0.138,
+    "recall_transfer": 0.781,
+    "recall_transfer_ci": [
+     0.713,
+     0.844
+    ]
+   }
+  }
+ }
+}

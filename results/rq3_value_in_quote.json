@@ -1,0 +1,479 @@
+{
+ "by_field": {
+  "grade": {
+   "rule": [
+    0.781,
+    0.562
+   ],
+   "gen+rule": [
+    0.86,
+    0.652
+   ],
+   "vq+rule": [
+    0.942,
+    0.877
+   ],
+   "judge+rule": [
+    0.86,
+    0.69
+   ],
+   "vq_rate_answered": 0.825,
+   "err_if_vq": 0.068,
+   "err_if_not_vq": 0.73,
+   "vq+rule vs gen+rule": {
+    "diffs": [
+     0.068,
+     0.08,
+     0.092,
+     0.089
+    ],
+    "sig_up": 4,
+    "sig_down": 0
+   },
+   "vq+rule vs judge+rule": {
+    "diffs": [
+     0.091,
+     0.098,
+     0.063,
+     0.076
+    ],
+    "sig_up": 4,
+    "sig_down": 0
+   }
+  },
+  "histology": {
+   "rule": [
+    0.505,
+    0.009
+   ],
+   "gen+rule": [
+    0.628,
+    0.251
+   ],
+   "vq+rule": [
+    0.626,
+    0.249
+   ],
+   "judge+rule": [
+    0.582,
+    0.208
+   ],
+   "vq_rate_answered": 0.951,
+   "err_if_vq": 0.248,
+   "err_if_not_vq": 0.659,
+   "vq+rule vs gen+rule": {
+    "diffs": [
+     -0.001,
+     -0.002,
+     -0.001,
+     0.0
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "vq+rule vs judge+rule": {
+    "diffs": [
+     0.068,
+     0.045,
+     0.037,
+     0.029
+    ],
+    "sig_up": 1,
+    "sig_down": 0
+   }
+  },
+  "t": {
+   "rule": [
+    0.569,
+    0.139
+   ],
+   "gen+rule": [
+    0.872,
+    0.746
+   ],
+   "vq+rule": [
+    0.891,
+    0.808
+   ],
+   "judge+rule": [
+    0.852,
+    0.393
+   ],
+   "vq_rate_answered": 0.672,
+   "err_if_vq": 0.103,
+   "err_if_not_vq": 0.809,
+   "vq+rule vs gen+rule": {
+    "diffs": [
+     0.026,
+     0.018,
+     0.02,
+     0.013
+    ],
+    "sig_up": 3,
+    "sig_down": 0
+   },
+   "vq+rule vs judge+rule": {
+    "diffs": [
+     0.045,
+     0.045,
+     0.036,
+     0.03
+    ],
+    "sig_up": 4,
+    "sig_down": 0
+   }
+  }
+ },
+ "cells": [
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "n": 500,
+   "vq_rate_answered": 0.848,
+   "err_if_vq": 0.069,
+   "err_if_not_vq": 0.632,
+   "rule": [
+    0.842,
+    0.683
+   ],
+   "gen+rule": [
+    0.874,
+    0.743
+   ],
+   "vq+rule": [
+    0.943,
+    0.891
+   ],
+   "judge+rule": [
+    0.852,
+    0.705
+   ]
+  },
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "n": 500,
+   "vq_rate_answered": 0.82,
+   "err_if_vq": 0.061,
+   "err_if_not_vq": 0.677,
+   "rule": [
+    0.845,
+    0.69
+   ],
+   "gen+rule": [
+    0.879,
+    0.735
+   ],
+   "vq+rule": [
+    0.958,
+    0.91
+   ],
+   "judge+rule": [
+    0.86,
+    0.75
+   ]
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "n": 500,
+   "vq_rate_answered": 0.948,
+   "err_if_vq": 0.235,
+   "err_if_not_vq": 0.346,
+   "rule": [
+    0.504,
+    0.008
+   ],
+   "gen+rule": [
+    0.6,
+    0.157
+   ],
+   "vq+rule": [
+    0.598,
+    0.165
+   ],
+   "judge+rule": [
+    0.53,
+    0.074
+   ]
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "n": 500,
+   "vq_rate_answered": 0.956,
+   "err_if_vq": 0.239,
+   "err_if_not_vq": 0.409,
+   "rule": [
+    0.508,
+    0.016
+   ],
+   "gen+rule": [
+    0.6,
+    0.192
+   ],
+   "vq+rule": [
+    0.598,
+    0.184
+   ],
+   "judge+rule": [
+    0.552,
+    0.192
+   ]
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "n": 500,
+   "vq_rate_answered": 0.723,
+   "err_if_vq": 0.116,
+   "err_if_not_vq": 0.712,
+   "rule": [
+    0.576,
+    0.152
+   ],
+   "gen+rule": [
+    0.824,
+    0.608
+   ],
+   "vq+rule": [
+    0.85,
+    0.684
+   ],
+   "judge+rule": [
+    0.805,
+    0.259
+   ]
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "n": 500,
+   "vq_rate_answered": 0.657,
+   "err_if_vq": 0.138,
+   "err_if_not_vq": 0.81,
+   "rule": [
+    0.562,
+    0.125
+   ],
+   "gen+rule": [
+    0.85,
+    0.7
+   ],
+   "vq+rule": [
+    0.868,
+    0.785
+   ],
+   "judge+rule": [
+    0.823,
+    0.26
+   ]
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "n": 500,
+   "vq_rate_answered": 0.828,
+   "err_if_vq": 0.066,
+   "err_if_not_vq": 0.8,
+   "rule": [
+    0.714,
+    0.429
+   ],
+   "gen+rule": [
+    0.84,
+    0.585
+   ],
+   "vq+rule": [
+    0.933,
+    0.844
+   ],
+   "judge+rule": [
+    0.87,
+    0.646
+   ]
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "n": 500,
+   "vq_rate_answered": 0.802,
+   "err_if_vq": 0.076,
+   "err_if_not_vq": 0.81,
+   "rule": [
+    0.724,
+    0.447
+   ],
+   "gen+rule": [
+    0.846,
+    0.547
+   ],
+   "vq+rule": [
+    0.935,
+    0.865
+   ],
+   "judge+rule": [
+    0.859,
+    0.659
+   ]
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "n": 500,
+   "vq_rate_answered": 0.95,
+   "err_if_vq": 0.259,
+   "err_if_not_vq": 0.92,
+   "rule": [
+    0.5,
+    0.0
+   ],
+   "gen+rule": [
+    0.655,
+    0.308
+   ],
+   "vq+rule": [
+    0.653,
+    0.301
+   ],
+   "judge+rule": [
+    0.616,
+    0.267
+   ]
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "n": 500,
+   "vq_rate_answered": 0.95,
+   "err_if_vq": 0.258,
+   "err_if_not_vq": 0.96,
+   "rule": [
+    0.507,
+    0.014
+   ],
+   "gen+rule": [
+    0.656,
+    0.345
+   ],
+   "vq+rule": [
+    0.656,
+    0.345
+   ],
+   "judge+rule": [
+    0.628,
+    0.297
+   ]
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "n": 500,
+   "vq_rate_answered": 0.703,
+   "err_if_vq": 0.081,
+   "err_if_not_vq": 0.865,
+   "rule": [
+    0.572,
+    0.144
+   ],
+   "gen+rule": [
+    0.9,
+    0.833
+   ],
+   "vq+rule": [
+    0.919,
+    0.862
+   ],
+   "judge+rule": [
+    0.883,
+    0.828
+   ]
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "n": 500,
+   "vq_rate_answered": 0.604,
+   "err_if_vq": 0.077,
+   "err_if_not_vq": 0.85,
+   "rule": [
+    0.567,
+    0.134
+   ],
+   "gen+rule": [
+    0.914,
+    0.842
+   ],
+   "vq+rule": [
+    0.927,
+    0.9
+   ],
+   "judge+rule": [
+    0.896,
+    0.225
+   ]
+  }
+ ],
+ "gating_cite": [
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "acc_all": 0.634,
+   "acc_gated": 0.931,
+   "coverage_gated": 0.636,
+   "acc_gated_label_supported": 0.939
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "acc_all": 0.758,
+   "acc_gated": 0.765,
+   "coverage_gated": 0.946,
+   "acc_gated_label_supported": 0.923
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "acc_all": 0.684,
+   "acc_gated": 0.884,
+   "coverage_gated": 0.688,
+   "acc_gated_label_supported": 0.971
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "acc_all": 0.706,
+   "acc_gated": 0.934,
+   "coverage_gated": 0.724,
+   "acc_gated_label_supported": 0.949
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "acc_all": 0.708,
+   "acc_gated": 0.741,
+   "coverage_gated": 0.95,
+   "acc_gated_label_supported": 0.903
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "acc_all": 0.652,
+   "acc_gated": 0.919,
+   "coverage_gated": 0.668,
+   "acc_gated_label_supported": 0.978
+  }
+ ]
+}

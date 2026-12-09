@@ -1,0 +1,1303 @@
+{
+ "dataset": {
+  "patients": 340,
+  "report_parts": 574,
+  "median_chars": 3709
+ },
+ "rq3_label_stated": {
+  "t": {
+   "n": 333,
+   "stated": 1.0,
+   "stated_prereg_extractor": 1.0,
+   "gold_not_stated": 0
+  },
+  "grade_group": {
+   "n": 327,
+   "stated": 1.0,
+   "stated_prereg_extractor": 0.997,
+   "gold_not_stated": 8
+  }
+ },
+ "rq1": {
+  "qwen3:8b|t": {
+   "direct": {
+    "n": 333,
+    "acc": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": null
+   },
+   "cite": {
+    "n": 333,
+    "acc": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": 1.0
+   },
+   "retrieve_cite": {
+    "n": 333,
+    "acc": 0.694,
+    "ci": [
+     0.643,
+     0.742
+    ],
+    "abstained": 23,
+    "correct_abstentions": 0,
+    "quote_located": 0.973
+   },
+   "cite-direct": {
+    "diff": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "retrieve_cite-direct": {
+    "diff": -0.306,
+    "p_mcnemar": 3.944304526105059e-31
+   },
+   "retrieve_cite-cite": {
+    "diff": -0.306,
+    "p_mcnemar": 3.944304526105059e-31
+   }
+  },
+  "qwen3:8b|grade_group": {
+   "direct": {
+    "n": 335,
+    "acc": 0.97,
+    "ci": [
+     0.952,
+     0.988
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": null
+   },
+   "cite": {
+    "n": 335,
+    "acc": 0.976,
+    "ci": [
+     0.958,
+     0.991
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": 1.0
+   },
+   "retrieve_cite": {
+    "n": 335,
+    "acc": 0.973,
+    "ci": [
+     0.955,
+     0.988
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": 0.731
+   },
+   "cite-direct": {
+    "diff": 0.006,
+    "p_mcnemar": 0.5
+   },
+   "retrieve_cite-direct": {
+    "diff": 0.003,
+    "p_mcnemar": 1.0
+   },
+   "retrieve_cite-cite": {
+    "diff": -0.003,
+    "p_mcnemar": 1.0
+   }
+  },
+  "llama3.1:8b|t": {
+   "direct": {
+    "n": 333,
+    "acc": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": null
+   },
+   "cite": {
+    "n": 333,
+    "acc": 1.0,
+    "ci": [
+     1.0,
+     1.0
+    ],
+    "abstained": 0,
+    "correct_abstentions": 0,
+    "quote_located": 0.994
+   },
+   "retrieve_cite": {
+    "n": 333,
+    "acc": 0.706,
+    "ci": [
+     0.658,
+     0.754
+    ],
+    "abstained": 7,
+    "correct_abstentions": 0,
+    "quote_located": 0.943
+   },
+   "cite-direct": {
+    "diff": 0.0,
+    "p_mcnemar": 1.0
+   },
+   "retrieve_cite-direct": {
+    "diff": -0.294,
+    "p_mcnemar": 6.310887241768095e-30
+   },
+   "retrieve_cite-cite": {
+    "diff": -0.294,
+    "p_mcnemar": 6.310887241768095e-30
+   }
+  },
+  "llama3.1:8b|grade_group": {
+   "direct": {
+    "n": 335,
+    "acc": 0.964,
+    "ci": [
+     0.943,
+     0.982
+    ],
+    "abstained": 3,
+    "correct_abstentions": 2,
+    "quote_located": null
+   },
+   "cite": {
+    "n": 335,
+    "acc": 0.958,
+    "ci": [
+     0.937,
+     0.979
+    ],
+    "abstained": 3,
+    "correct_abstentions": 1,
+    "quote_located": 0.991
+   },
+   "retrieve_cite": {
+    "n": 335,
+    "acc": 0.952,
+    "ci": [
+     0.928,
+     0.973
+    ],
+    "abstained": 4,
+    "correct_abstentions": 1,
+    "quote_located": 0.896
+   },
+   "cite-direct": {
+    "diff": -0.006,
+    "p_mcnemar": 0.5
+   },
+   "retrieve_cite-direct": {
+    "diff": -0.012,
+    "p_mcnemar": 0.34375
+   },
+   "retrieve_cite-cite": {
+    "diff": -0.006,
+    "p_mcnemar": 0.7265625
+   }
+  }
+ },
+ "rq2": {
+  "qwen3:8b|t|cite": {
+   "run": "20261201-112232-checkers-20261201-062832-prad-t-cite-qwen3_8b-think_off",
+   "n": 333,
+   "errors": 0,
+   "accuracy": 1.0,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.9889124631881714,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.09992439299821854,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.0416872948408127,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0416872948408127,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0459159836173058,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0403028726577759,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.5,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    }
+   }
+  },
+  "qwen3:8b|t|retrieve_cite": {
+   "run": "20261206-091018-checkers-20261201-065844-prad-t-retrieve_cite-qwen3_8b-think_off",
+   "n": 333,
+   "errors": 102,
+   "accuracy": 0.694,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.069,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.225,
+     "accepted_accuracy": 0.745,
+     "auroc": 0.613,
+     "recall@0.10": 0.225,
+     "recall@0.05": 0.225,
+     "recall@0.20": 0.225
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.8680959939956665,
+     "flagged_share": 0.351,
+     "fpr_transfer": 0.074,
+     "recall_transfer": 0.98,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.974,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.794,
+     "recall@0.20": 1.0
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.05112577602267265,
+     "flagged_share": 0.351,
+     "fpr_transfer": 0.078,
+     "recall_transfer": 0.971,
+     "accepted_accuracy": 0.986,
+     "auroc": 0.966,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.725,
+     "recall@0.20": 0.99
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.001584471319802,
+     "flagged_share": 0.354,
+     "fpr_transfer": 0.078,
+     "recall_transfer": 0.98,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.966,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.725,
+     "recall@0.20": 0.99
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.001584471319802,
+     "flagged_share": 0.354,
+     "fpr_transfer": 0.078,
+     "recall_transfer": 0.98,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.966,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.725,
+     "recall@0.20": 0.99
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0005822136299685,
+     "flagged_share": 0.354,
+     "fpr_transfer": 0.078,
+     "recall_transfer": 0.98,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.966,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.725,
+     "recall@0.20": 0.99
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 0.4791366159915924,
+     "flagged_share": 0.354,
+     "fpr_transfer": 0.078,
+     "recall_transfer": 0.98,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.966,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.725,
+     "recall@0.20": 0.99
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.234,
+     "fpr_transfer": 0.017,
+     "recall_transfer": 0.725,
+     "accepted_accuracy": 0.89,
+     "auroc": 0.978,
+     "recall@0.10": 0.99,
+     "recall@0.05": 0.725,
+     "recall@0.20": 0.99
+    }
+   }
+  },
+  "qwen3:8b|grade_group|cite": {
+   "run": "20261201-113423-checkers-20261201-070912-prad-grade_group-cite-qwen3_8b-think_off",
+   "n": 335,
+   "errors": 8,
+   "accuracy": 0.976,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.976,
+     "auroc": 0.5,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.004932308569550514,
+     "flagged_share": 0.206,
+     "fpr_transfer": 0.196,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.989,
+     "auroc": 0.838,
+     "recall@0.10": 0.625,
+     "recall@0.05": 0.5,
+     "recall@0.20": 0.625
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0019099257187917829,
+     "flagged_share": 0.003,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.125,
+     "accepted_accuracy": 0.979,
+     "auroc": 0.703,
+     "recall@0.10": 0.375,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.5
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.000475488603115,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.901,
+     "recall@0.10": 0.75,
+     "recall@0.05": 0.625,
+     "recall@0.20": 0.75
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.000475488603115,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.899,
+     "recall@0.10": 0.75,
+     "recall@0.05": 0.625,
+     "recall@0.20": 0.75
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0004602792905644,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.901,
+     "recall@0.10": 0.75,
+     "recall@0.05": 0.625,
+     "recall@0.20": 0.75
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0004602792905644,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.903,
+     "recall@0.10": 0.75,
+     "recall@0.05": 0.625,
+     "recall@0.20": 0.75
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.024,
+     "fpr_transfer": 0.024,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.976,
+     "auroc": 0.739,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    }
+   }
+  },
+  "qwen3:8b|grade_group|retrieve_cite": {
+   "run": "20261206-092051-checkers-20261201-073005-prad-grade_group-retrieve_cite-qwen3_8b-think_off",
+   "n": 335,
+   "errors": 9,
+   "accuracy": 0.973,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.973,
+     "auroc": 0.5,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.004695297218859196,
+     "flagged_share": 0.209,
+     "fpr_transfer": 0.193,
+     "recall_transfer": 0.778,
+     "accepted_accuracy": 0.992,
+     "auroc": 0.872,
+     "recall@0.10": 0.667,
+     "recall@0.05": 0.667,
+     "recall@0.20": 0.778
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.002027509966865182,
+     "flagged_share": 0.006,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.222,
+     "accepted_accuracy": 0.979,
+     "auroc": 0.774,
+     "recall@0.10": 0.556,
+     "recall@0.05": 0.444,
+     "recall@0.20": 0.556
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.000642299593892,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.988,
+     "auroc": 0.855,
+     "recall@0.10": 0.778,
+     "recall@0.05": 0.667,
+     "recall@0.20": 0.778
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0004900573985651,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.988,
+     "auroc": 0.855,
+     "recall@0.10": 0.778,
+     "recall@0.05": 0.667,
+     "recall@0.20": 0.778
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0004602806293406,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.988,
+     "auroc": 0.855,
+     "recall@0.10": 0.778,
+     "recall@0.05": 0.667,
+     "recall@0.20": 0.778
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0004602806293406,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.015,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.988,
+     "auroc": 0.861,
+     "recall@0.10": 0.778,
+     "recall@0.05": 0.667,
+     "recall@0.20": 0.778
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.009,
+     "fpr_transfer": 0.009,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.973,
+     "auroc": 0.695,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    }
+   }
+  },
+  "llama3.1:8b|t|cite": {
+   "run": "20261201-114415-checkers-20261201-073954-prad-t-cite-llama3.1_8b-think_off",
+   "n": 333,
+   "errors": 0,
+   "accuracy": 1.0,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.19022679328918457,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.022882794961333275,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1": {
+     "val_threshold_tcga": 0.0483488105237484,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 0.0483488105237484,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 0.0483488105237484,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 0.0483488105237484,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": null,
+     "accepted_accuracy": 1.0
+    }
+   }
+  },
+  "llama3.1:8b|t|retrieve_cite": {
+   "run": "20261206-093157-checkers-20261201-080025-prad-t-retrieve_cite-llama3.1_8b-think_off",
+   "n": 333,
+   "errors": 98,
+   "accuracy": 0.706,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.021,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.071,
+     "accepted_accuracy": 0.721,
+     "auroc": 0.536,
+     "recall@0.10": 0.071,
+     "recall@0.05": 0.071,
+     "recall@0.20": 0.071
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.461516410112381,
+     "flagged_share": 0.264,
+     "fpr_transfer": 0.051,
+     "recall_transfer": 0.776,
+     "accepted_accuracy": 0.91,
+     "auroc": 0.901,
+     "recall@0.10": 0.888,
+     "recall@0.05": 0.755,
+     "recall@0.20": 0.888
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0408904068171978,
+     "flagged_share": 0.276,
+     "fpr_transfer": 0.072,
+     "recall_transfer": 0.765,
+     "accepted_accuracy": 0.905,
+     "auroc": 0.857,
+     "recall@0.10": 0.878,
+     "recall@0.05": 0.653,
+     "recall@0.20": 0.878
+    },
+    "alg1": {
+     "val_threshold_tcga": 0.4726082384586334,
+     "flagged_share": 0.312,
+     "fpr_transfer": 0.077,
+     "recall_transfer": 0.878,
+     "accepted_accuracy": 0.948,
+     "auroc": 0.881,
+     "recall@0.10": 0.908,
+     "recall@0.05": 0.653,
+     "recall@0.20": 0.908
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0016968821873888,
+     "flagged_share": 0.312,
+     "fpr_transfer": 0.077,
+     "recall_transfer": 0.878,
+     "accepted_accuracy": 0.948,
+     "auroc": 0.881,
+     "recall@0.10": 0.908,
+     "recall@0.05": 0.653,
+     "recall@0.20": 0.908
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 0.2624282240867615,
+     "flagged_share": 0.303,
+     "fpr_transfer": 0.077,
+     "recall_transfer": 0.847,
+     "accepted_accuracy": 0.935,
+     "auroc": 0.881,
+     "recall@0.10": 0.908,
+     "recall@0.05": 0.653,
+     "recall@0.20": 0.908
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 0.07773049175739288,
+     "flagged_share": 0.303,
+     "fpr_transfer": 0.077,
+     "recall_transfer": 0.847,
+     "accepted_accuracy": 0.935,
+     "auroc": 0.881,
+     "recall@0.10": 0.908,
+     "recall@0.05": 0.653,
+     "recall@0.20": 0.908
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.171,
+     "fpr_transfer": 0.021,
+     "recall_transfer": 0.531,
+     "accepted_accuracy": 0.833,
+     "auroc": 0.912,
+     "recall@0.10": 0.878,
+     "recall@0.05": 0.531,
+     "recall@0.20": 0.878
+    }
+   }
+  },
+  "llama3.1:8b|grade_group|cite": {
+   "run": "20261201-115640-checkers-20261201-081016-prad-grade_group-cite-llama3.1_8b-think_off",
+   "n": 335,
+   "errors": 14,
+   "accuracy": 0.958,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.009,
+     "fpr_transfer": 0.003,
+     "recall_transfer": 0.143,
+     "accepted_accuracy": 0.964,
+     "auroc": 0.57,
+     "recall@0.10": 0.143,
+     "recall@0.05": 0.143,
+     "recall@0.20": 0.143
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.09791190177202225,
+     "flagged_share": 0.14,
+     "fpr_transfer": 0.121,
+     "recall_transfer": 0.571,
+     "accepted_accuracy": 0.979,
+     "auroc": 0.759,
+     "recall@0.10": 0.429,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.571
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0030839552637189627,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.022,
+     "recall_transfer": 0.214,
+     "accepted_accuracy": 0.966,
+     "auroc": 0.587,
+     "recall@0.10": 0.286,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.286
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.0007903268560767,
+     "flagged_share": 0.06,
+     "fpr_transfer": 0.025,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.994,
+     "auroc": 0.856,
+     "recall@0.10": 0.857,
+     "recall@0.05": 0.857,
+     "recall@0.20": 0.857
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0007769453222863,
+     "flagged_share": 0.06,
+     "fpr_transfer": 0.025,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.994,
+     "auroc": 0.856,
+     "recall@0.10": 0.857,
+     "recall@0.05": 0.857,
+     "recall@0.20": 0.857
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0002289867697982,
+     "flagged_share": 0.057,
+     "fpr_transfer": 0.022,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.994,
+     "auroc": 0.856,
+     "recall@0.10": 0.857,
+     "recall@0.05": 0.857,
+     "recall@0.20": 0.857
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0001742335298331,
+     "flagged_share": 0.057,
+     "fpr_transfer": 0.022,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.994,
+     "auroc": 0.856,
+     "recall@0.10": 0.857,
+     "recall@0.05": 0.857,
+     "recall@0.20": 0.857
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.29,
+     "fpr_transfer": 0.283,
+     "recall_transfer": 0.429,
+     "accepted_accuracy": 0.966,
+     "auroc": 0.733,
+     "recall@0.10": 0.143,
+     "recall@0.05": 0.143,
+     "recall@0.20": 0.143
+    }
+   }
+  },
+  "llama3.1:8b|grade_group|retrieve_cite": {
+   "run": "20261206-094240-checkers-20261201-083036-prad-grade_group-retrieve_cite-llama3.1_8b-think_off",
+   "n": 335,
+   "errors": 16,
+   "accuracy": 0.952,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.012,
+     "fpr_transfer": 0.003,
+     "recall_transfer": 0.188,
+     "accepted_accuracy": 0.961,
+     "auroc": 0.592,
+     "recall@0.10": 0.188,
+     "recall@0.05": 0.188,
+     "recall@0.20": 0.188
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.6788934469223022,
+     "flagged_share": 0.478,
+     "fpr_transfer": 0.464,
+     "recall_transfer": 0.75,
+     "accepted_accuracy": 0.977,
+     "auroc": 0.748,
+     "recall@0.10": 0.438,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.625
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0047866967506706715,
+     "flagged_share": 0.078,
+     "fpr_transfer": 0.069,
+     "recall_transfer": 0.25,
+     "accepted_accuracy": 0.961,
+     "auroc": 0.586,
+     "recall@0.10": 0.25,
+     "recall@0.05": 0.25,
+     "recall@0.20": 0.25
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.0009157557506114,
+     "flagged_share": 0.045,
+     "fpr_transfer": 0.019,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.978,
+     "auroc": 0.719,
+     "recall@0.10": 0.562,
+     "recall@0.05": 0.562,
+     "recall@0.20": 0.562
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0009909825166687,
+     "flagged_share": 0.048,
+     "fpr_transfer": 0.022,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.978,
+     "auroc": 0.719,
+     "recall@0.10": 0.562,
+     "recall@0.05": 0.562,
+     "recall@0.20": 0.562
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0001742336899042,
+     "flagged_share": 0.045,
+     "fpr_transfer": 0.019,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.978,
+     "auroc": 0.719,
+     "recall@0.10": 0.562,
+     "recall@0.05": 0.562,
+     "recall@0.20": 0.562
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0001742336899042,
+     "flagged_share": 0.045,
+     "fpr_transfer": 0.019,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.978,
+     "auroc": 0.714,
+     "recall@0.10": 0.562,
+     "recall@0.05": 0.562,
+     "recall@0.20": 0.562
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.5,
+     "flagged_share": 0.516,
+     "fpr_transfer": 0.498,
+     "recall_transfer": 0.875,
+     "accepted_accuracy": 0.988,
+     "auroc": 0.647,
+     "recall@0.10": 0.188,
+     "recall@0.05": 0.188,
+     "recall@0.20": 0.188
+    }
+   }
+  }
+ },
+ "rq2_prereg_extractor": {
+  "qwen3:8b|grade_group|cite": {
+   "run": "20261201-113423-checkers-20261201-070912-prad-grade_group-cite-qwen3_8b-think_off",
+   "n": 335,
+   "errors": 8,
+   "accuracy": 0.976,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.976,
+     "auroc": 0.5,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.004932308569550514,
+     "flagged_share": 0.206,
+     "fpr_transfer": 0.196,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.989,
+     "auroc": 0.838,
+     "recall@0.10": 0.625,
+     "recall@0.05": 0.5,
+     "recall@0.20": 0.625
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0019099257187917829,
+     "flagged_share": 0.003,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.125,
+     "accepted_accuracy": 0.979,
+     "auroc": 0.703,
+     "recall@0.10": 0.375,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.5
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.000475488603115,
+     "flagged_share": 0.173,
+     "fpr_transfer": 0.162,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.989,
+     "auroc": 0.828,
+     "recall@0.10": 0.375,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.625
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.000475488603115,
+     "flagged_share": 0.173,
+     "fpr_transfer": 0.162,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.989,
+     "auroc": 0.828,
+     "recall@0.10": 0.375,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.75
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0004602792905644,
+     "flagged_share": 0.173,
+     "fpr_transfer": 0.162,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.989,
+     "auroc": 0.83,
+     "recall@0.10": 0.375,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.75
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0004602792905644,
+     "flagged_share": 0.173,
+     "fpr_transfer": 0.162,
+     "recall_transfer": 0.625,
+     "accepted_accuracy": 0.989,
+     "auroc": 0.832,
+     "recall@0.10": 0.375,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.75
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.024,
+     "fpr_transfer": 0.024,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.976,
+     "auroc": 0.739,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    }
+   }
+  },
+  "qwen3:8b|grade_group|retrieve_cite": {
+   "run": "20261206-092051-checkers-20261201-073005-prad-grade_group-retrieve_cite-qwen3_8b-think_off",
+   "n": 335,
+   "errors": 9,
+   "accuracy": 0.973,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.0,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.973,
+     "auroc": 0.5,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.004695297218859196,
+     "flagged_share": 0.209,
+     "fpr_transfer": 0.193,
+     "recall_transfer": 0.778,
+     "accepted_accuracy": 0.992,
+     "auroc": 0.872,
+     "recall@0.10": 0.667,
+     "recall@0.05": 0.667,
+     "recall@0.20": 0.778
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.002027509966865182,
+     "flagged_share": 0.006,
+     "fpr_transfer": 0.0,
+     "recall_transfer": 0.222,
+     "accepted_accuracy": 0.979,
+     "auroc": 0.774,
+     "recall@0.10": 0.556,
+     "recall@0.05": 0.444,
+     "recall@0.20": 0.556
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.000642299593892,
+     "flagged_share": 0.152,
+     "fpr_transfer": 0.141,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.986,
+     "auroc": 0.805,
+     "recall@0.10": 0.444,
+     "recall@0.05": 0.444,
+     "recall@0.20": 0.778
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0004900573985651,
+     "flagged_share": 0.152,
+     "fpr_transfer": 0.141,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.986,
+     "auroc": 0.805,
+     "recall@0.10": 0.444,
+     "recall@0.05": 0.444,
+     "recall@0.20": 0.778
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0004602806293406,
+     "flagged_share": 0.152,
+     "fpr_transfer": 0.141,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.986,
+     "auroc": 0.805,
+     "recall@0.10": 0.444,
+     "recall@0.05": 0.444,
+     "recall@0.20": 0.778
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0004602806293406,
+     "flagged_share": 0.152,
+     "fpr_transfer": 0.141,
+     "recall_transfer": 0.556,
+     "accepted_accuracy": 0.986,
+     "auroc": 0.81,
+     "recall@0.10": 0.444,
+     "recall@0.05": 0.444,
+     "recall@0.20": 0.778
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.009,
+     "fpr_transfer": 0.009,
+     "recall_transfer": 0.0,
+     "accepted_accuracy": 0.973,
+     "auroc": 0.695,
+     "recall@0.10": 0.0,
+     "recall@0.05": 0.0,
+     "recall@0.20": 0.0
+    }
+   }
+  },
+  "llama3.1:8b|grade_group|cite": {
+   "run": "20261201-115640-checkers-20261201-081016-prad-grade_group-cite-llama3.1_8b-think_off",
+   "n": 335,
+   "errors": 14,
+   "accuracy": 0.958,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.009,
+     "fpr_transfer": 0.003,
+     "recall_transfer": 0.143,
+     "accepted_accuracy": 0.964,
+     "auroc": 0.57,
+     "recall@0.10": 0.143,
+     "recall@0.05": 0.143,
+     "recall@0.20": 0.143
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.09791190177202225,
+     "flagged_share": 0.14,
+     "fpr_transfer": 0.121,
+     "recall_transfer": 0.571,
+     "accepted_accuracy": 0.979,
+     "auroc": 0.759,
+     "recall@0.10": 0.429,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.571
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0030839552637189627,
+     "flagged_share": 0.03,
+     "fpr_transfer": 0.022,
+     "recall_transfer": 0.214,
+     "accepted_accuracy": 0.966,
+     "auroc": 0.587,
+     "recall@0.10": 0.286,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.286
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.0007903268560767,
+     "flagged_share": 0.325,
+     "fpr_transfer": 0.302,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.76,
+     "recall@0.10": 0.571,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.571
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0007769453222863,
+     "flagged_share": 0.325,
+     "fpr_transfer": 0.302,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.76,
+     "recall@0.10": 0.571,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.571
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0002289867697982,
+     "flagged_share": 0.322,
+     "fpr_transfer": 0.299,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.76,
+     "recall@0.10": 0.571,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.571
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0001742335298331,
+     "flagged_share": 0.322,
+     "fpr_transfer": 0.299,
+     "recall_transfer": 0.857,
+     "accepted_accuracy": 0.991,
+     "auroc": 0.76,
+     "recall@0.10": 0.571,
+     "recall@0.05": 0.286,
+     "recall@0.20": 0.571
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.15,
+     "flagged_share": 0.29,
+     "fpr_transfer": 0.283,
+     "recall_transfer": 0.429,
+     "accepted_accuracy": 0.966,
+     "auroc": 0.733,
+     "recall@0.10": 0.143,
+     "recall@0.05": 0.143,
+     "recall@0.20": 0.143
+    }
+   }
+  },
+  "llama3.1:8b|grade_group|retrieve_cite": {
+   "run": "20261206-094240-checkers-20261201-083036-prad-grade_group-retrieve_cite-llama3.1_8b-think_off",
+   "n": 335,
+   "errors": 16,
+   "accuracy": 0.952,
+   "recipes": {
+    "rule": {
+     "val_threshold_tcga": 0.0,
+     "flagged_share": 0.012,
+     "fpr_transfer": 0.003,
+     "recall_transfer": 0.188,
+     "accepted_accuracy": 0.961,
+     "auroc": 0.592,
+     "recall@0.10": 0.188,
+     "recall@0.05": 0.188,
+     "recall@0.20": 0.188
+    },
+    "clin+rule": {
+     "val_threshold_tcga": 0.6788934469223022,
+     "flagged_share": 0.478,
+     "fpr_transfer": 0.464,
+     "recall_transfer": 0.75,
+     "accepted_accuracy": 0.977,
+     "auroc": 0.748,
+     "recall@0.10": 0.438,
+     "recall@0.05": 0.375,
+     "recall@0.20": 0.625
+    },
+    "gen+rule": {
+     "val_threshold_tcga": 0.0047866967506706715,
+     "flagged_share": 0.078,
+     "fpr_transfer": 0.069,
+     "recall_transfer": 0.25,
+     "accepted_accuracy": 0.961,
+     "auroc": 0.586,
+     "recall@0.10": 0.25,
+     "recall@0.05": 0.25,
+     "recall@0.20": 0.25
+    },
+    "alg1": {
+     "val_threshold_tcga": 1.0009157557506114,
+     "flagged_share": 0.293,
+     "fpr_transfer": 0.279,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.97,
+     "auroc": 0.663,
+     "recall@0.10": 0.438,
+     "recall@0.05": 0.25,
+     "recall@0.20": 0.438
+    },
+    "alg1+judge@0.10": {
+     "val_threshold_tcga": 1.0009909825166687,
+     "flagged_share": 0.296,
+     "fpr_transfer": 0.282,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.97,
+     "auroc": 0.663,
+     "recall@0.10": 0.438,
+     "recall@0.05": 0.25,
+     "recall@0.20": 0.438
+    },
+    "alg1+judge@0.25": {
+     "val_threshold_tcga": 1.0001742336899042,
+     "flagged_share": 0.293,
+     "fpr_transfer": 0.279,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.97,
+     "auroc": 0.662,
+     "recall@0.10": 0.438,
+     "recall@0.05": 0.25,
+     "recall@0.20": 0.438
+    },
+    "alg1+judge@0.50": {
+     "val_threshold_tcga": 1.0001742336899042,
+     "flagged_share": 0.293,
+     "fpr_transfer": 0.279,
+     "recall_transfer": 0.562,
+     "accepted_accuracy": 0.97,
+     "auroc": 0.665,
+     "recall@0.10": 0.438,
+     "recall@0.05": 0.25,
+     "recall@0.20": 0.438
+    },
+    "judge+rule": {
+     "val_threshold_tcga": 0.5,
+     "flagged_share": 0.516,
+     "fpr_transfer": 0.498,
+     "recall_transfer": 0.875,
+     "accepted_accuracy": 0.988,
+     "auroc": 0.647,
+     "recall@0.10": 0.188,
+     "recall@0.05": 0.188,
+     "recall@0.20": 0.188
+    }
+   }
+  }
+ }
+}

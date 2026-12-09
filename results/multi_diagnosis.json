@@ -1,0 +1,369 @@
+{
+ "part1": {
+  "cases": 3328,
+  "diagnosis_rows": 8511,
+  "one_primary_record_per_case": true,
+  "primary_is_first": 0.438,
+  "classification_of_other_records": {
+   "recurrence": 1282,
+   "metastasis": 1247,
+   "Prior primary": 914,
+   "not reported": 564,
+   "Synchronous primary": 388,
+   "Unknown": 281,
+   "Progression": 243,
+   "Subsequent Primary": 155,
+   "primary": 109
+  },
+  "by_project_share_excluded": {
+   "TCGA-SKCM": 1.0,
+   "TCGA-MESO": 0.671,
+   "TCGA-BLCA": 0.623,
+   "TCGA-SARC": 0.594,
+   "TCGA-UCS": 0.589,
+   "TCGA-CHOL": 0.581,
+   "TCGA-GBM": 0.576,
+   "TCGA-OV": 0.558,
+   "TCGA-PAAD": 0.528,
+   "TCGA-LIHC": 0.522,
+   "TCGA-ACC": 0.5,
+   "TCGA-LUAD": 0.484
+  },
+  "t": {
+   "cases_with_label": 2146,
+   "first_record_has_label": 1086,
+   "first_differs_where_both": 127,
+   "label_stated_in_report": 0.622
+  },
+  "grade": {
+   "cases_with_label": 1607,
+   "first_record_has_label": 701,
+   "first_differs_where_both": 0,
+   "label_stated_in_report": 0.902
+  },
+  "histology": {
+   "cases_with_label": 3226,
+   "first_record_has_label": 2789,
+   "first_differs_where_both": 234,
+   "label_stated_in_report": 0.77
+  }
+ },
+ "part2": {
+  "qwen3_8b|t": {
+   "run": "20261201-092225-tcga_multi-t-cite-qwen3_8b-think_off",
+   "n": 500,
+   "acc_primary_label": 0.624,
+   "ci": [
+    0.582,
+    0.666
+   ],
+   "acc_label_supported": 0.893,
+   "n_supported": 307,
+   "acc_vs_first_record": 0.602,
+   "n_first_has_label": 254,
+   "abstained": 13,
+   "single_dx_val": {
+    "run": "20260930-162905-t-cite-qwen3_8b-think_off",
+    "acc": 0.652,
+    "acc_label_supported": 0.948,
+    "label_stated_share": 0.654,
+    "abstained": 25,
+    "by_values_stated": {
+     "several_values_share": 0.061,
+     "acc_several": 0.75,
+     "acc_one_value": 0.961
+    }
+   },
+   "diff_vs_single": {
+    "raw": {
+     "diff": -0.028,
+     "ci": [
+      -0.088,
+      0.03
+     ]
+    },
+    "supported": {
+     "diff": -0.056,
+     "ci": [
+      -0.097,
+      -0.013
+     ]
+    }
+   },
+   "project_adjusted": {
+    "projects": 21,
+    "share_of_multi_records": 1.0,
+    "multi_acc": 0.614,
+    "single_acc": 0.652,
+    "multi_acc_supported": 0.913,
+    "single_acc_supported": 0.932
+   },
+   "label_stated_share": 0.614,
+   "by_values_stated": {
+    "several_values_share": 0.117,
+    "acc_several": 0.667,
+    "acc_one_value": 0.923
+   }
+  },
+  "llama3.1_8b|t": {
+   "run": "20261201-101819-tcga_multi-t-cite-llama3.1_8b-think_off",
+   "n": 500,
+   "acc_primary_label": 0.638,
+   "ci": [
+    0.596,
+    0.68
+   ],
+   "acc_label_supported": 0.919,
+   "n_supported": 307,
+   "acc_vs_first_record": 0.61,
+   "n_first_has_label": 254,
+   "abstained": 12,
+   "single_dx_val": {
+    "run": "20261003-192243-t-cite-llama3.1_8b-think_off",
+    "acc": 0.684,
+    "acc_label_supported": 0.954,
+    "label_stated_share": 0.654,
+    "abstained": 24,
+    "by_values_stated": {
+     "several_values_share": 0.061,
+     "acc_several": 0.8,
+     "acc_one_value": 0.964
+    }
+   },
+   "diff_vs_single": {
+    "raw": {
+     "diff": -0.046,
+     "ci": [
+      -0.106,
+      0.012
+     ]
+    },
+    "supported": {
+     "diff": -0.036,
+     "ci": [
+      -0.072,
+      0.003
+     ]
+    }
+   },
+   "project_adjusted": {
+    "projects": 21,
+    "share_of_multi_records": 1.0,
+    "multi_acc": 0.624,
+    "single_acc": 0.684,
+    "multi_acc_supported": 0.92,
+    "single_acc_supported": 0.939
+   },
+   "label_stated_share": 0.614,
+   "by_values_stated": {
+    "several_values_share": 0.117,
+    "acc_several": 0.667,
+    "acc_one_value": 0.952
+   }
+  },
+  "qwen3_8b|grade": {
+   "run": "20261201-094157-tcga_multi-grade-cite-qwen3_8b-think_off",
+   "n": 500,
+   "acc_primary_label": 0.622,
+   "ci": [
+    0.578,
+    0.664
+   ],
+   "acc_label_supported": 0.673,
+   "n_supported": 452,
+   "acc_vs_first_record": 0.685,
+   "n_first_has_label": 219,
+   "abstained": 51,
+   "single_dx_val": {
+    "run": "20260930-171057-grade-cite-qwen3_8b-think_off",
+    "acc": 0.706,
+    "acc_label_supported": 0.747,
+    "label_stated_share": 0.924,
+    "abstained": 63,
+    "by_values_stated": {
+     "several_values_share": 0.199,
+     "acc_several": 0.652,
+     "acc_one_value": 0.77
+    }
+   },
+   "diff_vs_single": {
+    "raw": {
+     "diff": -0.084,
+     "ci": [
+      -0.142,
+      -0.026
+     ]
+    },
+    "supported": {
+     "diff": -0.074,
+     "ci": [
+      -0.131,
+      -0.015
+     ]
+    }
+   },
+   "project_adjusted": {
+    "projects": 12,
+    "share_of_multi_records": 1.0,
+    "multi_acc": 0.653,
+    "single_acc": 0.706,
+    "multi_acc_supported": 0.719,
+    "single_acc_supported": 0.747
+   },
+   "label_stated_share": 0.904,
+   "by_values_stated": {
+    "several_values_share": 0.312,
+    "acc_several": 0.504,
+    "acc_one_value": 0.749
+   }
+  },
+  "llama3.1_8b|grade": {
+   "run": "20261201-103541-tcga_multi-grade-cite-llama3.1_8b-think_off",
+   "n": 500,
+   "acc_primary_label": 0.554,
+   "ci": [
+    0.51,
+    0.598
+   ],
+   "acc_label_supported": 0.597,
+   "n_supported": 452,
+   "acc_vs_first_record": 0.571,
+   "n_first_has_label": 219,
+   "abstained": 112,
+   "single_dx_val": {
+    "run": "20261003-204153-grade-cite-llama3.1_8b-think_off",
+    "acc": 0.634,
+    "acc_label_supported": 0.66,
+    "label_stated_share": 0.924,
+    "abstained": 125,
+    "by_values_stated": {
+     "several_values_share": 0.199,
+     "acc_several": 0.576,
+     "acc_one_value": 0.681
+    }
+   },
+   "diff_vs_single": {
+    "raw": {
+     "diff": -0.08,
+     "ci": [
+      -0.142,
+      -0.022
+     ]
+    },
+    "supported": {
+     "diff": -0.063,
+     "ci": [
+      -0.125,
+      0.003
+     ]
+    }
+   },
+   "project_adjusted": {
+    "projects": 12,
+    "share_of_multi_records": 1.0,
+    "multi_acc": 0.538,
+    "single_acc": 0.634,
+    "multi_acc_supported": 0.583,
+    "single_acc_supported": 0.659
+   },
+   "label_stated_share": 0.904,
+   "by_values_stated": {
+    "several_values_share": 0.312,
+    "acc_several": 0.511,
+    "acc_one_value": 0.637
+   }
+  },
+  "qwen3_8b|histology": {
+   "run": "20261201-095936-tcga_multi-histology-cite-qwen3_8b-think_off",
+   "n": 500,
+   "acc_primary_label": 0.634,
+   "ci": [
+    0.592,
+    0.676
+   ],
+   "acc_label_supported": 0.834,
+   "n_supported": 379,
+   "acc_vs_first_record": 0.595,
+   "n_first_has_label": 435,
+   "abstained": 3,
+   "single_dx_val": {
+    "run": "20260930-175209-histology-cite-qwen3_8b-think_off",
+    "acc": 0.708,
+    "acc_label_supported": 0.865,
+    "label_stated_share": 0.816,
+    "abstained": 0
+   },
+   "diff_vs_single": {
+    "raw": {
+     "diff": -0.074,
+     "ci": [
+      -0.132,
+      -0.014
+     ]
+    },
+    "supported": {
+     "diff": -0.031,
+     "ci": [
+      -0.08,
+      0.019
+     ]
+    }
+   },
+   "project_adjusted": {
+    "projects": 29,
+    "share_of_multi_records": 0.988,
+    "multi_acc": 0.683,
+    "single_acc": 0.708,
+    "multi_acc_supported": 0.819,
+    "single_acc_supported": 0.865
+   },
+   "label_stated_share": 0.758
+  },
+  "llama3.1_8b|histology": {
+   "run": "20261201-105252-tcga_multi-histology-cite-llama3.1_8b-think_off",
+   "n": 500,
+   "acc_primary_label": 0.672,
+   "ci": [
+    0.63,
+    0.714
+   ],
+   "acc_label_supported": 0.884,
+   "n_supported": 379,
+   "acc_vs_first_record": 0.628,
+   "n_first_has_label": 435,
+   "abstained": 6,
+   "single_dx_val": {
+    "run": "20261003-213613-histology-cite-llama3.1_8b-think_off",
+    "acc": 0.758,
+    "acc_label_supported": 0.924,
+    "label_stated_share": 0.816,
+    "abstained": 1
+   },
+   "diff_vs_single": {
+    "raw": {
+     "diff": -0.086,
+     "ci": [
+      -0.142,
+      -0.028
+     ]
+    },
+    "supported": {
+     "diff": -0.04,
+     "ci": [
+      -0.082,
+      0.0
+     ]
+    }
+   },
+   "project_adjusted": {
+    "projects": 29,
+    "share_of_multi_records": 0.988,
+    "multi_acc": 0.733,
+    "single_acc": 0.758,
+    "multi_acc_supported": 0.89,
+    "single_acc_supported": 0.925
+   },
+   "label_stated_share": 0.758
+  }
+ }
+}

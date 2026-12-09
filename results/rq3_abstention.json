@@ -1,0 +1,732 @@
+{
+ "by_field": {
+  "grade": {
+   "abstention_share": 0.201,
+   "abstentions_share_of_errors": 0.574,
+   "rule": [
+    0.781,
+    0.562
+   ],
+   "span_score|all": [
+    0.542,
+    0.157
+   ],
+   "span_score|rule": [
+    0.796,
+    0.622
+   ],
+   "span_score|answered": [
+    0.536,
+    0.144
+   ],
+   "nli_general|all": [
+    0.75,
+    0.227
+   ],
+   "nli_general|rule": [
+    0.86,
+    0.652
+   ],
+   "nli_general|answered": [
+    0.664,
+    0.198
+   ],
+   "nli_medical|all": [
+    0.794,
+    0.457
+   ],
+   "nli_medical|rule": [
+    0.861,
+    0.7
+   ],
+   "nli_medical|answered": [
+    0.665,
+    0.28
+   ],
+   "judge_score|all": [
+    0.839,
+    0.568
+   ],
+   "judge_score|rule": [
+    0.86,
+    0.69
+   ],
+   "judge_score|answered": [
+    0.65,
+    0.257
+   ],
+   "mc_roberta_quote|all": [
+    0.643,
+    0.149
+   ],
+   "mc_roberta_quote|rule": [
+    0.853,
+    0.665
+   ],
+   "mc_roberta_quote|answered": [
+    0.647,
+    0.208
+   ],
+   "mc_deberta_report|all": [
+    0.655,
+    0.11
+   ],
+   "mc_deberta_report|rule": [
+    0.823,
+    0.668
+   ],
+   "mc_deberta_report|answered": [
+    0.569,
+    0.227
+   ],
+   "alignscore_report|all": [
+    0.439,
+    0.087
+   ],
+   "alignscore_report|rule": [
+    0.801,
+    0.63
+   ],
+   "alignscore_report|answered": [
+    0.531,
+    0.138
+   ],
+   "answered:judge_score-nli_general": {
+    "diffs": [
+     -0.07,
+     -0.059,
+     0.051,
+     0.023
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "answered:nli_medical-nli_general": {
+    "diffs": [
+     0.02,
+     -0.028,
+     0.006,
+     0.008
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "answered:judge_score-nli_medical": {
+    "diffs": [
+     -0.091,
+     -0.031,
+     0.045,
+     0.015
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   }
+  },
+  "histology": {
+   "abstention_share": 0.003,
+   "abstentions_share_of_errors": 0.009,
+   "rule": [
+    0.505,
+    0.009
+   ],
+   "span_score|all": [
+    0.513,
+    0.137
+   ],
+   "span_score|rule": [
+    0.517,
+    0.144
+   ],
+   "span_score|answered": [
+    0.513,
+    0.136
+   ],
+   "nli_general|all": [
+    0.627,
+    0.251
+   ],
+   "nli_general|rule": [
+    0.628,
+    0.251
+   ],
+   "nli_general|answered": [
+    0.624,
+    0.243
+   ],
+   "nli_medical|all": [
+    0.61,
+    0.26
+   ],
+   "nli_medical|rule": [
+    0.61,
+    0.26
+   ],
+   "nli_medical|answered": [
+    0.607,
+    0.253
+   ],
+   "judge_score|all": [
+    0.582,
+    0.208
+   ],
+   "judge_score|rule": [
+    0.582,
+    0.208
+   ],
+   "judge_score|answered": [
+    0.578,
+    0.2
+   ],
+   "mc_roberta_quote|all": [
+    0.615,
+    0.235
+   ],
+   "mc_roberta_quote|rule": [
+    0.616,
+    0.241
+   ],
+   "mc_roberta_quote|answered": [
+    0.612,
+    0.234
+   ],
+   "mc_deberta_report|all": [
+    0.568,
+    0.207
+   ],
+   "mc_deberta_report|rule": [
+    0.569,
+    0.211
+   ],
+   "mc_deberta_report|answered": [
+    0.565,
+    0.203
+   ],
+   "alignscore_report|all": [
+    0.618,
+    0.24
+   ],
+   "alignscore_report|rule": [
+    0.62,
+    0.25
+   ],
+   "alignscore_report|answered": [
+    0.616,
+    0.242
+   ],
+   "answered:judge_score-nli_general": {
+    "diffs": [
+     -0.07,
+     -0.048,
+     -0.039,
+     -0.029
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "answered:nli_medical-nli_general": {
+    "diffs": [
+     -0.027,
+     -0.027,
+     -0.019,
+     0.003
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "answered:judge_score-nli_medical": {
+    "diffs": [
+     -0.043,
+     -0.021,
+     -0.02,
+     -0.032
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   }
+  },
+  "t": {
+   "abstention_share": 0.051,
+   "abstentions_share_of_errors": 0.138,
+   "rule": [
+    0.569,
+    0.139
+   ],
+   "span_score|all": [
+    0.595,
+    0.271
+   ],
+   "span_score|rule": [
+    0.659,
+    0.382
+   ],
+   "span_score|answered": [
+    0.605,
+    0.282
+   ],
+   "nli_general|all": [
+    0.864,
+    0.733
+   ],
+   "nli_general|rule": [
+    0.872,
+    0.746
+   ],
+   "nli_general|answered": [
+    0.851,
+    0.704
+   ],
+   "nli_medical|all": [
+    0.852,
+    0.725
+   ],
+   "nli_medical|rule": [
+    0.857,
+    0.733
+   ],
+   "nli_medical|answered": [
+    0.833,
+    0.689
+   ],
+   "judge_score|all": [
+    0.847,
+    0.386
+   ],
+   "judge_score|rule": [
+    0.852,
+    0.393
+   ],
+   "judge_score|answered": [
+    0.828,
+    0.296
+   ],
+   "mc_roberta_quote|all": [
+    0.849,
+    0.708
+   ],
+   "mc_roberta_quote|rule": [
+    0.87,
+    0.778
+   ],
+   "mc_roberta_quote|answered": [
+    0.849,
+    0.741
+   ],
+   "mc_deberta_report|all": [
+    0.827,
+    0.498
+   ],
+   "mc_deberta_report|rule": [
+    0.853,
+    0.63
+   ],
+   "mc_deberta_report|answered": [
+    0.829,
+    0.571
+   ],
+   "alignscore_report|all": [
+    0.839,
+    0.557
+   ],
+   "alignscore_report|rule": [
+    0.854,
+    0.608
+   ],
+   "alignscore_report|answered": [
+    0.831,
+    0.544
+   ],
+   "answered:judge_score-nli_general": {
+    "diffs": [
+     -0.022,
+     -0.031,
+     -0.019,
+     -0.021
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "answered:nli_medical-nli_general": {
+    "diffs": [
+     -0.022,
+     -0.01,
+     -0.023,
+     -0.016
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   },
+   "answered:judge_score-nli_medical": {
+    "diffs": [
+     0.0,
+     -0.021,
+     0.003,
+     -0.004
+    ],
+    "sig_up": 0,
+    "sig_down": 0
+   }
+  }
+ },
+ "tests": [
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.07,
+   "p": 0.0684872024313361,
+   "p_holm": 0.656593983878373
+  },
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": 0.02,
+   "p": 0.5775255584507575,
+   "p_holm": 1.0
+  },
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.091,
+   "p": 0.015739132681304557,
+   "p_holm": 0.1888695921756547
+  },
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.059,
+   "p": 0.13141469161429575,
+   "p_holm": 0.7089774571191789
+  },
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.028,
+   "p": 0.4387492857766331,
+   "p_holm": 1.0
+  },
+  {
+   "field": "grade",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.031,
+   "p": 0.3859996515866517,
+   "p_holm": 1.0
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.07,
+   "p": 0.008037285985077913,
+   "p_holm": 0.09644743182093496
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.027,
+   "p": 0.07992842225125063,
+   "p_holm": 0.639427378010005
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.043,
+   "p": 0.09904143110153396,
+   "p_holm": 0.9904143110153396
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.048,
+   "p": 0.06170007604157468,
+   "p_holm": 0.656593983878373
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.027,
+   "p": 0.06750725435890592,
+   "p_holm": 0.6075652892301533
+  },
+  {
+   "field": "histology",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.021,
+   "p": 0.40765166682889387,
+   "p_holm": 1.0
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.022,
+   "p": 0.27969724830805065,
+   "p_holm": 0.7547369838967466
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.022,
+   "p": 0.05363505154349091,
+   "p_holm": 0.5363505154349091
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": 0.0,
+   "p": 0.9828422886224142,
+   "p_holm": 1.0
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.031,
+   "p": 0.09864142527919917,
+   "p_holm": 0.7089774571191789
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.01,
+   "p": 0.27918696157158607,
+   "p_holm": 1.0
+  },
+  {
+   "field": "t",
+   "model": "llama3.1:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.021,
+   "p": 0.2563255420408961,
+   "p_holm": 1.0
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": 0.051,
+   "p": 0.05969036217076118,
+   "p_holm": 0.656593983878373
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": 0.006,
+   "p": 0.7727409462508588,
+   "p_holm": 1.0
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": 0.045,
+   "p": 0.021648811454133998,
+   "p_holm": 0.23813692599547398
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": 0.023,
+   "p": 0.4238625896892645,
+   "p_holm": 0.7547369838967466
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": 0.008,
+   "p": 0.7069850550432135,
+   "p_holm": 1.0
+  },
+  {
+   "field": "grade",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": 0.015,
+   "p": 0.5110419613764532,
+   "p_holm": 1.0
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.039,
+   "p": 0.08862218213989737,
+   "p_holm": 0.7089774571191789
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.019,
+   "p": 0.22933605879822005,
+   "p_holm": 1.0
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.02,
+   "p": 0.3897101990294449,
+   "p_holm": 1.0
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.029,
+   "p": 0.20639270511519214,
+   "p_holm": 0.7547369838967466
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": 0.003,
+   "p": 0.7996366803536714,
+   "p_holm": 1.0
+  },
+  {
+   "field": "histology",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.032,
+   "p": 0.15188047927776238,
+   "p_holm": 1.0
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.019,
+   "p": 0.18868424597418665,
+   "p_holm": 0.7547369838967466
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.023,
+   "p": 0.015504274804663654,
+   "p_holm": 0.18605129765596384
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": 0.003,
+   "p": 0.8052766713660537,
+   "p_holm": 1.0
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_general",
+   "diff": -0.021,
+   "p": 0.10051871157000836,
+   "p_holm": 0.7089774571191789
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "nli_medical",
+   "b": "nli_general",
+   "diff": -0.016,
+   "p": 0.04186949176976307,
+   "p_holm": 0.46056440946739374
+  },
+  {
+   "field": "t",
+   "model": "qwen3:8b",
+   "cond": "retrieve_cite",
+   "a": "judge_score",
+   "b": "nli_medical",
+   "diff": -0.004,
+   "p": 0.7434986885613477,
+   "p_holm": 1.0
+  }
+ ]
+}

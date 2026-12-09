@@ -1,0 +1,49 @@
+{
+  "round": 2,
+  "n": 100,
+  "exact": 0.69,
+  "binary": 0.84,
+  "ppv_supported": 0.98,
+  "npv_not_supported": 0.7,
+  "ambiguous_judged_stated": 13,
+  "fields": {
+    "grade": {
+      "exact": 0.7,
+      "binary": 0.875,
+      "release_supported_share": 0.901,
+      "reviewer_supported_share": 0.927,
+      "reviewer_supported_ci": [
+        0.76,
+        0.938
+      ],
+      "prevalence_weighted_exact": 0.864,
+      "prevalence_weighted_binary": 0.974,
+      "release_ambiguous_share": 0.158,
+      "reviewer_ambiguous_share": 0.055
+    },
+    "histology": {
+      "exact": 0.55,
+      "binary": 0.55,
+      "release_supported_share": 0.781,
+      "reviewer_supported_share": 0.978,
+      "reviewer_supported_ci": [
+        0.796,
+        0.993
+      ],
+      "prevalence_weighted_exact": 0.803,
+      "prevalence_weighted_binary": 0.803
+    },
+    "t": {
+      "exact": 0.75,
+      "binary": 0.95,
+      "release_supported_share": 0.64,
+      "reviewer_supported_share": 0.642,
+      "reviewer_supported_ci": [
+        0.521,
+        0.697
+      ],
+      "prevalence_weighted_exact": 0.968,
+      "prevalence_weighted_binary": 0.993
+    }
+  }
+}

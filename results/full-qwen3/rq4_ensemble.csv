@@ -1,0 +1,16 @@
+field,method,train_recall@10%,test_recall@10%,test_auroc,cost_s_per_report,features
+grade,best_single,0.424,0.463,0.777,2.5,judge_score
+grade,mean,0.4,0.372,0.785,2.541,"span_score,nli_general,nli_medical,judge_score,evidence_len,retrieval_rank,ocr_cer"
+grade,logistic,0.548,0.587,0.816,2.541,"span_score,nli_general,nli_medical,judge_score,evidence_len,retrieval_rank,ocr_cer"
+grade,genetic_algorithm,0.571,0.57,0.82,2.521,"span_score,nli_general,judge_score,ocr_cer"
+grade,differential_evolution,0.6,0.579,0.823,2.521,"span_score,nli_medical,judge_score,evidence_len,ocr_cer"
+histology,best_single,0.393,0.214,0.691,0.02,nli_general
+histology,mean,0.393,0.243,0.597,2.541,"span_score,nli_general,nli_medical,judge_score,evidence_len,retrieval_rank,ocr_cer"
+histology,logistic,0.403,0.194,0.62,2.541,"span_score,nli_general,nli_medical,judge_score,evidence_len,retrieval_rank,ocr_cer"
+histology,genetic_algorithm,0.445,0.184,0.579,2.54,"nli_general,nli_medical,judge_score,evidence_len"
+histology,differential_evolution,0.455,0.184,0.577,2.521,"span_score,nli_general,judge_score,evidence_len"
+t,best_single,0.833,0.789,0.833,0.02,nli_general
+t,mean,0.574,0.704,0.846,2.541,"span_score,nli_general,nli_medical,judge_score,evidence_len,retrieval_rank,ocr_cer"
+t,logistic,0.833,0.796,0.856,2.541,"span_score,nli_general,nli_medical,judge_score,evidence_len,retrieval_rank,ocr_cer"
+t,genetic_algorithm,0.865,0.803,0.867,2.521,"span_score,nli_general,judge_score,evidence_len,ocr_cer"
+t,differential_evolution,0.861,0.809,0.874,2.521,"span_score,nli_medical,judge_score,evidence_len"

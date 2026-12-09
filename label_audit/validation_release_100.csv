@@ -1,0 +1,101 @@
+n,barcode,field,registry_value,status,reviewer_status,note
+1,TCGA-AN-A04A,t,T2,absent,stated,synoptic 'T Stage: 2'
+2,TCGA-VS-A8EC,grade,G2,stated,stated,moderately differentiated
+3,TCGA-A4-A5XZ,histology,"Papillary adenocarcinoma, NOS",term_absent,named,papillary renal cell carcinoma = papillary adenocarcinoma NOS (ICD-O 8260)
+4,TCGA-A5-A0GH,grade,G3,contradicted,contradicted,'Histologic FIGO grade 2. 3)' read as grade 2 (of 3); registry G3
+5,TCGA-BT-A20X,t,T4a,ambiguous,absent,no T written; perivesical fat and prostatic stroma -> T4a derivable
+6,TCGA-L5-A88S,grade,GX,contradicted,contradicted,moderately / poorly differentiated stated; registry GX
+7,TCGA-D1-A17D,grade,G3,ambiguous,stated,FIGO grade III (of III); 'G1'-'G4' are lymph-node block labels
+8,TCGA-DD-AAVR,grade,G2,contradicted,ambiguous,"Edmondson-Steiner worst 3, major 2"
+9,TCGA-BT-A20P,grade,High Grade,ambiguous,stated,high grade and G3 stated together (one assertion)
+10,TCGA-A5-A0GQ,grade,G1,stated,stated,FIGO grade I of III
+11,TCGA-CQ-5326,t,T4a,stated,absent,"no T written; size 7 cm, mandible pending"
+12,TCGA-D1-A16O,grade,G1,stated,stated,FIGO grade I (of III)
+13,TCGA-FY-A4B4,t,T1b,ambiguous,stated,pT1b
+14,TCGA-PR-A5PH,histology,"Pheochromocytoma, malignant",term_absent,named,PHEOCHROMOCYTOMA named; 'malignant' not asserted
+15,TCGA-A2-A0T4,t,T2,absent,absent,no T written; 3.3 cm mass
+16,TCGA-CV-7415,grade,G2,stated,stated,moderately differentiated
+17,TCGA-86-6851,histology,Adenocarcinoma with mixed subtypes,term_absent,named,"adenocarcinoma with acinar and solid patterns = mixed subtypes, different words"
+18,TCGA-BG-A0MH,histology,"Endometrioid adenocarcinoma, NOS",term_present,named,endometrioid adenocarcinoma
+19,TCGA-BS-A0U5,grade,G1,ambiguous,stated,FIGO grade 1; 'nuclear grade 2' is a separate scale
+20,TCGA-B6-A40C,t,T3,absent,absent,core biopsy; no T
+21,TCGA-EK-A2RA,t,T2a2,stated,stated,AJCC pTNM classification T2a2
+22,TCGA-AO-A0JD,histology,"Infiltrating duct carcinoma, NOS",term_present,named,invasive ductal carcinoma NOS = infiltrating duct carcinoma NOS
+23,TCGA-DD-AAVW,grade,G2,contradicted,ambiguous,"Edmondson-Steiner worst 3, major 2"
+24,TCGA-EO-A22X,grade,G3,stated,ambiguous,'FIGO GRADE.IIb' and 'G3: more than 50% solid growth'
+25,TCGA-F6-A8O3,grade,G2,contradicted,ambiguous,oligodendroglioma grade II and 'poorly differentiated'
+26,TCGA-EK-A2RA,grade,G3,ambiguous,stated,"histologic grade: HIGH GRADE (two-tier; supports G3); CIN II is dysplasia, not tumour grade"
+27,TCGA-AN-A0XU,t,T2,absent,stated,synoptic 'T Stage: 2'
+28,TCGA-39-5036,t,T2,ambiguous,absent,lung 3.0 cm involving visceral pleural surface; no T written
+29,TCGA-D8-A1Y0,histology,"Infiltrating duct carcinoma, NOS",term_present,named,Latin 'carcinoma ductale invasivum' = infiltrating duct carcinoma
+30,TCGA-AO-A12D,t,T1c,contradicted,absent,1.9 cm; no T written
+31,TCGA-L5-A891,grade,GX,absent,absent,no grade stated anywhere; registry GX
+32,TCGA-FV-A495,t,T2,contradicted,contradicted,report states pT1 (with satellites); registry T2
+33,TCGA-F7-A61W,t,T2,absent,absent,tongue 2.5 cm; no T written
+34,TCGA-CV-6948,grade,G2,contradicted,contradicted,poorly differentiated stated; registry G2
+35,TCGA-5P-A9JY,histology,"Papillary adenocarcinoma, NOS",term_absent,named,papillary RCC type I with ICD-O 8260/3
+36,TCGA-S3-AA14,histology,"Infiltrating duct carcinoma, NOS",term_present,named,invasive ductal carcinoma
+37,TCGA-AA-3841,t,T3,ambiguous,ambiguous,two tumours: pT3 and pT2
+38,TCGA-VD-AA8N,histology,Mixed epithelioid and spindle cell melanoma,term_present,named,melanoma with epithelioid and spindle cells
+39,TCGA-CV-7255,grade,G2,contradicted,ambiguous,'moderately well differentiated' and 'well differentiated'
+40,TCGA-FU-A3HY,grade,G2,contradicted,stated,'Grade 11' is OCR for Grade II
+41,TCGA-BP-4981,grade,G3,stated,stated,Fuhrman III/IV
+42,TCGA-DD-AAW3,grade,G2,contradicted,ambiguous,"Edmondson-Steiner worst 3, major 2"
+43,TCGA-EM-A1YE,histology,"Papillary carcinoma, follicular variant",term_present,named,"papillary carcinoma, follicular variant"
+44,TCGA-WA-A7H4,grade,G3,ambiguous,stated,poorly differentiated; 'low-grade' refers to inflammation
+45,TCGA-AA-3971,t,T3,contradicted,contradicted,report states pT2 although it describes pericolic fat infiltration (T3); registry T3
+46,TCGA-CU-A3QU,t,T2b,ambiguous,stated,pT2b
+47,TCGA-63-7020,t,T1,stated,stated,table 'T1'
+48,TCGA-MA-AA41,grade,G2,absent,stated,moderately differentiated (misspelled)
+49,TCGA-EL-A3CU,histology,"Papillary adenocarcinoma, NOS",term_absent,named,papillary carcinoma of thyroid = papillary adenocarcinoma NOS
+50,TCGA-DB-A64Q,grade,G2,ambiguous,stated,"low grade oligoastrocytoma, WHO grade II"
+51,TCGA-DE-A7U5,t,T2,stated,stated,AJCC pathologic TNM stage pT2 pN0
+52,TCGA-A4-7585,histology,"Papillary adenocarcinoma, NOS",term_absent,named,papillary (chromophil) renal cell carcinoma
+53,TCGA-64-1676,t,T1a,contradicted,absent,no T category anywhere in report (2.5 cm tumour)
+54,TCGA-CJ-4878,t,T3a,absent,absent,no T category written; capsule/sinus invasion described (T3a derivable)
+55,TCGA-KL-8342,t,T2b,contradicted,contradicted,report states pT2 (>7 cm); registry T2b not written
+56,TCGA-BP-4790,t,T1a,contradicted,contradicted,report states pT1 (3.5 cm); registry T1a not written
+57,TCGA-EI-6881,histology,Adenocarcinoma in tubulovillous adenoma,term_absent,not_named,tubulopapillary adenocarcinoma; no adenoma mentioned
+58,TCGA-4G-AAZR,t,T2a,contradicted,contradicted,report states pT3 (UICC 2009); registry T2a
+59,TCGA-CZ-5986,histology,"Clear cell adenocarcinoma, NOS",term_present,named,"renal cell carcinoma, clear cell type"
+60,TCGA-HT-A616,grade,G2,ambiguous,stated,well differentiated astrocytoma (grade II): one assertion of WHO grade II
+61,TCGA-XP-A8T8,t,T1,contradicted,contradicted,report states pT1b; registry T1
+62,TCGA-CJ-6031,grade,G3,stated,stated,Fuhrman nuclear grade 3
+63,TCGA-CJ-4903,t,T1b,absent,absent,5.0 cm confined; no T written
+64,TCGA-DD-AADK,grade,G3,absent,ambiguous,two HCC nodules: differentiation III and II
+65,TCGA-QH-A65R,grade,G3,stated,stated,grade 3 WHO
+66,TCGA-CH-5794,t,T2b,contradicted,contradicted,report states pT2c; registry T2b
+67,TCGA-AR-A24R,histology,"Infiltrating duct carcinoma, NOS",term_present,named,invasive ductal carcinoma
+68,TCGA-CR-7390,grade,G2,stated,stated,moderately differentiated
+69,TCGA-CN-4722,grade,G1,absent,absent,no grade anywhere in report
+70,TCGA-EO-A1Y8,grade,G3,absent,absent,'Histologic Grade: Not applicable'
+71,TCGA-MP-A4T6,histology,"Adenocarcinoma, NOS",term_present,named,adenocarcinoma
+72,TCGA-CG-5722,grade,G3,absent,stated,'weakly differentiated' (translation of poorly differentiated) for the gastric tumour
+73,TCGA-BH-A18I,t,T1c,stated,stated,"report states pT1c (T STAGE, PATHOLOGIC: pT1c) = registry T1c"
+74,TCGA-VG-A8LO,grade,GB,absent,absent,no grade stated; registry value 'GB' is non-standard
+75,TCGA-A8-A07J,t,T2,stated,stated,pT2(m)
+76,TCGA-EJ-5499,histology,Acinar cell carcinoma,term_absent,named,prostate adenocarcinoma (Gleason 4+3) = conventional acinar type; 'acinar' not written (judgement call)
+77,TCGA-L5-A8NE,grade,GX,absent,absent,no grade anywhere; registry GX
+78,TCGA-CQ-7072,grade,G3,ambiguous,ambiguous,'moderately differentiated' and 'G3: Poorly differentiated'
+79,TCGA-HC-7209,t,T2c,stated,stated,pTNM stage T2c N0 Mx
+80,TCGA-AG-3881,histology,Mucinous adenocarcinoma,term_absent,named,mucinous carcinoma
+81,TCGA-SX-A71S,t,T1,absent,absent,2.0 cm renal tumour; no T anywhere
+82,TCGA-J9-A8CK,t,T3a,ambiguous,contradicted,clinical notes 'T2b/T3'; registry T3a not written (extraprostatic extension described)
+83,TCGA-73-4677,t,T2a,ambiguous,stated,pT 2a (and 'Visceral pleural involvement: present (pT2)')
+84,TCGA-D8-A143,histology,"Infiltrating duct carcinoma, NOS",term_absent,named,Latin 'carcinoma ductale invasivum'
+85,TCGA-BJ-A0ZH,t,T2,stated,stated,AJCC tumor stage pT2 N1b
+86,TCGA-MK-A4N7,t,T2,stated,stated,pT2
+87,TCGA-BP-5170,histology,"Clear cell adenocarcinoma, NOS",term_present,named,"renal cell carcinoma, clear cell type"
+88,TCGA-S9-A6WD,grade,G3,ambiguous,stated,anaplastic oligodendroglioma WHO grade III ('otherwise well differentiated' is descriptive)
+89,TCGA-EK-A2RD,t,T1b1,ambiguous,stated,"checklist prints options pT1/pT1b/pT1b1; pT1b1 repeated, likely the selection (low confidence)"
+90,TCGA-JW-A5VL,grade,G1,absent,absent,no grade anywhere
+91,TCGA-AR-A1AO,t,T1,contradicted,stated,"AJCC pTlc (OCR T1c), a subcategory of registry T1"
+92,TCGA-BR-A4J5,grade,G3,stated,stated,poorly differentiated
+93,TCGA-HT-7468,grade,G3,contradicted,ambiguous,anaplastic oligodendroglioma in a background of low-grade oligodendroglioma
+94,TCGA-85-A4QR,t,T2a,absent,absent,no T written; 5 cm lung tumour
+95,TCGA-BR-7197,grade,GX,absent,absent,'Histologic grade:' left blank; registry GX
+96,TCGA-DD-AAW3,t,T1,ambiguous,ambiguous,"'Pathologic stage: AJCC (pT1), (pT2)'"
+97,TCGA-A5-A0GE,grade,G2,ambiguous,stated,FIGO grade 2; 'nuclear grade 2-3' is a separate scale
+98,TCGA-EI-6511,t,T3,absent,absent,rectal tumour infiltrating fat; no T written
+99,TCGA-CZ-4863,t,T3b,ambiguous,stated,T3b N0 MX
+100,TCGA-A2-A0CV,t,T2,stated,stated,pT2N1aMX

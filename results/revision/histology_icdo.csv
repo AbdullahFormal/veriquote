@@ -1,0 +1,7 @@
+model,condition,n,lenient,code,group,unmapped
+llama3.1:8b,cite,500,0.758,0.858,0.92,28
+llama3.1:8b,direct,500,0.76,0.858,0.922,21
+llama3.1:8b,retrieve_cite,500,0.75,0.85,0.912,29
+qwen3:8b,cite,500,0.708,0.802,0.87,28
+qwen3:8b,direct,500,0.716,0.81,0.898,23
+qwen3:8b,retrieve_cite,500,0.704,0.802,0.872,28

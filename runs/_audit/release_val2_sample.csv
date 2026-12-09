@@ -1,0 +1,101 @@
+n,barcode,field,registry_value
+1,TCGA-F2-A44H,grade,G2
+2,TCGA-L5-A8NH,grade,GX
+3,TCGA-EM-A3O8,t,T1b
+4,TCGA-55-6980,t,T1
+5,TCGA-FD-A43S,histology,Transitional cell carcinoma
+6,TCGA-D1-A15X,grade,High Grade
+7,TCGA-69-7765,t,T4
+8,TCGA-WL-A834,t,T1b1
+9,TCGA-V1-A9ZR,t,T4
+10,TCGA-VQ-A94P,grade,GX
+11,TCGA-IQ-A61E,grade,G2
+12,TCGA-YC-A9TC,histology,Transitional cell carcinoma
+13,TCGA-12-1598,histology,Glioblastoma
+14,TCGA-AJ-A3NE,grade,G3
+15,TCGA-BP-4349,t,T1a
+16,TCGA-61-2097,histology,"Serous cystadenocarcinoma, NOS"
+17,TCGA-DD-A114,grade,G3
+18,TCGA-KC-A4BL,t,T2c
+19,TCGA-C5-A907,grade,G2
+20,TCGA-C5-A7UC,grade,G3
+21,TCGA-22-4593,histology,"Squamous cell carcinoma, NOS"
+22,TCGA-2Y-A9H0,grade,G1
+23,TCGA-BP-5190,grade,G3
+24,TCGA-AG-3742,t,T1
+25,TCGA-P5-A5F1,grade,G2
+26,TCGA-ET-A40S,t,T2
+27,TCGA-CV-7095,histology,"Squamous cell carcinoma, NOS"
+28,TCGA-HT-7603,grade,G2
+29,TCGA-HU-8238,t,T3
+30,TCGA-CN-5373,t,T1
+31,TCGA-85-A512,t,T1b
+32,TCGA-C5-A1MN,histology,"Squamous cell carcinoma, NOS"
+33,TCGA-BS-A0WQ,grade,G2
+34,TCGA-IG-A97I,histology,"Squamous cell carcinoma, NOS"
+35,TCGA-BP-4968,grade,G3
+36,TCGA-DX-A6YQ,histology,Fibromyxosarcoma
+37,TCGA-2W-A8YY,grade,G3
+38,TCGA-AP-A0LG,grade,G3
+39,TCGA-BP-4989,grade,G3
+40,TCGA-CZ-5453,t,T2
+41,TCGA-DJ-A2QC,t,T2
+42,TCGA-A3-A8OW,t,T3a
+43,TCGA-E2-A105,t,T2
+44,TCGA-E2-A574,histology,"Infiltrating duct carcinoma, NOS"
+45,TCGA-FY-A3R7,histology,"Papillary adenocarcinoma, NOS"
+46,TCGA-D1-A0ZU,grade,G2
+47,TCGA-AA-3861,t,T3
+48,TCGA-EJ-7789,t,T3a
+49,TCGA-D1-A16D,grade,G2
+50,TCGA-XF-AAN4,t,T3b
+51,TCGA-SW-A7EA,grade,GX
+52,TCGA-RY-A845,grade,G2
+53,TCGA-23-2078,grade,G3
+54,TCGA-AN-A0FN,t,T1c
+55,TCGA-L5-A8NM,grade,GX
+56,TCGA-DD-AAE0,t,T3a
+57,TCGA-DD-AAVY,t,T3
+58,TCGA-A2-A1FZ,t,T2
+59,TCGA-CV-7103,grade,G2
+60,TCGA-A3-3357,grade,G3
+61,TCGA-EU-5907,t,T3a
+62,TCGA-AX-A3G1,grade,G3
+63,TCGA-FD-A3N6,histology,Transitional cell carcinoma
+64,TCGA-AP-A05H,grade,G3
+65,TCGA-24-1469,grade,G3
+66,TCGA-AG-3726,t,T2
+67,TCGA-RD-A7BW,grade,G3
+68,TCGA-BP-5173,t,T1a
+69,TCGA-DJ-A1QD,t,T2
+70,TCGA-85-A4CN,histology,"Squamous cell carcinoma, NOS"
+71,TCGA-DD-AAVZ,t,T1
+72,TCGA-EK-A2IP,grade,G3
+73,TCGA-D5-6539,histology,"Adenocarcinoma, NOS"
+74,TCGA-E9-A2JT,t,T2
+75,TCGA-BH-A1ET,t,T1
+76,TCGA-BP-5190,t,T1a
+77,TCGA-V4-A9EM,t,T4a
+78,TCGA-3A-A9IS,grade,G1
+79,TCGA-DU-5871,grade,G2
+80,TCGA-D1-A16V,histology,"Endometrioid adenocarcinoma, NOS"
+81,TCGA-K4-A3WV,t,T2b
+82,TCGA-P5-A5EV,grade,G2
+83,TCGA-IB-AAUT,histology,Mucinous adenocarcinoma
+84,TCGA-PN-A8MA,grade,G3
+85,TCGA-DZ-6131,histology,"Papillary adenocarcinoma, NOS"
+86,TCGA-EJ-8470,t,T2c
+87,TCGA-B5-A0JT,grade,G1
+88,TCGA-L5-A4OW,grade,GX
+89,TCGA-AX-A2H2,histology,"Serous cystadenocarcinoma, NOS"
+90,TCGA-AR-A24W,t,T2
+91,TCGA-EM-A4G1,t,T1b
+92,TCGA-A5-A0GD,grade,G2
+93,TCGA-B7-A5TN,histology,"Adenocarcinoma, intestinal type"
+94,TCGA-B0-4706,t,T3a
+95,TCGA-VQ-A927,grade,G1
+96,TCGA-BP-4963,t,T1b
+97,TCGA-E9-A244,t,T2
+98,TCGA-V5-A7RB,grade,GX
+99,TCGA-KL-8331,t,T2
+100,TCGA-23-1107,histology,"Serous cystadenocarcinoma, NOS"

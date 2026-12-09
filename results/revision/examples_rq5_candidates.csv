@@ -1,0 +1,43 @@
+cls,barcode,field,model,gold,predicted,evidence,stated
+registry_contradicts_text,TCGA-AK-3430,grade,qwen3:8b,G3,G2,"Renal cell adenocarcinoma, clear cell(type (6.5 cm), nuclear grade 2-3.",G2
+registry_contradicts_text,TCGA-AK-3430,grade,qwen3:8b,G3,G2,"Renal cell adenocarcinoma, clear cell(type (6.5 cm), nuclear grade 2-3.",G2
+registry_contradicts_text,TCGA-BC-A3KF,grade,qwen3:8b,G2,G3,Histologic grade: grade 3 of 4 (Edmondson and Steiner. classification.,G3
+registry_contradicts_text,TCGA-BC-A3KF,grade,llama3.1:8b,G2,G3,Histologic grade: grade 3 of 4 (Edmondson and Steiner classification.,G3
+registry_contradicts_text,TCGA-BC-A3KF,grade,llama3.1:8b,G2,G3,Histologic grade: grade 3 of 4 (Edmondson and Steiner classification.,G3
+registry_contradicts_text,TCGA-CG-5721,grade,qwen3:8b,G3,G2,moderately differentiated,G2
+derived_from_prose,TCGA-30-1867,grade,qwen3:8b,GX,G2,Papillary serous carcinoma.,
+derived_from_prose,TCGA-AK-3427,grade,llama3.1:8b,GX,G2,One chromophobe renal cell carcinoma located in the middle portion (1.4 cm).,
+derived_from_prose,TCGA-AK-3433,grade,qwen3:8b,GX,G2,"Renal cell carcinoma, chromophobe type (9.0 cm gros's measurement).",
+derived_from_prose,TCGA-AK-3465,grade,qwen3:8b,GX,G2,"Oncocytic chromophobe renal cell carcinoma, 5.5 cm",
+derived_from_prose,TCGA-AK-3465,grade,qwen3:8b,GX,G2,"Oncocytic chromophobe renal cell carcinoma, 5.5 cm.",
+derived_from_prose,TCGA-BB-4228,grade,qwen3:8b,GX,G2,GLECTION DATE/TIME. lst Specimen collected. d. Accessioned or.,
+abstained_label_absent,TCGA-30-1867,grade,qwen3:8b,GX,not stated,"SPECIMEN LABELED ""OMENTAL TUMOI. Papillary serous carcinoma.",
+abstained_label_absent,TCGA-30-1867,grade,llama3.1:8b,GX,not stated,Papillary serous carcinoma.,
+abstained_label_absent,TCGA-30-1867,grade,llama3.1:8b,GX,not stated,Papillary serous carcinoma.,
+abstained_label_absent,TCGA-AK-3427,grade,qwen3:8b,GX,not stated,Frozen Section Diagnosis: 1FS- ONCOCYTOMA PER.,
+abstained_label_absent,TCGA-AK-3433,grade,llama3.1:8b,GX,not stated,"Renal cell carcinoma, chromophobe type (9.0 cm gros's measurement).",
+abstained_label_absent,TCGA-AK-3433,grade,llama3.1:8b,GX,not stated,"Renal cell carcinoma, chromophobe type (9.0 cm gros's measurement).",
+ambiguous_multiple,TCGA-23-1024,grade,qwen3:8b,G3,G2,High-grade papillary serous carcinoma.,HIGH; G2
+ambiguous_multiple,TCGA-23-1107,grade,qwen3:8b,G3,not stated,OPERATIVE CONSULT (FROZEN) : FS1: High grade mullerian carcinoma.,HIGH; G2; G3
+ambiguous_multiple,TCGA-23-1107,grade,llama3.1:8b,G3,not stated,OPERATIVE CONSULT (FROZEN): FS1: High grade mullerian carcinoma.,HIGH; G2; G3
+ambiguous_multiple,TCGA-4P-AA8J,grade,qwen3:8b,G2,GRADE 2 (MODERATELY DIFFERENTIATED),"Histologic type: SQUAMOUS CELL CARCINOMA, KERATINIZING TYPE. Grade: GRADE 2 (MODERATELY DIFFERENTIATED).",G2; G1
+ambiguous_multiple,TCGA-BA-7269,grade,qwen3:8b,G1,G2,"G2 - two lymph node candidates, bisected node inked green.",G1; G2; G3
+ambiguous_multiple,TCGA-BA-7269,grade,llama3.1:8b,G1,G3,"Tumor histologic type/subtype: squamous cell carcinoma, well differentiated.",G1; G2; G3
+model_missed,TCGA-23-1118,grade,llama3.1:8b,G3,not stated,"Left ovarian serous papillary adenocarcinoma, high grade.",HIGH; G3
+model_missed,TCGA-30-1857,grade,llama3.1:8b,G3,not stated,The margins of resection are free of tumor.,G3
+model_missed,TCGA-30-1861,grade,llama3.1:8b,G3,not stated,METASTATIC ADENOCARCINOMA.,G3
+model_missed,TCGA-B8-5158,grade,llama3.1:8b,G4,not stated,Histologic grade (if applicable): Fuhrman nuclear grade 4 (of 4).,G4
+model_missed,TCGA-BA-5556,grade,qwen3:8b,G3,not stated,No dysplasia or invasive carcinoma identified.,G3
+model_missed,TCGA-BA-5556,grade,qwen3:8b,G3,not stated,No dysplasia or invasive carcinoma identified.,G3
+model_wrong,TCGA-23-1029,grade,llama3.1:8b,G3,High-grade,"High-grade mulierian carcinoma, serous-type.",HIGH
+model_wrong,TCGA-23-1029,grade,llama3.1:8b,G3,High-grade,OPERATIVE CONSULT (FROZEN): FROZEN SECTION 1 PART B: High-grade carcinoma.,HIGH
+model_wrong,TCGA-23-1032,grade,qwen3:8b,G3,G2,high nuclear grade,HIGH
+model_wrong,TCGA-23-1113,grade,qwen3:8b,G3,G2,high-grade papillary serous carcinoma,HIGH
+model_wrong,TCGA-23-1118,grade,qwen3:8b,G3,G2,"Left ovarian serous papillary adenocarcinoma, high grade.",HIGH; G3
+model_wrong,TCGA-23-1118,grade,llama3.1:8b,G3,high grade,"Left ovarian serous papillary adenocarcinoma, high grade.",HIGH; G3
+fabricated_evidence,TCGA-30-1855,grade,llama3.1:8b,G3,not stated,The report does not mention the tumour grade.,G3
+fabricated_evidence,TCGA-AK-3427,grade,llama3.1:8b,GX,not stated,Clinical History/Diagnosis: Clinical History/Diagnosis: ? Renal Cell CA vs. TCC.,
+fabricated_evidence,TCGA-BA-6872,grade,qwen3:8b,G2,not stated,Comment: Comment: None.,G2
+fabricated_evidence,TCGA-BI-A20A,grade,llama3.1:8b,G3,MODERATE TO POORLY DIFFERENTIATED,HISTOLOGIC GRADE: HISTOLOGIC GRADE: MODERATE TO POORLY DIFFERENTIATED.,G3; HIGH
+fabricated_evidence,TCGA-CG-4301,grade,qwen3:8b,G3,G2,not stated,G3
+fabricated_evidence,TCGA-CG-4474,grade,qwen3:8b,G3,G2,not stated,G3

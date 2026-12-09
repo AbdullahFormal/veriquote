@@ -1,0 +1,7 @@
+field,condition,checker,n,errors,auroc,recall@5%,recall@10%,recall@20%
+t,cite,nli_general,120,41,0.798,0.659,0.707,0.732
+t,cite,nli_medical,120,41,0.798,0.659,0.707,0.732
+t,cite,span_score,120,41,0.574,0.171,0.244,1.0
+t,retrieve_cite,nli_general,120,50,0.865,0.6,0.8,0.86
+t,retrieve_cite,nli_medical,120,50,0.865,0.6,0.8,0.86
+t,retrieve_cite,span_score,120,50,0.493,0.08,0.2,0.2

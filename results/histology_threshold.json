@@ -1,0 +1,158 @@
+{
+ "qwen3:8b|direct": {
+  "0.4": {
+   "acc": 0.87,
+   "agree_with_code": 0.8
+  },
+  "0.5": {
+   "acc": 0.868,
+   "agree_with_code": 0.802
+  },
+  "0.6": {
+   "acc": 0.716,
+   "agree_with_code": 0.794
+  },
+  "0.7": {
+   "acc": 0.672,
+   "agree_with_code": 0.81
+  },
+  "0.8": {
+   "acc": 0.664,
+   "agree_with_code": 0.818
+  },
+  "1.0": {
+   "acc": 0.664,
+   "agree_with_code": 0.818
+  }
+ },
+ "qwen3:8b|cite": {
+  "0.4": {
+   "acc": 0.854,
+   "agree_with_code": 0.782
+  },
+  "0.5": {
+   "acc": 0.852,
+   "agree_with_code": 0.784
+  },
+  "0.6": {
+   "acc": 0.708,
+   "agree_with_code": 0.776
+  },
+  "0.7": {
+   "acc": 0.662,
+   "agree_with_code": 0.794
+  },
+  "0.8": {
+   "acc": 0.656,
+   "agree_with_code": 0.8
+  },
+  "1.0": {
+   "acc": 0.656,
+   "agree_with_code": 0.8
+  }
+ },
+ "qwen3:8b|retrieve_cite": {
+  "0.4": {
+   "acc": 0.852,
+   "agree_with_code": 0.784
+  },
+  "0.5": {
+   "acc": 0.85,
+   "agree_with_code": 0.786
+  },
+  "0.6": {
+   "acc": 0.704,
+   "agree_with_code": 0.76
+  },
+  "0.7": {
+   "acc": 0.656,
+   "agree_with_code": 0.784
+  },
+  "0.8": {
+   "acc": 0.65,
+   "agree_with_code": 0.79
+  },
+  "1.0": {
+   "acc": 0.65,
+   "agree_with_code": 0.79
+  }
+ },
+ "llama3.1:8b|direct": {
+  "0.4": {
+   "acc": 0.9,
+   "agree_with_code": 0.784
+  },
+  "0.5": {
+   "acc": 0.898,
+   "agree_with_code": 0.786
+  },
+  "0.6": {
+   "acc": 0.76,
+   "agree_with_code": 0.764
+  },
+  "0.7": {
+   "acc": 0.71,
+   "agree_with_code": 0.794
+  },
+  "0.8": {
+   "acc": 0.698,
+   "agree_with_code": 0.802
+  },
+  "1.0": {
+   "acc": 0.698,
+   "agree_with_code": 0.802
+  }
+ },
+ "llama3.1:8b|cite": {
+  "0.4": {
+   "acc": 0.902,
+   "agree_with_code": 0.766
+  },
+  "0.5": {
+   "acc": 0.9,
+   "agree_with_code": 0.768
+  },
+  "0.6": {
+   "acc": 0.758,
+   "agree_with_code": 0.746
+  },
+  "0.7": {
+   "acc": 0.708,
+   "agree_with_code": 0.772
+  },
+  "0.8": {
+   "acc": 0.696,
+   "agree_with_code": 0.78
+  },
+  "1.0": {
+   "acc": 0.696,
+   "agree_with_code": 0.78
+  }
+ },
+ "llama3.1:8b|retrieve_cite": {
+  "0.4": {
+   "acc": 0.894,
+   "agree_with_code": 0.77
+  },
+  "0.5": {
+   "acc": 0.892,
+   "agree_with_code": 0.772
+  },
+  "0.6": {
+   "acc": 0.75,
+   "agree_with_code": 0.75
+  },
+  "0.7": {
+   "acc": 0.702,
+   "agree_with_code": 0.778
+  },
+  "0.8": {
+   "acc": 0.688,
+   "agree_with_code": 0.788
+  },
+  "1.0": {
+   "acc": 0.688,
+   "agree_with_code": 0.788
+  }
+ }
+}

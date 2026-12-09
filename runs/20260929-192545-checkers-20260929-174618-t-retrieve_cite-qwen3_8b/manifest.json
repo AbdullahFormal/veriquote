@@ -1,0 +1,86 @@
+{
+  "run_id": "20260929-192545-checkers-20260929-174618-t-retrieve_cite-qwen3_8b",
+  "name": "checkers-20260929-174618-t-retrieve_cite-qwen3_8b",
+  "status": "running",
+  "started_utc": "2026-09-29T19:25:45.490910+00:00",
+  "elapsed_s": 1489.0,
+  "n_records": 75,
+  "config": {
+    "source_run": "20260929-174618-t-retrieve_cite-qwen3_8b",
+    "source_config": {
+      "field": "t",
+      "condition": "retrieve_cite",
+      "model": "qwen3:8b",
+      "n": 120,
+      "split": "val",
+      "seed": 0,
+      "top_k": 3,
+      "chunk_target": 700,
+      "cohort_size": 927,
+      "sampled": 120,
+      "model_fingerprint": {
+        "model": "qwen3:8b",
+        "digest": null,
+        "family": "qwen3",
+        "parameter_size": "8.2B",
+        "quantization_level": "Q4_K_M",
+        "seed": 0,
+        "temperature": 0.0,
+        "num_ctx": 8192
+      },
+      "json_schema": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "string",
+            "description": "The extracted value, or \"not stated\" if absent."
+          },
+          "evidence": {
+            "type": "string",
+            "description": "Verbatim quote from the report supporting the value. Copy exactly; do not paraphrase."
+          }
+        },
+        "required": [
+          "value",
+          "evidence"
+        ],
+        "additionalProperties": false
+      },
+      "system_prompt": "You are reading a pathology report and extracting a single structured field. Answer only from the report. Do not infer, estimate, or use outside medical knowledge to fill gaps."
+    },
+    "field": "t",
+    "nli_model": "microsoft/deberta-large-mnli",
+    "medical_nli_model": "microsoft/deberta-large-mnli",
+    "medical_is_placeholder": true,
+    "judge_model": "qwen3:8b",
+    "nli_fingerprint": {
+      "nli_model": "microsoft/deberta-large-mnli",
+      "labels": {
+        "0": "CONTRADICTION",
+        "1": "NEUTRAL",
+        "2": "ENTAILMENT"
+      },
+      "device": "cuda"
+    },
+    "judge_fingerprint": {
+      "model": "qwen3:8b",
+      "digest": null,
+      "family": "qwen3",
+      "parameter_size": "8.2B",
+      "quantization_level": "Q4_K_M",
+      "seed": 0,
+      "temperature": 0.0,
+      "num_ctx": 8192
+    },
+    "nli_seconds_general": 13.1,
+    "nli_seconds_medical": 0.0
+  },
+  "git": {
+    "sha": "78fd0857245e34ebfcd1e8fb1c9aaae6f7890239",
+    "dirty": false
+  },
+  "env": {
+    "python": "3.14.7",
+    "platform": "Windows-11-10.0.26200-SP0"
+  }
+}

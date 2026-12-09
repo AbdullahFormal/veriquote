@@ -1,0 +1,22 @@
+# Source corpora and model weights are obtained separately (see README) and
+# must not be committed: MedNLI is PhysioNet credentialed data, and the
+# prostatectomy reports are not redistributed.
+data/
+models/
+.cache/
+
+# Generated
+paper/figures/
+runs/_mednli_train/
+runs/_judge_cache/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+
+# Marker of the build script in the private repository
+.veriquote-release

@@ -1,0 +1,9 @@
+{
+ "n": 100,
+ "kappa_exact_reviewers": 0.909,
+ "agreement_exact_reviewers": 0.93,
+ "agreement_binary_reviewers": 0.98,
+ "kappa_binary_reviewers": 0.957,
+ "gradeT_binary_second_vs_release": 0.912,
+ "gradeT_binary_first_vs_release": 0.912
+}

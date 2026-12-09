@@ -1,0 +1,462 @@
+{
+ "rq3": [
+  {
+   "model": "llama3.1:8b",
+   "field": "grade",
+   "cond": "cite",
+   "errors": 183,
+   "span_score": [
+    0.534,
+    0.17
+   ],
+   "nli_general": [
+    0.751,
+    0.27
+   ],
+   "nli_medical": [
+    0.807,
+    0.5
+   ],
+   "judge_score": [
+    0.831,
+    0.54
+   ]
+  },
+  {
+   "model": "llama3.1:8b",
+   "field": "grade",
+   "cond": "retrieve_cite",
+   "errors": 200,
+   "span_score": [
+    0.573,
+    0.22
+   ],
+   "nli_general": [
+    0.787,
+    0.26
+   ],
+   "nli_medical": [
+    0.824,
+    0.58
+   ],
+   "judge_score": [
+    0.845,
+    0.74
+   ]
+  },
+  {
+   "model": "llama3.1:8b",
+   "field": "histology",
+   "cond": "cite",
+   "errors": 121,
+   "span_score": [
+    0.485,
+    0.1
+   ],
+   "nli_general": [
+    0.599,
+    0.16
+   ],
+   "nli_medical": [
+    0.573,
+    0.17
+   ],
+   "judge_score": [
+    0.53,
+    0.07
+   ]
+  },
+  {
+   "model": "llama3.1:8b",
+   "field": "histology",
+   "cond": "retrieve_cite",
+   "errors": 125,
+   "span_score": [
+    0.515,
+    0.13
+   ],
+   "nli_general": [
+    0.6,
+    0.19
+   ],
+   "nli_medical": [
+    0.573,
+    0.2
+   ],
+   "judge_score": [
+    0.552,
+    0.19
+   ]
+  },
+  {
+   "model": "llama3.1:8b",
+   "field": "t",
+   "cond": "cite",
+   "errors": 158,
+   "span_score": [
+    0.596,
+    0.27
+   ],
+   "nli_general": [
+    0.813,
+    0.59
+   ],
+   "nli_medical": [
+    0.8,
+    0.53
+   ],
+   "judge_score": [
+    0.798,
+    0.25
+   ]
+  },
+  {
+   "model": "llama3.1:8b",
+   "field": "t",
+   "cond": "retrieve_cite",
+   "errors": 200,
+   "span_score": [
+    0.656,
+    0.36
+   ],
+   "nli_general": [
+    0.844,
+    0.69
+   ],
+   "nli_medical": [
+    0.838,
+    0.7
+   ],
+   "judge_score": [
+    0.817,
+    0.26
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "field": "grade",
+   "cond": "cite",
+   "errors": 147,
+   "span_score": [
+    0.535,
+    0.12
+   ],
+   "nli_general": [
+    0.729,
+    0.24
+   ],
+   "nli_medical": [
+    0.775,
+    0.39
+   ],
+   "judge_score": [
+    0.846,
+    0.5
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "field": "grade",
+   "cond": "retrieve_cite",
+   "errors": 170,
+   "span_score": [
+    0.528,
+    0.12
+   ],
+   "nli_general": [
+    0.732,
+    0.14
+   ],
+   "nli_medical": [
+    0.772,
+    0.35
+   ],
+   "judge_score": [
+    0.834,
+    0.48
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "field": "histology",
+   "cond": "cite",
+   "errors": 146,
+   "span_score": [
+    0.551,
+    0.21
+   ],
+   "nli_general": [
+    0.655,
+    0.31
+   ],
+   "nli_medical": [
+    0.636,
+    0.31
+   ],
+   "judge_score": [
+    0.616,
+    0.27
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "field": "histology",
+   "cond": "retrieve_cite",
+   "errors": 148,
+   "span_score": [
+    0.501,
+    0.11
+   ],
+   "nli_general": [
+    0.656,
+    0.34
+   ],
+   "nli_medical": [
+    0.659,
+    0.36
+   ],
+   "judge_score": [
+    0.628,
+    0.3
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "field": "t",
+   "cond": "cite",
+   "errors": 174,
+   "span_score": [
+    0.559,
+    0.22
+   ],
+   "nli_general": [
+    0.891,
+    0.82
+   ],
+   "nli_medical": [
+    0.873,
+    0.82
+   ],
+   "judge_score": [
+    0.88,
+    0.82
+   ]
+  },
+  {
+   "model": "qwen3:8b",
+   "field": "t",
+   "cond": "retrieve_cite",
+   "errors": 209,
+   "span_score": [
+    0.57,
+    0.23
+   ],
+   "nli_general": [
+    0.908,
+    0.83
+   ],
+   "nli_medical": [
+    0.895,
+    0.85
+   ],
+   "judge_score": [
+    0.893,
+    0.22
+   ]
+  }
+ ],
+ "ece_range": [
+  0.101,
+  0.405
+ ],
+ "ece_judge_grade": [
+  0.101,
+  0.106,
+  0.109,
+  0.132
+ ],
+ "origin": {
+  "t|model|span_score": 0.629,
+  "t|model|n": 567,
+  "t|model|nli_general": 0.893,
+  "t|model|nli_medical": 0.881,
+  "t|model|judge_score": 0.873,
+  "t|registry|span_score": 0.484,
+  "t|registry|n": 174,
+  "t|registry|nli_general": 0.772,
+  "t|registry|nli_medical": 0.756,
+  "t|registry|judge_score": 0.76,
+  "grade|model|span_score": 0.546,
+  "grade|model|n": 479,
+  "grade|model|nli_general": 0.775,
+  "grade|model|nli_medical": 0.834,
+  "grade|model|judge_score": 0.872,
+  "grade|registry|span_score": 0.535,
+  "grade|registry|n": 221,
+  "grade|registry|nli_general": 0.695,
+  "grade|registry|nli_medical": 0.709,
+  "grade|registry|judge_score": 0.765,
+  "histology|model|span_score": 0.595,
+  "histology|model|n": 192,
+  "histology|model|nli_general": 0.68,
+  "histology|model|nli_medical": 0.671,
+  "histology|model|judge_score": 0.653,
+  "histology|registry|span_score": 0.467,
+  "histology|registry|n": 348,
+  "histology|registry|nli_general": 0.593,
+  "histology|registry|nli_medical": 0.572,
+  "histology|registry|judge_score": 0.533
+ },
+ "origin_overall_model": {
+  "nli_general": 0.783,
+  "nli_medical": 0.796,
+  "judge_score": 0.8
+ },
+ "origin_overall_registry": {
+  "nli_general": 0.686,
+  "nli_medical": 0.679,
+  "judge_score": 0.686
+ },
+ "rq5_by_field": {
+  "grade": {
+   "model_wrong": 23.9,
+   "model_missed": 38.6,
+   "ambiguous_multiple": 18.7,
+   "derived_from_prose": 2.4,
+   "abstained_label_absent": 10.6,
+   "registry_contradicts_text": 2.3,
+   "both_unsupported": 0.7,
+   "fabricated_evidence": 2.9,
+   "n": 700
+  },
+  "histology": {
+   "fabricated_evidence": 5.9,
+   "registry_contradicts_text": 63.9,
+   "model_wrong": 28.1,
+   "both_unsupported": 1.1,
+   "model_missed": 0.4,
+   "abstained_label_absent": 0.6,
+   "n": 540
+  },
+  "t": {
+   "derived_from_prose": 48.2,
+   "abstained_label_absent": 12.3,
+   "registry_contradicts_text": 8.9,
+   "model_wrong": 15.8,
+   "ambiguous_multiple": 2.3,
+   "fabricated_evidence": 12.4,
+   "both_unsupported": 0.1,
+   "n": 741
+  }
+ },
+ "rq5_overall": {
+  "derived_from_prose": 18.9,
+  "abstained_label_absent": 8.5,
+  "registry_contradicts_text": 21.6,
+  "model_wrong": 22.0,
+  "ambiguous_multiple": 7.5,
+  "fabricated_evidence": 7.3,
+  "model_missed": 13.7,
+  "both_unsupported": 0.6,
+  "n": 1981
+ },
+ "registry_share_by_model": {
+  "llama3.1:8b": 38.3,
+  "qwen3:8b": 36.7
+ },
+ "sweep": [
+  {
+   "th": 0.7,
+   "registry": 38.6,
+   "fab": 3.5,
+   "fab_by_field": {
+    "t": 6.5,
+    "grade": 1.3,
+    "histology": 2.4
+   }
+  },
+  {
+   "th": 0.75,
+   "registry": 38.6,
+   "fab": 4.4,
+   "fab_by_field": {
+    "t": 6.9,
+    "grade": 1.6,
+    "histology": 4.8
+   }
+  },
+  {
+   "th": 0.8,
+   "registry": 37.9,
+   "fab": 5.8,
+   "fab_by_field": {
+    "t": 9.6,
+    "grade": 2.0,
+    "histology": 5.4
+   }
+  },
+  {
+   "th": 0.85,
+   "registry": 37.5,
+   "fab": 7.3,
+   "fab_by_field": {
+    "t": 12.4,
+    "grade": 2.9,
+    "histology": 5.9
+   }
+  },
+  {
+   "th": 0.9,
+   "registry": 37.1,
+   "fab": 8.5,
+   "fab_by_field": {
+    "t": 13.9,
+    "grade": 4.3,
+    "histology": 6.7
+   }
+  },
+  {
+   "th": 0.95,
+   "registry": 37.0,
+   "fab": 9.3,
+   "fab_by_field": {
+    "t": 15.0,
+    "grade": 5.1,
+    "histology": 6.9
+   }
+  },
+  {
+   "th": 1.0,
+   "registry": 33.3,
+   "fab": 22.2,
+   "fab_by_field": {
+    "t": 32.4,
+    "grade": 16.0,
+    "histology": 16.1
+   }
+  }
+ ],
+ "short_reports": {
+  "0": {
+   "excluded": 0,
+   "registry": 37.5
+  },
+  "100": {
+   "excluded": 20,
+   "registry": 36.9
+  },
+  "200": {
+   "excluded": 96,
+   "registry": 35.6
+  },
+  "300": {
+   "excluded": 121,
+   "registry": 35.1
+  },
+  "500": {
+   "excluded": 245,
+   "registry": 35.7
+  }
+ },
+ "n_errors": 1981
+}

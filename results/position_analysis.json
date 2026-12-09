@@ -1,0 +1,103 @@
+{
+ "accuracy_by_position": {
+  "grade|cite|first": [
+   0.677,
+   520
+  ],
+  "grade|cite|last": [
+   0.85,
+   140
+  ],
+  "grade|cite|middle": [
+   0.814,
+   118
+  ],
+  "grade|direct|first": [
+   0.704,
+   520
+  ],
+  "grade|direct|last": [
+   0.864,
+   140
+  ],
+  "grade|direct|middle": [
+   0.839,
+   118
+  ],
+  "grade|retrieve_cite|first": [
+   0.637,
+   520
+  ],
+  "grade|retrieve_cite|last": [
+   0.793,
+   140
+  ],
+  "grade|retrieve_cite|middle": [
+   0.805,
+   118
+  ],
+  "t|cite|first": [
+   0.964,
+   306
+  ],
+  "t|cite|last": [
+   0.951,
+   182
+  ],
+  "t|cite|middle": [
+   0.969,
+   128
+  ],
+  "t|direct|first": [
+   0.961,
+   306
+  ],
+  "t|direct|last": [
+   0.945,
+   182
+  ],
+  "t|direct|middle": [
+   0.953,
+   128
+  ],
+  "t|retrieve_cite|first": [
+   0.791,
+   306
+  ],
+  "t|retrieve_cite|last": [
+   0.852,
+   182
+  ],
+  "t|retrieve_cite|middle": [
+   0.922,
+   128
+  ]
+ },
+ "t_retrieval_hit_by_position": {
+  "first": {
+   "hit_rate": 0.778,
+   "accuracy": 0.791,
+   "n": 306
+  },
+  "last": {
+   "hit_rate": 0.901,
+   "accuracy": 0.852,
+   "n": 182
+  },
+  "middle": {
+   "hit_rate": 0.938,
+   "accuracy": 0.922,
+   "n": 128
+  }
+ },
+ "t_accuracy_by_hit": {
+  "False": {
+   "accuracy": 0.064,
+   "n": 94
+  },
+  "True": {
+   "accuracy": 0.975,
+   "n": 522
+  }
+ }
+}

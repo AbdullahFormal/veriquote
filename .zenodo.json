@@ -1,0 +1,16 @@
+{
+  "title": "VeriQuote: code and per-record outputs",
+  "upload_type": "software",
+  "description": "<p>Code and per-record outputs for <em>VeriQuote: Registry Labels and Evidence-Grounded Oncology Extraction</em> (Muhammad Abdullah and Ijaz Hussain, 2026). Two local 8B language models (qwen3:8b, llama3.1:8b) extract T category, grade, and histologic type from TCGA-Reports pathology reports and from public prostatectomy reports, each with a verbatim quote; seven checkers and a deterministic value-in-quote check verify the answers; and a deterministic audit compares each registry label with the report text.</p><p>Contents: the library and analysis scripts (MIT), every extraction and checker run with one record per report, the error audit and all reviewer verdicts, and the result tables (CC BY 4.0). Source corpora are not included: TCGA-Reports (doi:10.17632/hyg5xkznpx.1) and the prostatectomy reports (doi:10.5281/zenodo.14175293) are obtained from their own records, and quotes from the prostatectomy reports are stored as character offsets with a script that restores them. MedNLI-derived data and weights are not included.</p>",
+  "creators": [
+    {"name": "Abdullah, Muhammad", "affiliation": "Pakistan Institute of Engineering and Applied Sciences (PIEAS)"},
+    {"name": "Hussain, Ijaz", "affiliation": "Pakistan Institute of Engineering and Applied Sciences (PIEAS)"}
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": ["cancer registry", "clinical information extraction", "label noise", "large language models", "natural language inference", "pathology reports", "verification"],
+  "related_identifiers": [
+    {"identifier": "10.17632/hyg5xkznpx.1", "relation": "references", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.14175293", "relation": "references", "scheme": "doi"}
+  ]
+}

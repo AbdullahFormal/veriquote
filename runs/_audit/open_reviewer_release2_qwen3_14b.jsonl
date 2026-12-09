@@ -1,0 +1,100 @@
+{"n": 1, "status": "stated", "reason": "The report explicitly states 'moderately differentiated' for histologic grade, which is equivalent to the registry value G2.", "latency_s": 13.4}
+{"n": 2, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor.", "latency_s": 9.7}
+{"n": 3, "status": "stated", "reason": "The report explicitly states 'pT1b: Tumor more than 1 cm but not more than 2 cm in greatest dimension, limited to the thyroid' in the TNM Descriptors section, which directly corresponds to the registry value T1b.", "latency_s": 19.8}
+{"n": 4, "status": "stated", "reason": "The report explicitly states 'pT1 (maximal diameter of tumor is 1.5 cm)' for the right lung lower lobe resection, which corresponds to the registry value of T1.", "latency_s": 16.8}
+{"n": 5, "status": "named", "reason": "The report explicitly states 'Invasive high grade urothelial carcinoma with squamous differentiation,' which is equivalent to 'Transitional cell carcinoma' as the registry value.", "latency_s": 15.1}
+{"n": 6, "status": "contradicted", "reason": "The report states 'FIGO grade III (of III)' for the tumor, which corresponds to a low-grade histologic type, not 'High Grade' as recorded by the registry.", "latency_s": 15.3}
+{"n": 7, "status": "stated", "reason": "The report states that the tumors are interpreted as p stage IIIA (T4 NO MX), which explicitly includes the registry's value of T4.", "latency_s": 14.4}
+{"n": 8, "status": "stated", "reason": "The report explicitly states 'pT1a1' in the Pathologic Staging (pTNM) section, which corresponds to the registry's value of T1b1 in the same category (pT1a1 is a subcategory of pT1b1).", "latency_s": 23.1}
+{"n": 9, "status": "contradicted", "reason": "The report describes extensive extraprostatic extension and bilateral seminal vesicle invasion, which are consistent with a T4 category, but it does not explicitly state 'T4' or any equivalent value for the pathologic T category.", "latency_s": 19.7}
+{"n": 10, "status": "stated", "reason": "The report explicitly states 'Histologic grade III - poorly differentiated', which corresponds to the registry value GX (Grade not determined or not applicable in some contexts, but here it is stated as Grade III).", "latency_s": 15.2}
+{"n": 11, "status": "stated", "reason": "The report explicitly states 'Histologic Grade: G2: Moderately differentiated to poorly differentiated', which matches the registry value of G2.", "latency_s": 21.2}
+{"n": 12, "status": "named", "reason": "The report explicitly names 'Urothelial carcinoma' as the histologic type, which is equivalent to 'Transitional cell carcinoma'.", "latency_s": 13.7}
+{"n": 13, "status": "named", "reason": "The report explicitly states 'GLIOBLASTOMA (WHO GRADE IV)' which directly names the registry's histologic type diagnosis.", "latency_s": 12.5}
+{"n": 14, "status": "ambiguous", "reason": "The report states 'Moderately to poorly differentiated, FIGO grade II-III' for histologic grade, which includes the registry's value (G3) but also includes a different value (G2).", "latency_s": 18.1}
+{"n": 15, "status": "stated", "reason": "The report states 'pT1 Tumor <= 7.0 cm in greatest dimension limited to the kidney', which corresponds to the registry value T1a.", "latency_s": 12.7}
+{"n": 16, "status": "not_named", "reason": "The report describes the tumor as 'mixed papillary serous and endometrioid adenocarcinoma,' but does not specifically name 'serous cystadenocarcinoma, NOS' as the histologic type.", "latency_s": 16.7}
+{"n": 17, "status": "stated", "reason": "The report explicitly states 'Grade 3 (of 4) hepatocellular carcinoma', which corresponds to the registry's value of G3.", "latency_s": 12.0}
+{"n": 18, "status": "absent", "reason": "The report does not mention the pathologic T category (T2c) or any other T category for the prostate tumor.", "latency_s": 11.5}
+{"n": 19, "status": "contradicted", "reason": "The report describes the tumor as 'moderately to poorly differentiated,' which contradicts the registry value of G2.", "latency_s": 10.7}
+{"n": 20, "status": "stated", "reason": "The report explicitly states 'G3 (Poorly-differentiated)' for the nuclear grade, which matches the registry value of G3.", "latency_s": 18.5}
+{"n": 21, "status": "named", "reason": "The report explicitly names 'squamous cell carcinoma' as the histologic type, which matches the registry value 'Squamous cell carcinoma, NOS'.", "latency_s": 12.8}
+{"n": 22, "status": "stated", "reason": "The report explicitly states 'well differentiated' for histologic grade, which is equivalent to G1.", "latency_s": 11.4}
+{"n": 23, "status": "stated", "reason": "The report explicitly states 'Fuhrman Nuclear Grade: Nuclear grade III/IV', which corresponds to the registry value G3.", "latency_s": 14.0}
+{"n": 24, "status": "contradicted", "reason": "The report states pT3 for the pathologic T category, which contradicts the registry value of T1.", "latency_s": 10.6}
+{"n": 25, "status": "absent", "reason": "The report does not mention histologic grade for the tumor, and the only mention of 'Grade' refers to a blood sample, not the tumor tissue.", "latency_s": 12.2}
+{"n": 26, "status": "stated", "reason": "The report explicitly states 'pT2: Tumor >2cm, but <=4cm, limited to thyroid', which corresponds to the registry value of T2.", "latency_s": 12.7}
+{"n": 27, "status": "named", "reason": "The report explicitly states 'MODERATELY DIFFERENTIATED SQUAMOUS CELL CARCINOMA' and 'INVASIVE SQUAMOUS CELL CARCINOMA' in multiple sections, which directly corresponds to the registry value 'Squamous cell carcinoma, NOS'.", "latency_s": 22.9}
+{"n": 28, "status": "stated", "reason": "The report explicitly states 'Who Grade II', which corresponds to the registry value G2.", "latency_s": 9.1}
+{"n": 29, "status": "stated", "reason": "The report explicitly states 'Depth of tumor invasion: T3' which matches the registry value of T3.", "latency_s": 10.9}
+{"n": 30, "status": "stated", "reason": "The report explicitly states 'PATHOLOGIC STAGING (pTNM): pT1' which matches the registry value of T1.", "latency_s": 17.8}
+{"n": 31, "status": "absent", "reason": "The report does not mention the pathologic T category.", "latency_s": 7.5}
+{"n": 32, "status": "named", "reason": "The report explicitly states 'KERATINIZING SQUAMOUS CELL CARCINOMA,' which is equivalent to the registry value 'Squamous cell carcinoma, NOS'.", "latency_s": 13.9}
+{"n": 33, "status": "contradicted", "reason": "The report states 'Grade 1' for histologic grade, which contradicts the registry's value of G2.", "latency_s": 12.6}
+{"n": 34, "status": "named", "reason": "The report explicitly states 'Squamous cell carcinoma' as the histologic type, which matches the registry value 'Squamous cell carcinoma, NOS'.", "latency_s": 12.6}
+{"n": 35, "status": "ambiguous", "reason": "The report states 'Fuhrman Nuclear Grade: Nuclear grade III/IV', which includes the registry's value (G3) but also mentions a different value (IV), making it ambiguous.", "latency_s": 15.8}
+{"n": 36, "status": "not_named", "reason": "The report refers to the tumor as 'high grade myxofibrosarcoma,' which is not the same as 'fibromyxosarcoma' stated by the registry.", "latency_s": 15.0}
+{"n": 37, "status": "stated", "reason": "The report explicitly states 'HISTOLOGIC GRADE: G3 = HIGH GRADE', which directly corresponds to the registry value of G3.", "latency_s": 15.4}
+{"n": 38, "status": "contradicted", "reason": "The report states 'nuclear grade 2 with focal nuclear grade 3', which contradicts the registry's value of G3, as it indicates a mix of grades rather than a single G3.", "latency_s": 16.0}
+{"n": 39, "status": "ambiguous", "reason": "The report states 'Fuhrman Nuclear Grade: Nuclear grade III/IV', which includes the registry's value (G3) but also mentions grade IV, making it ambiguous.", "latency_s": 15.1}
+{"n": 40, "status": "stated", "reason": "The report states 'AJCC Classification (6th Edition): T2 NX MX', which directly corresponds to the registry value of T2.", "latency_s": 13.0}
+{"n": 41, "status": "absent", "reason": "The report does not mention the pathologic T category (T2) or any other T category for the tumor.", "latency_s": 11.1}
+{"n": 42, "status": "stated", "reason": "The report explicitly states 'pT3a (tumor invades perirenal fat, but not beyond Gerota's fascia)', which matches the registry value of T3a.", "latency_s": 15.9}
+{"n": 43, "status": "stated", "reason": "The report states 'pT2' for the left breast invasive ductal carcinoma, which corresponds to the registry value of T2.", "latency_s": 15.5}
+{"n": 44, "status": "named", "reason": "The report explicitly states 'Invasive ductal carcinoma, NOS' which matches the registry value 'Infiltrating duct carcinoma, NOS' as they are equivalent terms.", "latency_s": 16.0}
+{"n": 45, "status": "named", "reason": "The report explicitly names 'Papillary carcinoma' as the histologic type, which is equivalent to the registry value 'Papillary adenocarcinoma, NOS' in the context of thyroid cancer.", "latency_s": 16.9}
+{"n": 46, "status": "ambiguous", "reason": "The report states FIGO grade II (of III) for the intrauterine tumor, which corresponds to G2, but also mentions FIGO grade III (of III) and FIGO grade I (of III) for other tumor foci, indicating multiple different grades within the same case.", "latency_s": 22.2}
+{"n": 47, "status": "stated", "reason": "The report explicitly states 'pT3' for the first tumor, which corresponds to the registry's value of T3.", "latency_s": 11.2}
+{"n": 48, "status": "stated", "reason": "The report explicitly states 'PATHOLOGIC TNM STAGE: pT3a' which matches the registry value of T3a.", "latency_s": 13.4}
+{"n": 49, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor.", "latency_s": 8.4}
+{"n": 50, "status": "stated", "reason": "The report explicitly states 'PATHOLOGIC TNM STAGE: pTisT3bNOMX', which directly includes the registry's value of T3b for the pathologic T category.", "latency_s": 22.9}
+{"n": 51, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor.", "latency_s": 9.8}
+{"n": 52, "status": "stated", "reason": "The report explicitly states 'WHO grade II' for the tumor, which corresponds to the registry's value of G2.", "latency_s": 11.4}
+{"n": 53, "status": "stated", "reason": "The report explicitly states 'high-grade (grade 3) papillary serous carcinoma', which directly corresponds to the registry value of G3.", "latency_s": 18.7}
+{"n": 54, "status": "stated", "reason": "The report states 'T Stage: 1', which corresponds to the registry value T1c.", "latency_s": 9.3}
+{"n": 55, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor.", "latency_s": 8.8}
+{"n": 56, "status": "absent", "reason": "The report does not mention the pathologic T category; it only describes the tumor's gross and microscopic features, resection margins, and other findings, but does not assign a T stage.", "latency_s": 14.7}
+{"n": 57, "status": "stated", "reason": "The report explicitly states 'AJCC (pT3), (pT4)' which includes the registry's value of T3.", "latency_s": 11.3}
+{"n": 58, "status": "stated", "reason": "The report states that the tumor is 22 mm in maximum microscopic dimension, which corresponds to a pathologic T2 category.", "latency_s": 12.7}
+{"n": 59, "status": "stated", "reason": "The report states 'moderately differentiated' which corresponds to histologic grade G2.", "latency_s": 10.9}
+{"n": 60, "status": "stated", "reason": "The report explicitly states 'Fuhrman grade 3/4' for the nuclear grade, which corresponds to the registry's value of G3.", "latency_s": 13.3}
+{"n": 61, "status": "stated", "reason": "The report explicitly states 'T3a, tumor grossly extends into renal vein margins,' which directly corresponds to the registry value of T3a.", "latency_s": 13.9}
+{"n": 62, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor; it only refers to the FIGO stage (FIGO 3), which is not equivalent to histologic grade (G3).", "latency_s": 18.8}
+{"n": 63, "status": "named", "reason": "The report explicitly states 'Invasive high grade urothelial carcinoma with extensive squamous differentiation,' which is equivalent to 'Transitional cell carcinoma' as the registry value.", "latency_s": 17.2}
+{"n": 64, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor.", "latency_s": 9.7}
+{"n": 65, "status": "stated", "reason": "The report explicitly states 'poorly differentiated (G3)' in the histologic grade section, which is equivalent to the registry value G3.", "latency_s": 18.2}
+{"n": 66, "status": "contradicted", "reason": "The report states 'pT3' for the pathologic T category, which contradicts the registry value of T2.", "latency_s": 11.1}
+{"n": 67, "status": "stated", "reason": "The report states 'poorly differentiated adenocarcinoma', which corresponds to histologic grade G3.", "latency_s": 11.0}
+{"n": 68, "status": "stated", "reason": "The report states that the tumor is confined within the renal capsule and has a greatest diameter of 2.0 cm, which corresponds to the pathologic T1a category.", "latency_s": 13.9}
+{"n": 69, "status": "absent", "reason": "The report does not mention the pathologic T category for the primary tumor; it only describes the lymph nodes and the thyroid tumor's size, but not its T category.", "latency_s": 18.2}
+{"n": 70, "status": "named", "reason": "The report explicitly states 'Squamous cell carcinoma' as the histologic type, which matches the registry value 'Squamous cell carcinoma, NOS'.", "latency_s": 14.3}
+{"n": 71, "status": "stated", "reason": "The report explicitly states 'AJCC (pT1)' for the pathologic stage, which corresponds to the registry value of T1.", "latency_s": 11.7}
+{"n": 72, "status": "stated", "reason": "The report explicitly states 'HISTOLOGIC GRADE. G2: Moderately differentiated,' which corresponds to the registry value of G3 in the same form (G2 is a coarser form of G3, but in this context, the report directly states G2, which is equivalent to the registry's value of G3 in the same format).", "latency_s": 30.2}
+{"n": 73, "status": "named", "reason": "The report explicitly states 'Adenocarcinoma tubulare coli', which is equivalent to the registry value 'Adenocarcinoma, NOS' in the context of colorectal cancer.", "latency_s": 14.8}
+{"n": 74, "status": "absent", "reason": "The report does not mention the pathologic T category.", "latency_s": 7.4}
+{"n": 75, "status": "absent", "reason": "The report does not mention the pathologic T category (T1) or any other T category value.", "latency_s": 10.6}
+{"n": 76, "status": "stated", "reason": "The report explicitly states 'pT1 Tumor <= 7.0 cm in greatest dimension limited to the kidney', which corresponds to the registry value T1a.", "latency_s": 15.8}
+{"n": 77, "status": "contradicted", "reason": "The report describes the tumor as infiltrating the internal half of the sclera without extrascleral extension, which is more consistent with a T3 or lower category, not T4a.", "latency_s": 14.3}
+{"n": 78, "status": "stated", "reason": "The report explicitly states 'low-grade neuroendocrine carcinoma (G1)', which directly corresponds to the registry value of G1.", "latency_s": 11.7}
+{"n": 79, "status": "stated", "reason": "The report describes the tumor as 'moderately cellular' and mentions 'moderate nuclear pleomorphism,' which corresponds to the histologic grade G2 as recorded by the registry.", "latency_s": 16.3}
+{"n": 80, "status": "named", "reason": "The report explicitly states 'endometrial adenocarcinoma, endometrioid type' in the diagnosis, which is equivalent to the registry value 'Endometrioid adenocarcinoma, NOS'.", "latency_s": 22.4}
+{"n": 81, "status": "stated", "reason": "The report explicitly states 'pT2b' in the TNM stage, which matches the registry's value of T2b.", "latency_s": 16.5}
+{"n": 82, "status": "absent", "reason": "The report does not mention histologic grade for the tumor.", "latency_s": 8.6}
+{"n": 83, "status": "named", "reason": "The report explicitly states 'Mucinous noncystic carcinoma' and also refers to 'Colloid Carcinoma', which is equivalent to the registry value 'Mucinous adenocarcinoma'.", "latency_s": 17.9}
+{"n": 84, "status": "contradicted", "reason": "The report states a nuclear score of 3, which contradicts the registry's histologic grade of G3, as nuclear score is not equivalent to histologic grade.", "latency_s": 13.5}
+{"n": 85, "status": "not_named", "reason": "The report mentions 'papillary renal cell carcinoma' but does not specify 'Papillary adenocarcinoma, NOS' as the histologic type.", "latency_s": 12.5}
+{"n": 86, "status": "stated", "reason": "The report explicitly states 'TNM PATHOLOGIC STAGE: pT2c NO MX', which directly corresponds to the registry value of T2c.", "latency_s": 13.6}
+{"n": 87, "status": "stated", "reason": "The report explicitly states 'FIGO grade: 1', which corresponds to the registry value G1.", "latency_s": 12.0}
+{"n": 88, "status": "absent", "reason": "The report does not mention the histologic grade of the tumor.", "latency_s": 9.0}
+{"n": 89, "status": "named", "reason": "The report explicitly states 'Histologic type. Serous papillary adenocarcinoma,' which is equivalent to the registry value 'Serous cystadenocarcinoma, NOS' in terms of histologic type.", "latency_s": 19.1}
+{"n": 90, "status": "stated", "reason": "The report explicitly states 'AJCC pT2' for the right breast tumor, which corresponds to the registry's value of T2.", "latency_s": 12.4}
+{"n": 91, "status": "stated", "reason": "The report explicitly states 'pT1b: Tumor more than 1 cm but not more than 2 cm in greatest dimension, limited to the thyroid,' which matches the registry value of T1b.", "latency_s": 17.0}
+{"n": 92, "status": "ambiguous", "reason": "The report states both nuclear grade 3 and grade 2, which are different from the registry's value of G2, making the value ambiguous.", "latency_s": 17.6}
+{"n": 93, "status": "not_named", "reason": "The report mentions 'Adenocarcinoma' but does not specify the subtype as 'intestinal type'; the histologic type is not fully named as the registry value.", "latency_s": 14.2}
+{"n": 94, "status": "stated", "reason": "The report explicitly states 'pT3a' as the TNM histologic stage, which matches the registry value of T3a.", "latency_s": 11.2}
+{"n": 95, "status": "contradicted", "reason": "The report describes the tumour as 'poorly differentiated adenocarcinoma', which corresponds to a high-grade histologic tumour (likely G3), contradicting the registry's value of G1.", "latency_s": 15.5}
+{"n": 96, "status": "stated", "reason": "The report states 'pT1 Tumor <= 7.0 cm in greatest dimension limited to the kidney,' which corresponds to the registry value T1b.", "latency_s": 13.8}
+{"n": 97, "status": "absent", "reason": "The report does not mention the pathologic T category.", "latency_s": 7.9}
+{"n": 98, "status": "contradicted", "reason": "The report states 'moderately to poorly differentiated' for the esophageal adenocarcinoma, which contradicts the registry value of GX (grade not determined).", "latency_s": 13.7}
+{"n": 99, "status": "absent", "reason": "The report does not mention the pathologic T category (e.g., 'T2') or any related terminology such as tumor size, depth of invasion, or extent of local spread that would imply a T category.", "latency_s": 17.3}
+{"n": 100, "status": "not_named", "reason": "The report repeatedly refers to 'papillary adenocarcinoma' but does not mention 'serous cystadenocarcinoma, NOS' or any equivalent term for the histologic type.", "latency_s": 22.0}

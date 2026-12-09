@@ -1,0 +1,158 @@
+{
+ "llama3.1:8b|grade": {
+  "judge+rule": [
+   0.83,
+   0.592
+  ],
+  "delong": {
+   "vq+rule - gen+rule": [
+    0.049,
+    0.00019779492772320495
+   ],
+   "vq+rule - judge+rule": [
+    0.045,
+    0.010356505977941133
+   ]
+  },
+  "run": "20261126-032456-checkers-20261126-022603-grade-cite-llama3.1_8b-think_off",
+  "n": 446,
+  "excluded_seen": 54,
+  "accuracy": 0.61,
+  "abstained": 94,
+  "gen_nli": [
+   0.725,
+   0.23
+  ],
+  "gen+rule": [
+   0.827,
+   0.655
+  ],
+  "clin+rule": [
+   0.836,
+   0.632
+  ],
+  "vq+rule": [
+   0.875,
+   0.759
+  ],
+  "err_if_vq": 0.152,
+  "err_if_not_vq": 0.786
+ },
+ "llama3.1:8b|t": {
+  "judge+rule": [
+   0.809,
+   0.312
+  ],
+  "delong": {
+   "vq+rule - gen+rule": [
+    0.012,
+    0.06848818231920051
+   ],
+   "vq+rule - judge+rule": [
+    0.029,
+    0.10680960178769539
+   ]
+  },
+  "run": "20261126-035503-checkers-20261126-020918-t-cite-llama3.1_8b-think_off",
+  "n": 471,
+  "excluded_seen": 29,
+  "accuracy": 0.673,
+  "abstained": 14,
+  "gen_nli": [
+   0.81,
+   0.487
+  ],
+  "gen+rule": [
+   0.826,
+   0.519
+  ],
+  "clin+rule": [
+   0.805,
+   0.61
+  ],
+  "vq+rule": [
+   0.838,
+   0.519
+  ],
+  "err_if_vq": 0.124,
+  "err_if_not_vq": 0.68
+ },
+ "qwen3:8b|grade": {
+  "judge+rule": [
+   0.75,
+   0.515
+  ],
+  "delong": {
+   "vq+rule - gen+rule": [
+    0.076,
+    2.2179981851166986e-08
+   ],
+   "vq+rule - judge+rule": [
+    0.075,
+    0.00021389018663753312
+   ]
+  },
+  "run": "20261126-031012-checkers-20261126-015356-grade-cite-qwen3_8b-think_off",
+  "n": 446,
+  "excluded_seen": 54,
+  "accuracy": 0.621,
+  "abstained": 51,
+  "gen_nli": [
+   0.645,
+   0.136
+  ],
+  "gen+rule": [
+   0.749,
+   0.432
+  ],
+  "clin+rule": [
+   0.742,
+   0.456
+  ],
+  "vq+rule": [
+   0.825,
+   0.68
+  ],
+  "err_if_vq": 0.185,
+  "err_if_not_vq": 0.829
+ },
+ "qwen3:8b|t": {
+  "judge+rule": [
+   0.852,
+   0.338
+  ],
+  "delong": {
+   "vq+rule - gen+rule": [
+    0.015,
+    0.02011247504044067
+   ],
+   "vq+rule - judge+rule": [
+    -0.001,
+    0.9527144155301068
+   ]
+  },
+  "run": "20261126-033956-checkers-20261126-013711-t-cite-qwen3_8b-think_off",
+  "n": 471,
+  "excluded_seen": 29,
+  "accuracy": 0.66,
+  "abstained": 10,
+  "gen_nli": [
+   0.831,
+   0.6
+  ],
+  "gen+rule": [
+   0.836,
+   0.613
+  ],
+  "clin+rule": [
+   0.837,
+   0.719
+  ],
+  "vq+rule": [
+   0.852,
+   0.65
+  ],
+  "err_if_vq": 0.097,
+  "err_if_not_vq": 0.742
+ }
+}

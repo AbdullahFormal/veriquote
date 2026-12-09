@@ -1,0 +1,26 @@
+{
+ "n": 100,
+ "agreement_reviewers": 0.89,
+ "kappa_reviewers": 0.794,
+ "agreement_first_vs_audit": 0.79,
+ "agreement_second_vs_audit": 0.74,
+ "kappa_second_vs_audit": 0.508,
+ "second_registry_share_unweighted": 0.28,
+ "crosstab": {
+  "artefact": {
+   "artefact": 3,
+   "model": 0,
+   "registry": 8
+  },
+  "model": {
+   "artefact": 0,
+   "model": 58,
+   "registry": 3
+  },
+  "registry": {
+   "artefact": 0,
+   "model": 0,
+   "registry": 28
+  }
+ }
+}

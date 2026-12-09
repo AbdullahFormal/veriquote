@@ -1,0 +1,101 @@
+n,reviewer_status,note,status,stated_values,field,rev,agree,rel_sup,rev_sup,agree_bin
+1,stated,Histologic grade: moderately differentiated,stated,G2,grade,stated,True,True,True,True
+2,contradicted,poorly differentiated adenocarcinoma; registry GX,contradicted,G3,grade,contradicted,True,False,False,True
+3,stated,synoptic 'Primary Tumor (pT): pT1b'; nodule labels T1/T2 are not stages,ambiguous,T1b;T1;T2,t,stated,False,True,True,True
+4,stated,EXTENT OF INVASION: pT1,stated,T1,t,stated,True,True,True,True
+5,named,urothelial carcinoma = transitional cell carcinoma,term_absent,,histology,term_present,False,False,True,False
+6,stated,FIGO grade III (of III) serous = high grade,ambiguous,G3;G1;G2,grade,stated,False,True,True,True
+7,stated,p stage IIIA (T4 N0 MX),stated,T4,t,stated,True,True,True,True
+8,contradicted,pT1a1N1; registry T1b1 (option list ignored),ambiguous,T1a1;T1;T1a;T1b;T1a2;T1b1;T1b2,t,contradicted,False,True,False,False
+9,contradicted,AJCC/UICC stage pT3bN0; registry T4,contradicted,T3b,t,contradicted,True,False,False,True
+10,contradicted,Histologic grade III poorly differentiated; registry GX,contradicted,G3,grade,contradicted,True,False,False,True
+11,ambiguous,G2: moderately differentiated to poorly differentiated,ambiguous,G2;G3,grade,ambiguous,True,True,True,True
+12,named,urothelial carcinoma = transitional cell carcinoma,term_absent,,histology,term_present,False,False,True,False
+13,named,glioblastoma,term_present,,histology,term_present,True,True,True,True
+14,ambiguous,"moderately to poorly differentiated, FIGO grade II-III",ambiguous,G2;G3,grade,ambiguous,True,True,True,True
+15,contradicted,report states pT1; registry T1a not written,contradicted,T1,t,contradicted,True,False,False,True
+16,named,mixed papillary serous and endometrioid adenocarcinoma (serous named),term_absent,,histology,term_present,False,False,True,False
+17,stated,Grade 3 (of 4) HCC; hepatitis grade 2 is another scale,ambiguous,G3;G2,grade,stated,False,True,True,True
+18,absent,no T category in the report,absent,,t,absent,True,False,False,True
+19,ambiguous,moderate to poorly differentiated,contradicted,G3,grade,ambiguous,False,False,True,False
+20,stated,poorly differentiated; nuclear grade G3,ambiguous,G3;G4,grade,stated,False,True,True,True
+21,named,squamous cell carcinoma,term_present,,histology,term_present,True,True,True,True
+22,stated,well differentiated (OCR),absent,,grade,stated,False,False,True,False
+23,stated,Fuhrman nuclear grade III/IV,ambiguous,G3;G4,grade,stated,False,True,True,True
+24,contradicted,pT3 pN2; registry T1,contradicted,T3,t,contradicted,True,False,False,True
+25,absent,form column 'Grade' with values n/a,absent,,grade,absent,True,False,False,True
+26,stated,PRIMARY TUMOR: pT2,stated,T2,t,stated,True,True,True,True
+27,named,squamous cell carcinoma,term_present,,histology,term_present,True,True,True,True
+28,stated,WHO grade II,stated,G2,grade,stated,True,True,True,True
+29,stated,Depth of tumor invasion: T3 (blocks 'T1-6' are labels),ambiguous,T1;T3,t,stated,False,True,True,True
+30,stated,PATHOLOGIC STAGE: T1 N0 MX,stated,T1,t,stated,True,True,True,True
+31,absent,checklist has no T category,absent,,t,absent,True,False,False,True
+32,named,squamous cell carcinoma,term_present,,histology,term_present,True,True,True,True
+33,contradicted,Histologic grade: Grade 1 / G1; registry G2,contradicted,G1,grade,contradicted,True,False,False,True
+34,named,squamous cell carcinoma,term_present,,histology,term_present,True,True,True,True
+35,stated,Fuhrman nuclear grade III/IV,stated,G3,grade,stated,True,True,True,True
+36,named,myxofibrosarcoma = fibromyxosarcoma (ICD-O 8811),term_absent,,histology,term_present,False,False,True,False
+37,stated,G3 = high grade,stated,HIGH;G3,grade,stated,True,True,True,True
+38,contradicted,FIGO grade II; nuclear grade 2-3 is a separate scale; registry G3,contradicted,G2,grade,contradicted,True,False,False,True
+39,stated,Fuhrman nuclear grade III/IV,stated,G3,grade,stated,True,True,True,True
+40,stated,AJCC T2 NX MX,ambiguous,T2;T1,t,stated,False,True,True,True
+41,absent,no T category in the report,absent,,t,absent,True,False,False,True
+42,stated,Primary tumor: pT3a,stated,T3a,t,stated,True,True,True,True
+43,ambiguous,bilateral tumours: pT1c (right) and pT2 (left),ambiguous,T1c;T2,t,ambiguous,True,True,True,True
+44,named,invasive ductal carcinoma,term_present,,histology,term_present,True,True,True,True
+45,named,papillary thyroid carcinoma,term_absent,,histology,term_present,False,False,True,False
+46,ambiguous,"three foci: FIGO grade II, III and I",ambiguous,G2;G3;G1;LOW;G4,grade,ambiguous,True,True,True,True
+47,stated,pT3 for the 1st tumour; pT1 is a separate polyp,ambiguous,T3;T1,t,stated,False,True,True,True
+48,stated,pT3a (synoptic and diagnosis),stated,T3a,t,stated,True,True,True,True
+49,contradicted,FIGO grade I (of III); registry G2,contradicted,G1,grade,contradicted,True,False,False,True
+50,stated,pTis T3b N0 MX (Tis is the in-situ component),contradicted,Tis,t,stated,False,False,True,False
+51,contradicted,undifferentiated diffuse-type adenocarcinoma; registry GX,contradicted,G4,grade,contradicted,True,False,False,True
+52,stated,WHO grade II,stated,G2;LOW,grade,stated,True,True,True,True
+53,stated,high-grade (grade 3) serous; leiomyoma atypia and dysplasia are other scales,ambiguous,G3;G1;HIGH,grade,stated,False,True,True,True
+54,contradicted,form 'T Stage: 1'; registry T1c not written,contradicted,T1,t,contradicted,True,False,False,True
+55,absent,no grade in the report; registry GX,absent,,grade,absent,True,False,False,True
+56,absent,"no T category; 'T1-3' are block labels, fibrosis stage is not T",contradicted,T1;T4,t,absent,False,False,False,True
+57,ambiguous,"Pathologic stage: AJCC (pT3), (pT4)",ambiguous,T3;T4,t,ambiguous,True,True,True,True
+58,absent,no T category in the report,contradicted,T0,t,absent,False,False,False,True
+59,stated,moderately differentiated; FS dysplasia is another scale,absent,,grade,stated,False,False,True,False
+60,stated,Fuhrman grade 3/4,stated,G3,grade,stated,True,True,True,True
+61,stated,EXTENT OF INVASION: T3a,stated,T3a,t,stated,True,True,True,True
+62,stated,FIGO 3,absent,,grade,stated,False,False,True,False
+63,named,urothelial carcinoma = transitional cell carcinoma,term_absent,,histology,term_present,False,False,True,False
+64,absent,no grade in the report,absent,,grade,absent,True,False,False,True
+65,stated,poorly differentiated (G3),stated,G3,grade,stated,True,True,True,True
+66,contradicted,G2 pT3 pN0; registry T2,contradicted,T3,t,contradicted,True,False,False,True
+67,stated,poorly differentiated,stated,G3,grade,stated,True,True,True,True
+68,absent,no T category in the report,absent,,t,absent,True,False,False,True
+69,absent,no T category in the report,absent,,t,absent,True,False,False,True
+70,named,squamous cell carcinoma (checklist); epidermoid carcinoma,term_present,,histology,term_present,True,True,True,True
+71,ambiguous,"Pathologic stage: AJCC (pT1), (pT2)",ambiguous,T1;T2,t,ambiguous,True,True,True,True
+72,contradicted,G2 moderately differentiated; CIN III is dysplasia; registry G3,contradicted,G2,grade,contradicted,True,False,False,True
+73,named,adenocarcinoma tubulare,term_present,,histology,term_present,True,True,True,True
+74,absent,no T category in the report,absent,,t,absent,True,False,False,True
+75,absent,no T category in the report,absent,,t,absent,True,False,False,True
+76,contradicted,report states pT1; registry T1a not written,contradicted,T1,t,contradicted,True,False,False,True
+77,absent,uveal melanoma described; no T category,absent,,t,absent,True,False,False,True
+78,stated,well differentiated / low-grade (G1),ambiguous,LOW;GX;G1,grade,stated,False,True,True,True
+79,absent,no grade stated (anaplastic features discussed only),absent,,grade,absent,True,False,False,True
+80,named,endometrial adenocarcinoma endometrioid type,term_present,,histology,term_present,True,True,True,True
+81,stated,TNM STAGE: pT2b,ambiguous,T0;T2b,t,stated,False,True,True,True
+82,absent,form column 'Grade' with values n/a,absent,,grade,absent,True,False,False,True
+83,named,mucinous noncystic (colloid) carcinoma = mucinous adenocarcinoma,term_absent,,histology,term_present,False,False,True,False
+84,absent,no tumour grade; 'nuclear score 3' only,absent,,grade,absent,True,False,False,True
+85,named,papillary renal cell carcinoma = papillary adenocarcinoma NOS,term_absent,,histology,term_present,False,False,True,False
+86,stated,TNM PATHOLOGIC STAGE: pT2c,stated,T2c,t,stated,True,True,True,True
+87,stated,FIGO grade 1,stated,G1,grade,stated,True,True,True,True
+88,absent,no grade in the report; registry GX,absent,,grade,absent,True,False,False,True
+89,named,serous papillary adenocarcinoma (serous named),term_absent,,histology,term_present,False,False,True,False
+90,stated,invasive mass AJCC pT2; pTis is a separate DCIS focus,ambiguous,T2;Tis,t,stated,False,True,True,True
+91,stated,Primary Tumor (pT): pT1b,stated,T1b,t,stated,True,True,True,True
+92,stated,FIGO grade II/III (grade 2 of 3); nuclear and architectural grades are separate scales,ambiguous,G2;G1,grade,stated,False,True,True,True
+93,named,form: stomach intestinal ... adenocarcinoma,term_present,,histology,term_present,True,True,True,True
+94,stated,TNM HISTOLOGIC STAGE: pT3a,stated,T3a,t,stated,True,True,True,True
+95,contradicted,poorly differentiated; registry G1,contradicted,G3,grade,contradicted,True,False,False,True
+96,contradicted,report states pT1; registry T1b not written,contradicted,T1,t,contradicted,True,False,False,True
+97,absent,checklist has no T category,absent,,t,absent,True,False,False,True
+98,ambiguous,moderately to poorly differentiated; registry GX,contradicted,G2;G3,grade,ambiguous,False,False,True,False
+99,absent,no T category in the report,absent,,t,absent,True,False,False,True
+100,not_named,papillary adenocarcinoma; 'serous' never written,term_absent,,histology,term_absent,True,False,False,True

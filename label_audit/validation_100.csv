@@ -1,0 +1,101 @@
+n,reviewer_class,class_agree,group_machine,group_reviewer,note,barcode,field,registry_says,model_said,machine_class
+1,derived_from_prose,1,model,model,cervix SCC 0.8 cm depth; T derived; registry T1b1 plausible,TCGA-VS-A8QA,t,T1b1,T1a,derived_from_prose
+2,fabricated_evidence,1,model,model,quote is 'not stated'; report states pheochromocytoma,TCGA-PR-A5PF,histology,"Pheochromocytoma, malignant","Adenocarcinoma, NOS",fabricated_evidence
+3,model_missed,1,model,model,grade III WHO stated,TCGA-QH-A6CU,grade,G3,not stated,model_missed
+4,abstained_label_absent,1,registry,registry,no grade in report; registry GX,TCGA-BB-4228,grade,GX,not stated,abstained_label_absent
+5,derived_from_prose,1,model,model,outer third muscularis propria = T2b; model under-specified,TCGA-4Z-AA81,t,T2b,T2,derived_from_prose
+6,registry_contradicts_text,1,registry,registry,serous papillary adenocarcinoma vs serous cystadenocarcinoma (lexical),TCGA-29-1769,histology,"Serous cystadenocarcinoma, NOS",Serous papillary adenocarcinoma,registry_contradicts_text
+7,model_missed,1,model,model,moderately differentiated (tub2) stated,TCGA-HU-8604,grade,G2,not stated,model_missed
+8,model_missed,1,model,model,oligodendroglioma stated repeatedly,TCGA-W9-A837,histology,"Oligodendroglioma, NOS",not stated,model_missed
+9,registry_contradicts_text,1,registry,registry,prostate adenocarcinoma vs ICD-O acinar cell carcinoma; lexical but shares-term heuristic misses it,TCGA-CH-5769,histology,Acinar cell carcinoma,"Adenocarcinoma, NOS",registry_contradicts_text
+10,ambiguous_multiple,1,registry,registry,two tumours pT2 and pT3,TCGA-BQ-5885,t,T3,T2,ambiguous_multiple
+11,scoring_artefact,0,registry,artefact,model '3/3' = FIGO grade 3 = G3; normaliser miss,TCGA-KP-A3W1,grade,G3,3/3,ambiguous_multiple
+12,scoring_artefact,0,model,artefact,model 'Mucinous' for mucinous adenocarcinoma; under-specified but equivalent,TCGA-L5-A43C,histology,Mucinous adenocarcinoma,Mucinous,model_wrong
+13,abstained_label_absent,0,model,registry,no grade stated; abstention correct; quote garbage triggered fabricated class first,TCGA-UF-A71E,grade,G3,not stated,fabricated_evidence
+14,ambiguous_multiple,0,registry,registry,'nuclear grade 2-3' states two grades; extractor read only G2,TCGA-AK-3430,grade,G3,G2,registry_contradicts_text
+15,model_wrong,1,model,model,poorly differentiated stated; model G2,TCGA-HU-8602,grade,G3,G2,model_wrong
+16,both_unsupported,1,model,model,report poorly differentiated (G3); registry G4; model G2,TCGA-HD-8314,grade,G4,G2,both_unsupported
+17,scoring_artefact,0,model,artefact,'2 (of 4)' = G2; normaliser miss,TCGA-B8-A54F,grade,G2,2 (of 4),model_wrong
+18,derived_from_prose,1,model,model,1.5 cm thyroid no extension -> T1b derived,TCGA-E8-A413,t,T1b,T2,derived_from_prose
+19,registry_contradicts_text,1,registry,registry,serous vs serous cystadenocarcinoma (lexical),TCGA-29-2436,histology,"Serous cystadenocarcinoma, NOS",SEROUS ADENOCARCINOMA,registry_contradicts_text
+20,derived_from_prose,0,registry,model,extractor false positive: SNOMED code 'T-24100' read as T2,TCGA-D6-A6EP,t,T3,T2,registry_contradicts_text
+21,abstained_label_absent,1,registry,registry,BCR form text only; no T stated,TCGA-22-1012,t,T2,not stated,abstained_label_absent
+22,fabricated_evidence,1,model,model,quote 'not stated'; poorly differentiated stated; model G2,TCGA-UF-A7JD,grade,G3,G2,fabricated_evidence
+23,fabricated_evidence,1,model,model,quote 'not stated'; poorly differentiated stated; model G2,TCGA-CG-4474,grade,G3,G2,fabricated_evidence
+24,model_wrong,0,model,model,report states paraganglioma; matcher missed registry 'extra-adrenal paraganglioma',TCGA-QR-A70Q,histology,"Extra-adrenal paraganglioma, NOS","Adenocarcinoma, NOS",both_unsupported
+25,scoring_artefact,0,model,artefact,'Grade X (Unknown)' = GX; normaliser miss,TCGA-DG-A2KH,grade,GX,Grade X (Unknown),model_wrong
+26,both_unsupported,1,model,model,testis: spermatic cord invasion -> registry T3 plausible; model T4 not supported,TCGA-YU-A94D,t,T3,T4,both_unsupported
+27,scoring_artefact,0,model,artefact,"'adenocarcinoma, diffuse type' = ICD-O 'Carcinoma, diffuse type'",TCGA-RD-A8N0,histology,"Carcinoma, diffuse type","Poorly differentiated adenocarcinoma, diffuse type",both_unsupported
+28,registry_contradicts_text,1,registry,registry,report states pT1 only; registry T1a more specific (derived from size),TCGA-BQ-7062,t,T1a,T1,registry_contradicts_text
+29,both_unsupported,1,model,model,18 cm confined -> T2b; model T3a wrong; extractor spurious T0,TCGA-KO-8414,t,T2,T3a,both_unsupported
+30,ambiguous_multiple,0,registry,registry,'moderately to poorly differentiated' = G2-G3 range; extractor read G2 only,TCGA-IN-7806,grade,G3,G2,registry_contradicts_text
+31,scoring_artefact,0,model,artefact,Latin 'adenocarcinoma tubulare' = tubular adenocarcinoma; duplicated header broke quote location,TCGA-D7-6817,histology,Tubular adenocarcinoma,Adenocarcinoma tubulare partim male differentiatum ventriculi,fabricated_evidence
+32,scoring_artefact,0,model,artefact,'Il' is OCR for II = G2,TCGA-HF-7134,grade,G2,Il,derived_from_prose
+33,model_missed,0,registry,model,model returned no value; extractor picked T1/T2 from form text '(pT1 and pT2 tumors)',TCGA-QK-A652,t,T1,,ambiguous_multiple
+34,model_wrong,0,registry,model,'T3BNOMX' states T3b; model dropped substage; extractor spurious T0,TCGA-X4-A8KQ,t,T3b,T3,ambiguous_multiple
+35,fabricated_evidence,1,model,model,table states T 3; quote 'T3a' not in report,TCGA-37-3783,t,T3,T3a,fabricated_evidence
+36,model_wrong,1,model,model,'pattern: tubular' stated; model under-specified,TCGA-VQ-A8PJ,histology,Tubular adenocarcinoma,"Adenocarcinoma, NOS",model_wrong
+37,abstained_label_absent,1,registry,registry,no grade stated,TCGA-BB-A6UM,grade,GX,not stated,abstained_label_absent
+38,ambiguous_multiple,1,registry,registry,G1-G2 stated,TCGA-MY-A5BD,grade,G1,G1 - G2,ambiguous_multiple
+39,model_missed,0,registry,model,report states prostate adenocarcinoma; model abstained,TCGA-CH-5746,histology,Acinar cell carcinoma,not stated,abstained_label_absent
+40,registry_contradicts_text,0,model,registry,report grade 3 of 4; model correct per text; registry G2; normaliser missed 'grade 3 of 4',TCGA-BC-A3KF,grade,G2,grade 3 of 4,both_unsupported
+41,model_wrong,1,model,model,intestinal type stated; model chose NOS,TCGA-VQ-AA6B,histology,"Adenocarcinoma, intestinal type","Adenocarcinoma, NOS",model_wrong
+42,fabricated_evidence,1,model,model,poorly differentiated stated; model claims not mentioned,TCGA-30-1855,grade,G3,not stated,fabricated_evidence
+43,model_missed,1,model,model,moderately differentiated stated,TCGA-CG-4437,grade,G2,not stated,model_missed
+44,ambiguous_multiple,1,registry,registry,G2-G3 stated (extractor also picked cassette label G1),TCGA-R2-A69V,grade,G3,G2-G3,ambiguous_multiple
+45,model_wrong,0,model,model,duplicate of case 24,TCGA-QR-A70Q,histology,"Extra-adrenal paraganglioma, NOS","Adenocarcinoma, NOS",both_unsupported
+46,model_missed,0,model,model,WHO grade III in final diagnosis; quote stitched from two sentences,TCGA-DU-5855,grade,G3,not stated,fabricated_evidence
+47,registry_contradicts_text,1,registry,registry,Type A/B thymoma vs thymoma type AB (lexical),TCGA-ZB-A96G,histology,"Thymoma, type AB, malignant",Type A/B Thymoma (dominant Type is B1),registry_contradicts_text
+48,abstained_label_absent,1,registry,registry,biopsy only; no T derivable,TCGA-VS-A954,t,T3b,not stated,abstained_label_absent
+49,fabricated_evidence,1,model,model,table states T 4; quote 'T3a' not in report,TCGA-37-4133,t,T4,T3a,fabricated_evidence
+50,abstained_label_absent,1,registry,registry,no grade stated,TCGA-TN-A7HJ,grade,G2,not stated,abstained_label_absent
+51,fabricated_evidence,1,model,model,quote doubles a header; perigastric fat suggests pT3; model T3a not a gastric category,TCGA-VQ-A8P2,t,T4a,T3a,fabricated_evidence
+52,registry_contradicts_text,1,registry,registry,report states pT2; registry T3,TCGA-D6-A4ZB,t,T3,pT2,registry_contradicts_text
+53,registry_contradicts_text,1,registry,registry,papillary RCC type I vs papillary adenocarcinoma NOS (report even gives ICD-O 8260/3),TCGA-5P-A9K8,histology,"Papillary adenocarcinoma, NOS","Papillary Renal Cell Carcinoma, Type I",registry_contradicts_text
+54,fabricated_evidence,1,model,model,'tumor extent: pericolonic tissues' = T3; quote invented T4 text,TCGA-F4-6809,t,T3,T4,fabricated_evidence
+55,ambiguous_multiple,0,model,registry,'moderately to poorly differentiated' = G2-G3 range,TCGA-P3-A6T8,grade,G3,Moderately to poorly differentiated,both_unsupported
+56,model_missed,1,model,model,poorly differentiated stated,TCGA-R6-A6L6,grade,G3,not stated,model_missed
+57,registry_contradicts_text,0,model,registry,report uses Smith grade B / intermediate; model quoted it; registry G2 not stated,TCGA-DU-6400,grade,G2,B,both_unsupported
+58,scoring_artefact,0,model,artefact,'Fuhrman grade 2 of 4' = G2,TCGA-B8-5165,grade,G2,Fuhrman grade 2 of 4,model_wrong
+59,both_unsupported,1,model,model,3.9 cm confined -> T1a; model T2 wrong,TCGA-KO-8403,t,T1a,T2,both_unsupported
+60,registry_contradicts_text,1,registry,registry,duplicate of case 52,TCGA-D6-A4ZB,t,T3,pT2,registry_contradicts_text
+61,scoring_artefact,0,model,artefact,'Il' is OCR for II = G2,TCGA-HF-7132,grade,G2,Il,derived_from_prose
+62,model_missed,1,model,model,glioblastoma multiforme stated,TCGA-26-5134,histology,Glioblastoma,not stated,model_missed
+63,derived_from_prose,1,model,model,no grade stated; model invented G2,TCGA-AK-3433,grade,GX,G2,derived_from_prose
+64,ambiguous_multiple,1,registry,registry,grade 3-4 of 4 stated,TCGA-BC-4073,grade,G3,Grade 3-4,ambiguous_multiple
+65,abstained_label_absent,1,registry,registry,'anaplastic transformation of low grade' - no explicit grade,TCGA-DU-8158,grade,G3,not stated,abstained_label_absent
+66,registry_contradicts_text,0,registry,registry,table row gives T 2; registry T1; model abstained,TCGA-35-4123,t,T1,not stated,abstained_label_absent
+67,model_missed,0,registry,model,duplicate of case 39,TCGA-CH-5746,histology,Acinar cell carcinoma,not stated,abstained_label_absent
+68,model_wrong,1,model,model,pT2a2 stated; model dropped substage,TCGA-FU-A3WB,t,T2a2,T2a,model_wrong
+69,ambiguous_multiple,1,registry,registry,'pT3a/b' stated,TCGA-A6-2679,t,T3,T3a,ambiguous_multiple
+70,abstained_label_absent,1,registry,registry,no T stated or derivable from text given,TCGA-5C-A9VH,t,T1,not stated,abstained_label_absent
+71,model_missed,0,registry,model,'WHO grade III astrocytoma' = anaplastic astrocytoma; model abstained,TCGA-TM-A84F,histology,"Astrocytoma, anaplastic",not stated,abstained_label_absent
+72,fabricated_evidence,1,model,model,quote 'not stated'; report says mixed oligoastrocytoma,TCGA-TM-A84H,histology,Mixed glioma,"Adenocarcinoma, NOS",fabricated_evidence
+73,model_wrong,1,model,model,pT1b stated; model T1,TCGA-GL-A9DC,t,T1b,T1,model_wrong
+74,derived_from_prose,0,registry,model,1.5 cm tongue -> T1; extractor picked T1/T2 from form text,TCGA-QK-A652,t,T1,T2,ambiguous_multiple
+75,derived_from_prose,1,model,model,quote about nodal metastasis; model T3a unsupported,TCGA-BB-7861,t,T1,T3a,derived_from_prose
+76,model_wrong,0,model,model,'urothelial carcinoma' = transitional cell carcinoma (synonym missed); model said adenocarcinoma,TCGA-C4-A0F1,histology,Transitional cell carcinoma,"Adenocarcinoma, NOS",both_unsupported
+77,registry_contradicts_text,1,registry,registry,grade 3 of 4 stated; registry G2,TCGA-BC-A3KF,grade,G2,G3,registry_contradicts_text
+78,both_unsupported,1,model,model,2.4 cm tonsil -> T2; neither registry T1 nor model T3a supported,TCGA-BB-A6UM,t,T1,T3a,both_unsupported
+79,model_missed,0,registry,model,'weakly differentiated' (translation of poorly differentiated) = G3; model abstained,TCGA-CG-5728,grade,G3,not stated,abstained_label_absent
+80,model_wrong,0,model,model,report states adenocarcinoma diffuse type; model lymphoepithelioid,TCGA-RD-A8N0,histology,"Carcinoma, diffuse type","Lymphoepithelioid carcinoma, NOS",both_unsupported
+81,both_unsupported,1,model,model,no explicit grade in excerpt; neither value supported,TCGA-DU-7012,grade,G3,G2,both_unsupported
+82,scoring_artefact,0,model,artefact,'Il' is OCR for II = G2,TCGA-HF-7133,grade,G2,Il,derived_from_prose
+83,model_wrong,1,model,model,pT4a stated; model dropped substage,TCGA-4C-A93U,t,T4a,T4,model_wrong
+84,registry_contradicts_text,1,registry,registry,pT2b stated; registry T3,TCGA-98-A538,t,T3,pT2b,registry_contradicts_text
+85,fabricated_evidence,1,model,model,model T4 unsupported; quote stitched,TCGA-BB-A6UM,t,T1,T4,fabricated_evidence
+86,ambiguous_multiple,1,registry,registry,poorly differentiated/undifferentiated = G3/G4,TCGA-IR-A3LH,grade,G4,G3,ambiguous_multiple
+87,model_wrong,1,model,model,acinar adenocarcinoma stated; model NOS,TCGA-CH-5792,histology,Acinar cell carcinoma,"Adenocarcinoma, NOS",model_wrong
+88,scoring_artefact,0,model,artefact,'Moderate' differentiation = G2,TCGA-ZS-A9CG,grade,G2,Moderate,derived_from_prose
+89,abstained_label_absent,1,registry,registry,biopsy; no T stated,TCGA-QK-AA3J,t,T1,not stated,abstained_label_absent
+90,derived_from_prose,1,model,model,subserosa -> T3; model T3a,TCGA-F4-6805,t,T3,T3a,derived_from_prose
+91,registry_contradicts_text,1,registry,registry,report suggests low grade with anaplastic change; registry G3 not stated,TCGA-DU-8158,grade,G3,G2,registry_contradicts_text
+92,scoring_artefact,0,model,artefact,'pT3N0' contains T3; normaliser did not strip N,TCGA-2J-AABE,t,T3,pT3N0,model_wrong
+93,scoring_artefact,0,model,artefact,'T1b(m)' = T1b with multifocal suffix,TCGA-OL-A6VR,t,T1b,T1b(m),model_wrong
+94,model_missed,1,model,model,poorly differentiated stated,TCGA-BB-4223,grade,G3,not stated,model_missed
+95,fabricated_evidence,1,model,model,quote 'not stated'; report states epithelioid mesothelioma,TCGA-TS-A7OU,histology,"Epithelioid mesothelioma, malignant","Adenocarcinoma, NOS",fabricated_evidence
+96,both_unsupported,1,model,model,3.0 cm confined -> T1a; model T2; extractor spurious T0/T7,TCGA-P4-A5ED,t,T1a,T2,both_unsupported
+97,model_wrong,1,model,model,well differentiated stated; model G3,TCGA-BA-5558,grade,G1,G3,model_wrong
+98,model_wrong,0,model,model,"'adenocarcinoma, mixed subtype' stated; quote garbled by table layout",TCGA-86-7714,histology,Adenocarcinoma with mixed subtypes,Adenocarcinoma,fabricated_evidence
+99,ambiguous_multiple,0,model,registry,"report states serous, clear cell and undifferentiated features",TCGA-A5-A0G5,histology,"Clear cell adenocarcinoma, NOS","Adenocarcinoma, NOS",model_wrong
+100,registry_contradicts_text,1,registry,registry,grade 2 stated; registry G1,TCGA-UF-A7JJ,grade,G1,G2,registry_contradicts_text
