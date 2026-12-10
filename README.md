@@ -1,5 +1,7 @@
 # VeriQuote
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25042067.svg)](https://doi.org/10.5281/zenodo.25042067)
+
 Code and per-record outputs for **VeriQuote: Registry Labels and
 Evidence-Grounded Oncology Extraction** (Muhammad Abdullah and Ijaz Hussain,
 manuscript, 2026).
@@ -22,7 +24,7 @@ local runs need one 8 GB GPU. Claude Opus 5.5 serves as a frontier reference on
 | `runs/` | Every extraction and checker run: one folder per run, with `manifest.json` (configuration, model fingerprint, prompts, schema) and `records.jsonl` (one line per report) |
 | `runs/_audit/` | The error audit, the validation samples and every reviewer's verdicts |
 | `results/` | The tables and numbers behind the paper |
-| `label_audit/` | The TCGA-Reports label audit (18,106 report-field pairs) with its datasheet; also archived on its own on Zenodo |
+| `label_audit/` | The TCGA-Reports label audit (18,106 report-field pairs) with its datasheet; also archived on its own on Zenodo (doi:10.5281/zenodo.25042073) |
 | `docs/PRAD-PREREGISTRATION.md` | Protocol for the prostatectomy analysis, written before any model ran on those reports |
 
 ## Data you need to obtain
@@ -123,8 +125,10 @@ rebuilds every quote in place and checks it against its hash.
 
 ## Citation
 
-See `CITATION.cff`. The article is in preparation; this section will give its
-reference once it is published.
+This release is archived on Zenodo as doi:10.5281/zenodo.25042067, and the
+label audit on its own as doi:10.5281/zenodo.25042073. See `CITATION.cff`.
+The article is not yet published; this section will give its reference once
+it is.
 
 ## Use of AI tools
 

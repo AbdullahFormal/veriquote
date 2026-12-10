@@ -175,5 +175,5 @@ in each round; use ICD-O-3 codes instead. Verdicts are in
   doi:10.1038/s41588-021-00791-5.
 - **Use condition:** do not use this file, alone or combined with other data, in
   any attempt to identify the individuals from whom the TCGA data were obtained.
-- **This audit** is released under CC BY 4.0. Please cite the paper and
-  TCGA-Reports.
+- **This audit** is released under CC BY 4.0 (Zenodo,
+  doi:10.5281/zenodo.25042073). Please cite it, the paper, and TCGA-Reports.
